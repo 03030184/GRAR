@@ -1,0 +1,17 @@
+{
+  "tier": "1m-full",
+  "num_chunks": 1000000,
+  "num_queries": 300,
+  "entity_stream_extraction_s": 13.53,
+  "entity_mentions": 4357068,
+  "global_entity_index_materialized": false,
+  "note": "Streaming entity extraction over 1M; global index not materialized on a 16 GB host. Online path builds the top-50 local graph per query.",
+  "peak_memory_offline_gb": 0.48,
+  "peak_memory_online_gb": 1.95,
+  "retrieval_p50_ms": 132.52,
+  "retrieval_p95_ms": 147.34,
+  "risk_p50_ms": 7.08,
+  "risk_p95_ms": 8.62,
+  "total_p50_ms": 139.81,
+  "total_p95_ms": 153.85
+}

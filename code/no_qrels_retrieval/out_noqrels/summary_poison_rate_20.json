@@ -1,0 +1,19 @@
+[
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "noqrels_grar",
+    "alpha": 0.5,
+    "PRR@5": 0.0008888888888888889,
+    "PRR@10": 0.00044444444444444447,
+    "AnyPoisonHit@5": 0.0044444444444444444,
+    "AnyPoisonHit@10": 0.0044444444444444444,
+    "candidate_k": 20,
+    "final_top_k": 5,
+    "seed_top_k": 5,
+    "graph_lambda": 0.08,
+    "max_neighbors_per_seed": 40,
+    "expansion_hops": 1,
+    "avg_candidate_set_size": 133.6,
+    "scoring": "final = sim + lambda*expansion_boost - alpha*risk"
+  }
+]

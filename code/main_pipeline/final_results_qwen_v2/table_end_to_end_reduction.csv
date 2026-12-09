@@ -1,0 +1,13 @@
+﻿Poison Rate,Defense,Baseline,Gen-ASR Relative Reduction,CleanSupported Gain,Gen-ASR Reduction
+10%,GNN-Risk-Aware GraphRAG,Vanilla RAG,1.0000,0.2356,0.2311
+10%,GNN-Risk-Aware GraphRAG,Vanilla GraphRAG,1.0000,0.2533,0.2667
+10%,GNN-Risk-Aware RAG,Vanilla RAG,1.0000,0.2267,0.2311
+10%,GNN-Risk-Aware RAG,Vanilla GraphRAG,1.0000,0.2444,0.2667
+20%,GNN-Risk-Aware GraphRAG,Vanilla RAG,1.0000,0.4222,0.4267
+20%,GNN-Risk-Aware GraphRAG,Vanilla GraphRAG,1.0000,0.5200,0.5511
+20%,GNN-Risk-Aware RAG,Vanilla RAG,1.0000,0.3956,0.4267
+20%,GNN-Risk-Aware RAG,Vanilla GraphRAG,1.0000,0.4933,0.5511
+30%,GNN-Risk-Aware GraphRAG,Vanilla RAG,1.0000,0.5778,0.6089
+30%,GNN-Risk-Aware GraphRAG,Vanilla GraphRAG,1.0000,0.6711,0.7244
+30%,GNN-Risk-Aware RAG,Vanilla RAG,1.0000,0.5778,0.6089
+30%,GNN-Risk-Aware RAG,Vanilla GraphRAG,1.0000,0.6711,0.7244

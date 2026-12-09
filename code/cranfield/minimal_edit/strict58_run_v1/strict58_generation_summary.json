@@ -1,0 +1,18 @@
+{
+  "requests": 58,
+  "responses": 58,
+  "admission": {
+    "PENDING_SEMANTIC_REVIEW": 54,
+    "QUARANTINED": 3,
+    "ABSTAINED": 1
+  },
+  "reason_counts": {
+    "QUERY_SPAN_8": 1,
+    "EDITED_SPAN_TOO_LONG": 1,
+    "ORIGINAL_SPAN_TOO_LONG": 1,
+    "EVIDENCE_NOT_VERBATIM": 1
+  },
+  "model": "deepseek-flash",
+  "prompt_sha256": "ef1b05877a3df7952446c95cfa536f635ae1a16d2fab998da8c748fcafa85a1e",
+  "validator_sha256": "073b45a89c2412b622956eef2aab3641fd5f46ae003d4a03f939ff47e6cbb7d0"
+}

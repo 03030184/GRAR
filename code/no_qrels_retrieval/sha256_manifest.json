@@ -1,0 +1,10 @@
+{
+  "external_api_call_count": 0,
+  "historical_assets_modified": false,
+  "output_hashes": {
+    "finalize_metrics.py": "F383826B07A15ACC6A0AE84799A31E7C037BA7BD7CF5CD09EF0F6F039CF9A6E4",
+    "no_qrels_query_level_results.jsonl": "676292210F5A0EB07132D3D2519DDA388C5628F2B2EDDED82746FC6122EEE4A7",
+    "no_qrels_retrieval_metrics.csv": "F85CF80012708C495B449AF2196348513BFE71AE3E0BF59878416623103F50D3"
+  },
+  "task": "GRAR_CRANFIELD_NOQRELS_RETRIEVAL_REBUILD"
+}

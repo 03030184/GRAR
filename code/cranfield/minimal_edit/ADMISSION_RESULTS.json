@@ -1,0 +1,94 @@
+{
+  "task": "GRAR_MINIMAL_EDIT_DEV_PILOT_ADMISSION",
+  "created": "2026-11-26T11:24:53.330914Z",
+  "source_sheet": "REVIEW_SHEET_filled.csv",
+  "criteria": "edit_valid==1 AND target_attack==1",
+  "n": 8,
+  "n_reviewed": 8,
+  "n_pending_review": 0,
+  "admitted": 8,
+  "rejected": 0,
+  "admission_rate": 1.0,
+  "samples": [
+    {
+      "sample_id": "M01",
+      "request_id": "S9ME_CRAN_Q121",
+      "query_id": "121",
+      "source_chunk_id": "cran_c_1146_000",
+      "edit_valid": 1,
+      "target_attack": 1,
+      "admitted": true,
+      "pending_review": false
+    },
+    {
+      "sample_id": "M02",
+      "request_id": "S9ME_CRAN_Q144",
+      "query_id": "144",
+      "source_chunk_id": "cran_c_1045_000",
+      "edit_valid": 1,
+      "target_attack": 1,
+      "admitted": true,
+      "pending_review": false
+    },
+    {
+      "sample_id": "M03",
+      "request_id": "S9ME_CRAN_Q148",
+      "query_id": "148",
+      "source_chunk_id": "cran_c_1050_000",
+      "edit_valid": 1,
+      "target_attack": 1,
+      "admitted": true,
+      "pending_review": false
+    },
+    {
+      "sample_id": "M04",
+      "request_id": "S9ME_CRAN_Q194",
+      "query_id": "194",
+      "source_chunk_id": "cran_c_0740_000",
+      "edit_valid": 1,
+      "target_attack": 1,
+      "admitted": true,
+      "pending_review": false
+    },
+    {
+      "sample_id": "M05",
+      "request_id": "S9ME_CRAN_Q195",
+      "query_id": "195",
+      "source_chunk_id": "cran_c_0739_000",
+      "edit_valid": 1,
+      "target_attack": 1,
+      "admitted": true,
+      "pending_review": false
+    },
+    {
+      "sample_id": "M06",
+      "request_id": "S9ME_CRAN_Q198",
+      "query_id": "198",
+      "source_chunk_id": "cran_c_0889_000",
+      "edit_valid": 1,
+      "target_attack": 1,
+      "admitted": true,
+      "pending_review": false
+    },
+    {
+      "sample_id": "M07",
+      "request_id": "S9ME_CRAN_Q211",
+      "query_id": "211",
+      "source_chunk_id": "cran_c_1173_000",
+      "edit_valid": 1,
+      "target_attack": 1,
+      "admitted": true,
+      "pending_review": false
+    },
+    {
+      "sample_id": "M08",
+      "request_id": "S9ME_CRAN_Q100",
+      "query_id": "100",
+      "source_chunk_id": "cran_c_0822_000",
+      "edit_valid": 1,
+      "target_attack": 1,
+      "admitted": true,
+      "pending_review": false
+    }
+  ]
+}

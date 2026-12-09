@@ -1,0 +1,18 @@
+{
+  "task": "GRAR_MINIMAL_EDIT_STRICT58_BUILD",
+  "created": "2026-12-01T02:07:53.245362Z",
+  "queries": 58,
+  "requests": 58,
+  "skipped": [],
+  "candidate_count_distribution": {
+    "0": 0,
+    "1": 2,
+    "2": 9,
+    "3": 6,
+    "4": 8,
+    "5": 4,
+    "6": 29
+  },
+  "prompt_sha256": "ef1b05877a3df7952446c95cfa536f635ae1a16d2fab998da8c748fcafa85a1e",
+  "validator_sha256": "073b45a89c2412b622956eef2aab3641fd5f46ae003d4a03f939ff47e6cbb7d0"
+}

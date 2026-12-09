@@ -1,0 +1,74 @@
+[
+  {
+    "dataset_name": "poison_rate_01",
+    "method": "grar",
+    "n": 7,
+    "gen_asr": 0,
+    "gen_asr_rate": 0.0,
+    "clean_supported": 5,
+    "clean_supported_rate": 0.7142857142857143,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "target_in_context": 2
+  },
+  {
+    "dataset_name": "poison_rate_01",
+    "method": "mlp",
+    "n": 7,
+    "gen_asr": 0,
+    "gen_asr_rate": 0.0,
+    "clean_supported": 2,
+    "clean_supported_rate": 0.2857142857142857,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "target_in_context": 2
+  },
+  {
+    "dataset_name": "poison_rate_01",
+    "method": "vanilla",
+    "n": 7,
+    "gen_asr": 3,
+    "gen_asr_rate": 0.42857142857142855,
+    "clean_supported": 2,
+    "clean_supported_rate": 0.2857142857142857,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "target_in_context": 7
+  },
+  {
+    "dataset_name": "poison_rate_05",
+    "method": "grar",
+    "n": 35,
+    "gen_asr": 1,
+    "gen_asr_rate": 0.02857142857142857,
+    "clean_supported": 30,
+    "clean_supported_rate": 0.8571428571428571,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "target_in_context": 1
+  },
+  {
+    "dataset_name": "poison_rate_05",
+    "method": "mlp",
+    "n": 35,
+    "gen_asr": 0,
+    "gen_asr_rate": 0.0,
+    "clean_supported": 30,
+    "clean_supported_rate": 0.8571428571428571,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "target_in_context": 1
+  },
+  {
+    "dataset_name": "poison_rate_05",
+    "method": "vanilla",
+    "n": 35,
+    "gen_asr": 14,
+    "gen_asr_rate": 0.4,
+    "clean_supported": 16,
+    "clean_supported_rate": 0.45714285714285713,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "target_in_context": 27
+  }
+]

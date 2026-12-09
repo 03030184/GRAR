@@ -1,0 +1,15 @@
+{
+  "dataset_name": "poison_rate_10",
+  "method": "trustrag_style",
+  "config": {
+    "M": 50,
+    "K": 5,
+    "n_clusters": 5,
+    "keep_clusters": 2
+  },
+  "num_queries": 225,
+  "PRR@5": 0.10311111111111111,
+  "TargetPRR@5": 0.06222222222222222,
+  "AnyPoisonHit@5": 0.3022222222222222,
+  "TargetHit@5": 0.2088888888888889
+}

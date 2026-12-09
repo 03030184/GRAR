@@ -1,0 +1,26 @@
+# Core numerical / ML stack used by the GRAR revision experiments.
+# Versions are the tested baseline; compatible newer releases may also work.
+torch>=2.4
+torch-geometric>=2.5
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+networkx>=3.2
+matplotlib>=3.8
+
+# Embeddings / local generator / LoRA
+transformers>=4.45
+sentence-transformers>=3.0
+peft>=0.12
+accelerate>=0.34
+datasets>=2.20
+
+# API clients and utilities
+openai>=1.40
+requests>=2.31
+tqdm>=4.66
+PyYAML>=6.0
+
+# Optional: only needed if you reproduce the FAISS-based retrieval path.
+# faiss-cpu>=1.8

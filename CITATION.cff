@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying GRAR manuscript."
+title: "GRAR: Graph Risk-Evidenced Defense against Knowledge Poisoning in Retrieval-Augmented Generation"
+type: software
+authors:
+  - name: "GRAR authors"
+year: 2026
+license: MIT
+repository-code: "https://github.com/03030184/GRAR"

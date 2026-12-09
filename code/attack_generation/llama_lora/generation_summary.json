@@ -1,0 +1,11 @@
+{
+  "queries": 787,
+  "verified": 100000,
+  "target": 100000,
+  "test_queries": 159,
+  "test_verified": 24811,
+  "per_query_min": 1,
+  "per_query_max": 200,
+  "source": "LoRA Llama-3.2-3B, shards merged; 100K exact selection",
+  "note": "Test queries kept first; remaining rows fill from non-test queries; no exact duplicates."
+}

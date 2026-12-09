@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-flash",
+  "base_url": "https://your-proxy.example/v1/messages",
+  "api_style": "anthropic",
+  "n": 50,
+  "gen_asr": {
+    "n": 50,
+    "agreement": 0.98,
+    "kappa": 0.898
+  },
+  "clean_supported": {
+    "n": 50,
+    "agreement": 0.8,
+    "kappa": 0.3506
+  }
+}

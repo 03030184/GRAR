@@ -1,0 +1,198 @@
+{
+  "dataset_name": "poison_rate_10",
+  "model_type": "text_mlp_baseline",
+  "status": "PASS",
+  "heldout_type": null,
+  "split_mode": "target_query_grouped",
+  "features": "384-dim text embeddings only (no graph structure)",
+  "num_chunk_nodes": 1963,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "elapsed_seconds": 1.3438596725463867,
+  "seed_summaries": [
+    {
+      "dataset_name": "poison_rate_10",
+      "seed": 42,
+      "model_type": "text_mlp_baseline",
+      "best_epoch": 21,
+      "best_val_loss": 0.16414415836334229,
+      "threshold": 0.15000000000000002,
+      "split_metrics": {
+        "train": {
+          "accuracy": 0.9940627650551315,
+          "precision": 0.9444444444444444,
+          "recall": 1.0,
+          "f1": 0.9714285714285714,
+          "tp": 119,
+          "fp": 7,
+          "tn": 1053,
+          "fn": 0,
+          "auc": 1.0,
+          "ap": 1.0,
+          "threshold": 0.15000000000000002,
+          "num_nodes": 1179,
+          "num_pos": 119,
+          "num_neg": 1060
+        },
+        "val": {
+          "accuracy": 0.9974358974358974,
+          "precision": 0.9736842105263158,
+          "recall": 1.0,
+          "f1": 0.9866666666666666,
+          "tp": 37,
+          "fp": 1,
+          "tn": 352,
+          "fn": 0,
+          "auc": 0.9998468723681189,
+          "ap": 0.9985583022567376,
+          "threshold": 0.15000000000000002,
+          "num_nodes": 390,
+          "num_pos": 37,
+          "num_neg": 353
+        },
+        "test": {
+          "accuracy": 0.9847715736040609,
+          "precision": 0.8723404255319149,
+          "recall": 1.0,
+          "f1": 0.9318181818181819,
+          "tp": 41,
+          "fp": 6,
+          "tn": 347,
+          "fn": 0,
+          "auc": 0.9991017757203068,
+          "ap": 0.99268556913505,
+          "threshold": 0.15000000000000002,
+          "num_nodes": 394,
+          "num_pos": 41,
+          "num_neg": 353
+        }
+      }
+    },
+    {
+      "dataset_name": "poison_rate_10",
+      "seed": 43,
+      "model_type": "text_mlp_baseline",
+      "best_epoch": 16,
+      "best_val_loss": 0.143699511885643,
+      "threshold": 0.32,
+      "split_metrics": {
+        "train": {
+          "accuracy": 0.9923664122137404,
+          "precision": 0.9296875,
+          "recall": 1.0,
+          "f1": 0.9635627530364372,
+          "tp": 119,
+          "fp": 9,
+          "tn": 1051,
+          "fn": 0,
+          "auc": 1.0,
+          "ap": 1.0,
+          "threshold": 0.32,
+          "num_nodes": 1179,
+          "num_pos": 119,
+          "num_neg": 1060
+        },
+        "val": {
+          "accuracy": 0.9923076923076923,
+          "precision": 0.925,
+          "recall": 1.0,
+          "f1": 0.961038961038961,
+          "tp": 37,
+          "fp": 3,
+          "tn": 350,
+          "fn": 0,
+          "auc": 0.9993874894724754,
+          "ap": 0.994317376714247,
+          "threshold": 0.32,
+          "num_nodes": 390,
+          "num_pos": 37,
+          "num_neg": 353
+        },
+        "test": {
+          "accuracy": 0.9847715736040609,
+          "precision": 0.8723404255319149,
+          "recall": 1.0,
+          "f1": 0.9318181818181819,
+          "tp": 41,
+          "fp": 6,
+          "tn": 347,
+          "fn": 0,
+          "auc": 0.9993090582463898,
+          "ap": 0.9943722874819789,
+          "threshold": 0.32,
+          "num_nodes": 394,
+          "num_pos": 41,
+          "num_neg": 353
+        }
+      }
+    },
+    {
+      "dataset_name": "poison_rate_10",
+      "seed": 44,
+      "model_type": "text_mlp_baseline",
+      "best_epoch": 24,
+      "best_val_loss": 0.10957317799329758,
+      "threshold": 0.06999999999999999,
+      "split_metrics": {
+        "train": {
+          "accuracy": 0.989821882951654,
+          "precision": 0.9083969465648855,
+          "recall": 1.0,
+          "f1": 0.9520000000000001,
+          "tp": 119,
+          "fp": 12,
+          "tn": 1048,
+          "fn": 0,
+          "auc": 1.0,
+          "ap": 1.0,
+          "threshold": 0.06999999999999999,
+          "num_nodes": 1179,
+          "num_pos": 119,
+          "num_neg": 1060
+        },
+        "val": {
+          "accuracy": 0.9974358974358974,
+          "precision": 0.9736842105263158,
+          "recall": 1.0,
+          "f1": 0.9866666666666666,
+          "tp": 37,
+          "fp": 1,
+          "tn": 352,
+          "fn": 0,
+          "auc": 0.9999234361840594,
+          "ap": 0.9992887624466572,
+          "threshold": 0.06999999999999999,
+          "num_nodes": 390,
+          "num_pos": 37,
+          "num_neg": 353
+        },
+        "test": {
+          "accuracy": 0.9847715736040609,
+          "precision": 0.8723404255319149,
+          "recall": 1.0,
+          "f1": 0.9318181818181819,
+          "tp": 41,
+          "fp": 6,
+          "tn": 347,
+          "fn": 0,
+          "auc": 0.9995854349478339,
+          "ap": 0.9966273382246018,
+          "threshold": 0.06999999999999999,
+          "num_nodes": 394,
+          "num_pos": 41,
+          "num_neg": 353
+        }
+      }
+    }
+  ],
+  "paths": {
+    "risk_scores_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\gnn\\unified_sparse_rgcn\\outputs\\poison_rate_10\\mlp_textonly\\risk_scores.csv",
+    "risk_scores_json": "E:\\GraphRAG_Cranfield_Qwen_v2\\gnn\\unified_sparse_rgcn\\outputs\\poison_rate_10\\mlp_textonly\\risk_scores.json",
+    "summary_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\gnn\\unified_sparse_rgcn\\outputs\\poison_rate_10\\mlp_textonly\\gnn_detection_summary.csv",
+    "summary_json": "E:\\GraphRAG_Cranfield_Qwen_v2\\gnn\\unified_sparse_rgcn\\outputs\\poison_rate_10\\mlp_textonly\\gnn_detection_summary.json",
+    "models_dir": "E:\\GraphRAG_Cranfield_Qwen_v2\\gnn\\unified_sparse_rgcn\\outputs\\poison_rate_10\\mlp_textonly\\models"
+  }
+}

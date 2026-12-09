@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-05-11T13:55:44.718031+00:00",
+  "step": "13_compare_retrieval_results_qwen_v2",
+  "inputs": {
+    "step06_summary": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\retrieval_matrix_qwen_v2\\retrieval_summary.csv",
+    "step12_summary": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\gnn_risk_aware_retrieval_qwen_v2\\retrieval_summary.csv"
+  },
+  "outputs": {
+    "comparison_summary_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\retrieval_comparison_qwen_v2\\retrieval_comparison_summary.csv",
+    "reduction_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\retrieval_comparison_qwen_v2\\retrieval_reduction_vs_vanilla.csv",
+    "alpha_selection_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\retrieval_comparison_qwen_v2\\alpha_selection.csv",
+    "type_comparison_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\retrieval_comparison_qwen_v2\\retrieval_type_comparison.csv"
+  },
+  "important_note": "Oracle rows are upper-bound diagnostics only. Real method rows are gnn_risk_aware_rag."
+}

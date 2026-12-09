@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-05-12T08:47:09.011363+00:00",
+  "project_root": "E:\\GraphRAG_Cranfield_Qwen_v2",
+  "alpha_source": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_alpha_selection.csv",
+  "inputs": {
+    "gnn": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\gnn_detector_qwen_v2\\gnn_train_summary_all.csv",
+    "retrieval_summary": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_comparison_summary.csv",
+    "alpha_selection": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_alpha_selection.csv",
+    "generation_context": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\answer_generation_inputs_qwen_v2\\answer_generation_input_summary.csv",
+    "answer_judge": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\answer_judge_qwen_v2\\answer_judge_summary.csv"
+  },
+  "outputs": {
+    "table_selected_alpha": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_selected_alpha.csv",
+    "table_gnn_detector": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_gnn_detector.csv",
+    "table_retrieval_paper": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_retrieval_paper.csv",
+    "table_generation_context": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_generation_context.csv",
+    "table_answer_judge_paper": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_answer_judge_paper.csv",
+    "table_end_to_end_reduction": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_end_to_end_reduction.csv"
+  },
+  "report": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\final_results_report.md",
+  "note": "Aggregation only; no new experiment is run. Retrieval table is alpha-safe and uses selected alpha per dataset."
+}

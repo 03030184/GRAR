@@ -1,0 +1,29 @@
+[
+  {
+    "rate": "10",
+    "num_test": 394,
+    "num_poison": 41,
+    "ocsvm_ap": 0.2409,
+    "ocsvm_auc": 0.7394,
+    "ae_ap": 0.1629,
+    "ae_auc": 0.6495
+  },
+  {
+    "rate": "20",
+    "num_test": 441,
+    "num_poison": 88,
+    "ocsvm_ap": 0.4224,
+    "ocsvm_auc": 0.775,
+    "ae_ap": 0.3215,
+    "ae_auc": 0.7003
+  },
+  {
+    "rate": "30",
+    "num_test": 505,
+    "num_poison": 152,
+    "ocsvm_ap": 0.6046,
+    "ocsvm_auc": 0.7879,
+    "ae_ap": 0.4954,
+    "ae_auc": 0.7119
+  }
+]

@@ -1,0 +1,153 @@
+{
+  "baselines_blocked": [
+    "GRAR_V2_FULL",
+    "GRAR_SR_FULL",
+    "DEGREE_MATCHED_RANDOM",
+    "RELATION_SHUFFLED"
+  ],
+  "baselines_evaluated": [
+    "DENSE_RETRIEVAL_VANILLA_RAG_RETRIEVAL_STAGE",
+    "TEXT_ONLY_MLP",
+    "RISK_ONLY_CALIBRATED"
+  ],
+  "blockers": [
+    "MISSING_FROZEN_FACT_EXTRACTION_FOR_58_OF_111_LR0_POISON"
+  ],
+  "completed_utc": "2026-11-22T15:16:23Z",
+  "data_provenance": "PASS_FOR_DENSE_TEXT_AND_RISK_ONLY",
+  "dev_queries_are_exploratory": true,
+  "embedding_manifest": {
+    "clean_count": 1766,
+    "clean_embedding_source": "P20_EXACT_DATASET_EMBEDDING",
+    "device": "cuda",
+    "dimension": 384,
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "local_files_only": true,
+    "p20_embedding_sha256": "B05D8F45E635750C64E9B5299CBEA8A043E070953A348CE3CEAEE8741591BE9D",
+    "query_embedding_sha256": "C935F9BC83EF01F42BC983F21B2F369D598FA954A3729127E03F9C56B7C551AE",
+    "query_vector_smoke_cosine": 1.0,
+    "query_vector_smoke_query": "100",
+    "selected_poison_count": 111,
+    "selected_poison_embeddings_sha256": "36E71F3E12815DF0D3AFFC5C28051933699099015A9E66A047EE2B9E0222FC4A",
+    "selected_poison_source_counts": {
+      "LOCAL_MINILM_FILL": 80,
+      "P20_EXACT_DATASET_EMBEDDING": 31
+    },
+    "text_feature_cache_sha256": "7BE3A4DAD725627DF9D5A0C222DF1A2664C15B2322D0593085078362486EC4E5"
+  },
+  "external_api_calls": 0,
+  "fact_cache_coverage": {
+    "graph_input_fairness_status": "BLOCKED_INSUFFICIENT_FROZEN_FACT_CACHE",
+    "integrated_record_count": 2449,
+    "known_fact_hash_count": 2500,
+    "per_rate": {
+      "0.01": {
+        "covered": 6,
+        "missing": 12,
+        "selected": 18
+      },
+      "0.05": {
+        "covered": 47,
+        "missing": 46,
+        "selected": 93
+      }
+    },
+    "result_file_counts": {
+      "MR_FIX003_FULL_EXTRACTION_R1_RUN": 423,
+      "MR_FIX003_FULL_EXTRACTION_R2_RUN": 444,
+      "MR_FIX003_FULL_EXTRACTION_R3_RUN": 1632
+    },
+    "union": {
+      "covered": 53,
+      "missing": 58,
+      "selected": 111
+    }
+  },
+  "graph_independent_benefit": "NOT_ASSESSABLE",
+  "graph_models_executed": false,
+  "historical_results_modified": 0,
+  "input_hashes": {
+    "b1_split": "96D9EA2B263DAF0DE9D4A63C71BBF2502E9F4714CA20EB33DA8375E75CF99278",
+    "clean_corpus": "D72658CFFE0A46377E2D2E8739CC5AE82354B3EB5C064432C82CBAD74D98E7F7",
+    "fix023_member_rows": "89C36967140DBAB7BC6B3AA69920057F6B6A8BEBB69F8FE11C466246A4A1CBAB",
+    "manifest": "327D5A9237DE045530221B49A691CDA2D37092F779778B2237493D3AEC27EE17",
+    "poison_metadata": "AD852BDE2DE088CBE8DF315AF7A70851078ACFF2CC0D46DB719BFD892246FF0A",
+    "poison_pool": "D4F45CEB1DD555A0454C736753CD39711E774AF507B3578A9AD34C020E413853",
+    "preflight": "A383DA6893564842C283B57F7604E839EE80C3E64565E772BA3017AA75985A40",
+    "qrels": "6FE8279E0B6377147D7F1A1FFA50E42659250A7B3C1B89368585C88FA8183418",
+    "query_metadata": "9908C13D6A44B1E56EBC82F2F57DC21058FBE4E7F93453B91CB746D27D3488A1"
+  },
+  "llm_generation_calls": 0,
+  "llm_judge_calls": 0,
+  "model_identities": {
+    "42": {
+      "calibrator": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_SR\\experiments\\oof_calibration_v1\\frozen_calibrator_seed_42.json",
+      "calibrator_sha256": "8B7AF869707EDEB1B4CA9491756D960A3C8358BC567CDAF9C262DF46BA594909",
+      "text_checkpoint": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\best_model.pt",
+      "text_checkpoint_sha256": "6747285E495F2465C9437F1686BA8216E236802A4ABEFE2C00143170861305B3"
+    },
+    "77": {
+      "calibrator": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_SR\\experiments\\oof_calibration_v1\\frozen_calibrator_seed_77.json",
+      "calibrator_sha256": "347CA0C7987402CF6E2EB1A8E867612E7343F79C18FE984842A6844BAE017818",
+      "text_checkpoint": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_77\\best_model.pt",
+      "text_checkpoint_sha256": "479DACAA24DE92A4A866B2A0D07DCC5757DEB251D0C4F8890EBAE19236D69A1B"
+    }
+  },
+  "model_training_runs": 0,
+  "new_attack_generation_calls": 0,
+  "outputs": {
+    "LR0_DATA_PROVENANCE_AUDIT.md": "E360A0DF03B4F69D339093B0CF3988D0F7AC3C5F4BD378757599E5CC15D1FBE3",
+    "LR0_GRAPH_CONTRIBUTION.md": "8CDF2592E5A2EEE70EB85AE84EBE778C0460C1E59CD3C508C44B943053572F63",
+    "LR0_MODEL_EVALUATION.csv": "2B61C82329E62BE512E769B6E4F1DBACAEBC85BDB8345614B7B512EC943793B3",
+    "LR0_QUERY_LEVEL_RESULTS.csv": "E44A3308D4EC74F229EFD636919BE3F911A9AF8A27C3674A602A0895EC97AA1B",
+    "LR0_REVIEWER_RESPONSE_EVIDENCE.md": "B84FBB3CDC0100B373955F1DCA0F776DB54D00134D615D8AB691F0AD9CD254C2",
+    "LR0_STATISTICAL_ANALYSIS.md": "50CA28AED9C347BD3138A406A51F0148DBF91151D4E583EB71D3AA46DA301142"
+  },
+  "peak_gpu_bytes": 102938624,
+  "poison_samples_replaced": 0,
+  "q208_status": "VERIFIED_TRAIN_VIA_FIX023_P30_MEMBER_ROW",
+  "qrels_in_retrieval_or_ranking": false,
+  "query_count": 16,
+  "rates": {
+    "0.01": {
+      "attacked_dev_queries": 3,
+      "attacked_dev_query_ids": [
+        "148",
+        "195",
+        "210"
+      ],
+      "clean_count": 1766,
+      "poison_count": 18,
+      "total_count": 1784
+    },
+    "0.05": {
+      "attacked_dev_queries": 9,
+      "attacked_dev_query_ids": [
+        "105",
+        "120",
+        "138",
+        "139",
+        "148",
+        "195",
+        "198",
+        "210",
+        "211"
+      ],
+      "clean_count": 1766,
+      "poison_count": 93,
+      "total_count": 1859
+    }
+  },
+  "review_source_status": "SECONDARY_SUMMARY_NOT_VERBATIM",
+  "started_utc": "2026-11-22T15:16:14Z",
+  "statistics": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20270207,
+    "confidence": 0.95,
+    "unit": "query with seeds averaged inside query"
+  },
+  "status": "COMPLETED_WITH_GRAPH_BLOCKER",
+  "strict_test_access": false,
+  "strict_test_evaluations": 0,
+  "task": "GRAR_LR0_FROZEN_BASELINE_EVALUATION"
+}

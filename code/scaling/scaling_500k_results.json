@@ -1,0 +1,11 @@
+{
+  "tier": "500k",
+  "num_chunks": 500000,
+  "num_queries": 300,
+  "retrieval_p50_ms": 65.02,
+  "retrieval_p95_ms": 85.3,
+  "risk_p50_ms": 13.07,
+  "risk_p95_ms": 20.22,
+  "total_p50_ms": 78.58,
+  "total_p95_ms": 100.13
+}

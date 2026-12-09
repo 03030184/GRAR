@@ -1,0 +1,5 @@
+dataset_name,method,selected_alpha,selection_criterion,best_prr5,best_precision5,prr5_alpha0,precision5_alpha0,prr5_alpha02,precision5_alpha02,prr5_alpha05,precision5_alpha05,prr5_alpha10,precision5_alpha10,notes
+poison_rate_10,gnn_risk_aware_rag,0.5,PRR@5=0 with max Precision@5,0.0,0.4507,0.1031,0.4196,0.0053,0.4489,0.0,0.4507,0.0,0.4507,alpha>=0.5 eliminates all poison from top-5
+poison_rate_20,gnn_risk_aware_rag,0.5,PRR@5=0 with max Precision@5,0.0,0.4507,0.2,0.3911,0.0107,0.4489,0.0,0.4507,0.0,0.4507,alpha>=0.5 eliminates all poison from top-5
+poison_rate_30,gnn_risk_aware_rag,0.5,PRR@5=0 with max Precision@5,0.0,0.4507,0.2933,0.3591,0.0196,0.4489,0.0,0.4507,0.0,0.4507,alpha>=0.5 eliminates all poison from top-5
+

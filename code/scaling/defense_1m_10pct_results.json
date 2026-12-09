@@ -1,0 +1,32 @@
+{
+  "corpus": {
+    "clean": 900000,
+    "poison": 100000,
+    "total": 1000000,
+    "poison_prevalence": 0.1
+  },
+  "split": {
+    "train_q": 480,
+    "val_q": 160,
+    "test_q": 160
+  },
+  "detection_test": {
+    "test_poison": 24811,
+    "clean": 900000,
+    "prevalence": 0.02683,
+    "ap": 0.831,
+    "auc": 0.9859
+  },
+  "retrieval": {
+    "num_queries": 160,
+    "top_k": 5,
+    "alpha": 0.5,
+    "base_poison_hit_at5": 0.975,
+    "grar_poison_hit_at5": 0.8625,
+    "base_poison_ratio_at5": 0.9113,
+    "grar_poison_ratio_at5": 0.8037,
+    "retrieval_p50_ms": 113.23,
+    "retrieval_p95_ms": 123.55
+  },
+  "note": "Content-risk MLP trained on training-query LoRA poison; 1M 10% content-risk stress test, not a 1M graph model."
+}

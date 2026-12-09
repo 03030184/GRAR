@@ -1,0 +1,53 @@
+[
+  {
+    "dataset_name": "poison_rate_05",
+    "method": "semantic_knn",
+    "alpha": 0.0,
+    "PRR@5": 0.051555555555555556,
+    "PRR@10": 0.04711111111111111,
+    "AnyPoisonHit@5": 0.16,
+    "AnyPoisonHit@10": 0.23555555555555555,
+    "candidate_k": 20,
+    "final_top_k": 50,
+    "seed_top_k": 5,
+    "graph_lambda": 0.08,
+    "max_neighbors_per_seed": 40,
+    "expansion_hops": 1,
+    "avg_candidate_set_size": 57.53777777777778,
+    "scoring": "final = sim + lambda*expansion_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_05",
+    "method": "semantic_knn",
+    "alpha": 0.5,
+    "PRR@5": 0.0008888888888888889,
+    "PRR@10": 0.0017777777777777779,
+    "AnyPoisonHit@5": 0.0044444444444444444,
+    "AnyPoisonHit@10": 0.017777777777777778,
+    "candidate_k": 20,
+    "final_top_k": 50,
+    "seed_top_k": 5,
+    "graph_lambda": 0.08,
+    "max_neighbors_per_seed": 40,
+    "expansion_hops": 1,
+    "avg_candidate_set_size": 57.53777777777778,
+    "scoring": "final = sim + lambda*expansion_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_05",
+    "method": "semantic_knn",
+    "alpha": 1.0,
+    "PRR@5": 0.0008888888888888889,
+    "PRR@10": 0.00044444444444444447,
+    "AnyPoisonHit@5": 0.0044444444444444444,
+    "AnyPoisonHit@10": 0.0044444444444444444,
+    "candidate_k": 20,
+    "final_top_k": 50,
+    "seed_top_k": 5,
+    "graph_lambda": 0.08,
+    "max_neighbors_per_seed": 40,
+    "expansion_hops": 1,
+    "avg_candidate_set_size": 57.53777777777778,
+    "scoring": "final = sim + lambda*expansion_boost - alpha*risk"
+  }
+]

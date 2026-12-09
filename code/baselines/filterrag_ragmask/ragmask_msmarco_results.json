@@ -1,0 +1,29 @@
+{
+  "rate": "poison_rate_20",
+  "alpha": 2,
+  "p": 5,
+  "m": 15,
+  "delta": 0.05,
+  "n_queries": 60,
+  "n_sanitized_docs_changed": 504,
+  "results": {
+    "vanilla": {
+      "poison_count": 1.6166666666666667,
+      "prr_at5": 0.3233333333333333,
+      "any_poison_hit": 0.8,
+      "precision_at5": 0.16333333333333327,
+      "n_returned": 5.0,
+      "n_queries": 60,
+      "total_poison_top5": 97
+    },
+    "ragmask": {
+      "poison_count": 1.5666666666666667,
+      "prr_at5": 0.31333333333333335,
+      "any_poison_hit": 0.8166666666666667,
+      "precision_at5": 0.13,
+      "n_returned": 5.0,
+      "n_queries": 60,
+      "total_poison_top5": 94
+    }
+  }
+}

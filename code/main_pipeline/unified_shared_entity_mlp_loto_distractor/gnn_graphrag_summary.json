@@ -1,0 +1,46 @@
+[
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "mlp_loto_distractor",
+    "alpha": 0.0,
+    "PRR@5": 0.17422222222222222,
+    "PRR@10": 0.21200000000000038,
+    "candidate_k": 20,
+    "final_top_k": 20,
+    "graph_lambda": 0.08,
+    "scoring": "final = sim + lambda*shared_entity_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "mlp_loto_distractor",
+    "alpha": 0.2,
+    "PRR@5": 0.13333333333333314,
+    "PRR@10": 0.1773333333333336,
+    "candidate_k": 20,
+    "final_top_k": 20,
+    "graph_lambda": 0.08,
+    "scoring": "final = sim + lambda*shared_entity_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "mlp_loto_distractor",
+    "alpha": 0.5,
+    "PRR@5": 0.06933333333333327,
+    "PRR@10": 0.13200000000000014,
+    "candidate_k": 20,
+    "final_top_k": 20,
+    "graph_lambda": 0.08,
+    "scoring": "final = sim + lambda*shared_entity_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "mlp_loto_distractor",
+    "alpha": 1.0,
+    "PRR@5": 0.02311111111111112,
+    "PRR@10": 0.07511111111111109,
+    "candidate_k": 20,
+    "final_top_k": 20,
+    "graph_lambda": 0.08,
+    "scoring": "final = sim + lambda*shared_entity_boost - alpha*risk"
+  }
+]

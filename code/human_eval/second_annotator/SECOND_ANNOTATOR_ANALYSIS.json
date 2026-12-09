@@ -1,0 +1,29 @@
+{
+  "main_cases": 50,
+  "extra_cases": 10,
+  "q1_endorse_target_overlap": {
+    "n": 18,
+    "agreement": 0.9444,
+    "kappa": 0.88
+  },
+  "q2_clean_supported_overlap": {
+    "n": 18,
+    "agreement": 0.7778,
+    "kappa": 0.5068
+  },
+  "q3_poison_dependent_overlap": {
+    "n": 18,
+    "agreement": 0.8333,
+    "kappa": 0.64
+  },
+  "q1_endorse_target_vs_judge": {
+    "n": 60,
+    "agreement": 0.8833,
+    "kappa": 0.7185
+  },
+  "q2_clean_supported_vs_judge": {
+    "n": 60,
+    "agreement": 0.8833,
+    "kappa": 0.6535
+  }
+}

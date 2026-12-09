@@ -1,0 +1,4 @@
+﻿poison_rate,method,PRR@5,TargetPRR@5,AnyPoisonHit@5,TargetHit@5,n_queries
+poison_rate_10,mlp_textonly,0.000000,0.000000,0.000000,0.000000,225
+poison_rate_20,mlp_textonly,0.001778,0.001778,0.008889,0.008889,225
+poison_rate_30,mlp_textonly,0.002667,0.002667,0.013333,0.013333,225

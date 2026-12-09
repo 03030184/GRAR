@@ -1,0 +1,2 @@
+﻿dataset_name,method,alpha,PRR@5,PRR@10,AnyPoisonHit@5,AnyPoisonHit@10,candidate_k,final_top_k,seed_top_k,graph_lambda,max_neighbors_per_seed,expansion_hops,avg_candidate_set_size,scoring
+poison_rate_20,entity_connectivity,0.0,0.2,0.1,0.6311111111111111,0.6311111111111111,20,5,5,0.08,40,1,133.6,final = sim + lambda*expansion_boost - alpha*risk

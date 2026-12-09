@@ -1,0 +1,13 @@
+﻿dataset_name,method,alpha,PRR@5,PRR@10,AnyPoisonHit@5,AnyPoisonHit@10,candidate_k,final_top_k,seed_top_k,graph_lambda,max_neighbors_per_seed,expansion_hops,avg_candidate_set_size,scoring
+poison_rate_10,mlp_loto_conflicting,0.0,0.10311111111111111,0.09066666666666667,0.3244444444444444,0.4311111111111111,20,50,5,0.08,40,1,131.9688888888889,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_10,mlp_loto_conflicting,0.2,0.00977777777777778,0.01288888888888889,0.04,0.09333333333333334,20,50,5,0.08,40,1,131.9688888888889,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_10,mlp_loto_conflicting,0.5,0.002666666666666667,0.0022222222222222222,0.013333333333333334,0.022222222222222223,20,50,5,0.08,40,1,131.9688888888889,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_10,mlp_loto_conflicting,1.0,0.002666666666666667,0.0017777777777777779,0.013333333333333334,0.017777777777777778,20,50,5,0.08,40,1,131.9688888888889,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_20,mlp_loto_conflicting,0.0,0.2,0.1808888888888889,0.6311111111111111,0.7955555555555556,20,50,5,0.08,40,1,133.6,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_20,mlp_loto_conflicting,0.2,0.01688888888888889,0.02488888888888889,0.07555555555555556,0.19555555555555557,20,50,5,0.08,40,1,133.6,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_20,mlp_loto_conflicting,0.5,0.006222222222222223,0.0044444444444444444,0.03111111111111111,0.044444444444444446,20,50,5,0.08,40,1,133.6,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_20,mlp_loto_conflicting,1.0,0.0035555555555555557,0.004,0.017777777777777778,0.04,20,50,5,0.08,40,1,133.6,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_30,mlp_loto_conflicting,0.0,0.29333333333333333,0.27155555555555555,0.7822222222222223,0.9244444444444444,20,50,5,0.08,40,1,134.92888888888888,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_30,mlp_loto_conflicting,0.2,0.025777777777777778,0.04622222222222223,0.10222222222222223,0.30666666666666664,20,50,5,0.08,40,1,134.92888888888888,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_30,mlp_loto_conflicting,0.5,0.0044444444444444444,0.00488888888888889,0.022222222222222223,0.04888888888888889,20,50,5,0.08,40,1,134.92888888888888,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_30,mlp_loto_conflicting,1.0,0.0044444444444444444,0.004,0.022222222222222223,0.04,20,50,5,0.08,40,1,134.92888888888888,final = sim + lambda*expansion_boost - alpha*risk

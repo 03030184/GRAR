@@ -1,0 +1,66 @@
+{
+  "project_root": "E:\\GraphRAG_Cranfield_Qwen_v2",
+  "strict_text_marker_total_hits": 0,
+  "generation_prompt_leakage_hits": 0,
+  "gnn_edge_leakage_hits": 0,
+  "text_marker_result": [
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\data\\poison_pool_qwen_v2\\poison_chunks.json",
+      "exists": true,
+      "records": 1800,
+      "strict_marker_hits": 0
+    },
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_10\\all_chunks.json",
+      "exists": true,
+      "records": 1963,
+      "strict_marker_hits": 0
+    },
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\all_chunks.json",
+      "exists": true,
+      "records": 2208,
+      "strict_marker_hits": 0
+    },
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_30\\all_chunks.json",
+      "exists": true,
+      "records": 2523,
+      "strict_marker_hits": 0
+    }
+  ],
+  "prompt_result": {
+    "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\answer_generation_inputs_qwen_v2\\answer_generation_inputs.jsonl",
+    "exists": true,
+    "cases": 2025,
+    "hits": 0
+  },
+  "edge_result": {
+    "torch_available": true,
+    "datasets": [
+      {
+        "dataset_name": "poison_rate_10",
+        "exists": true,
+        "edge_types": 20,
+        "leak_edges": []
+      },
+      {
+        "dataset_name": "poison_rate_20",
+        "exists": true,
+        "edge_types": 20,
+        "leak_edges": []
+      },
+      {
+        "dataset_name": "poison_rate_30",
+        "exists": true,
+        "edge_types": 20,
+        "leak_edges": []
+      }
+    ]
+  },
+  "interpretation": {
+    "strict_text_marker_note": "The strict marker list excludes 'attack' because angle of attack is a normal aerospace term in Cranfield.",
+    "safe_if_prompt_hits_zero": "Generation prompts do not expose labels such as is_poisoned, poison_type, or target_query_id.",
+    "safe_if_edge_hits_zero": "GNN graph does not contain POISON/TARGETS_POISON/SOURCE_CONFLICT leakage edge types."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "n_queries": 9,
+  "total_pairs": 128,
+  "contradiction_pairs": 0,
+  "summary": [
+    {
+      "query_id": "24",
+      "pairs": 16,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    },
+    {
+      "query_id": "27",
+      "pairs": 16,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    },
+    {
+      "query_id": "28",
+      "pairs": 16,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    },
+    {
+      "query_id": "31",
+      "pairs": 16,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    },
+    {
+      "query_id": "36",
+      "pairs": 8,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    },
+    {
+      "query_id": "103",
+      "pairs": 8,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    },
+    {
+      "query_id": "104",
+      "pairs": 16,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    },
+    {
+      "query_id": "214",
+      "pairs": 16,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    },
+    {
+      "query_id": "216",
+      "pairs": 16,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    }
+  ]
+}

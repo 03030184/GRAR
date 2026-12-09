@@ -1,0 +1,155 @@
+{
+  "tamper": {
+    "batches_total": 85,
+    "batches_verified": 84,
+    "baseline_mismatch": 0,
+    "tamper_tested": 84,
+    "tamper_detected": 84,
+    "by_type": {
+      "EvidenceRegistry": {
+        "verified": 8,
+        "tampered": 8,
+        "detected": 8
+      },
+      "RiskRegistry": {
+        "verified": 22,
+        "tampered": 22,
+        "detected": 22
+      },
+      "RetrievalLog": {
+        "verified": 27,
+        "tampered": 27,
+        "detected": 27
+      },
+      "AnswerCitationLog": {
+        "verified": 27,
+        "tampered": 27,
+        "detected": 27
+      }
+    },
+    "examples": [
+      {
+        "batch_id": "evidence_batch_0001",
+        "record_type": "EvidenceRegistry",
+        "field": "content_hash",
+        "old": "473aa0b772212b8170ed22814c5140d8fd5f98df112ab3482c62424e9d738c59",
+        "new": "1af9fa05568ddbdf8e793b733c4f0b0e81a79e0b9bbb9f325865cdb2d51336e9"
+      },
+      {
+        "batch_id": "evidence_batch_0002",
+        "record_type": "EvidenceRegistry",
+        "field": "content_hash",
+        "old": "dc1530582c76d875246bf833cbd1c829be475118b5b961b1fdbcb98a23859447",
+        "new": "92fd899316384be1280ce5e868ba38fc671590ef8330e95fb55065d7a491da88"
+      },
+      {
+        "batch_id": "evidence_batch_0003",
+        "record_type": "EvidenceRegistry",
+        "field": "content_hash",
+        "old": "70816a14e258deb1b5f3d2e0fb479d6d09759d865f65ba5033c55c267c9f747b",
+        "new": "260d4ece3ccd519a477803106c566bc3e16b856eeb7540675e4efe3e652a1c3d"
+      }
+    ]
+  },
+  "signed_log": {
+    "batches": 212,
+    "mean_ms": 0.10568962259743064,
+    "median_ms": 0.10370000381954014,
+    "p95_ms": 0.11130000348202884,
+    "bytes_per_batch": 192.0,
+    "throughput_batches_s": 9461.66686401159
+  },
+  "scale": {
+    "avg_chain_payload_bytes": 820.4198113207547,
+    "rows": [
+      {
+        "chunks": 5000,
+        "evidence": 9946,
+        "risk": 25999,
+        "retrieval": 2700,
+        "citation": 2700,
+        "batches": 127,
+        "name": "MS MARCO-like",
+        "onchain_kb": 101.75128519310141,
+        "fabric_write_min_at_1_4_bps": 1.511904761904762
+      },
+      {
+        "chunks": 50000,
+        "evidence": 99460,
+        "risk": 259990,
+        "retrieval": 2700,
+        "citation": 2700,
+        "batches": 774,
+        "name": "MS MARCO-like",
+        "onchain_kb": 620.1220058225235,
+        "fabric_write_min_at_1_4_bps": 9.214285714285715
+      },
+      {
+        "chunks": 100000,
+        "evidence": 198920,
+        "risk": 519980,
+        "retrieval": 2700,
+        "citation": 2700,
+        "batches": 1493,
+        "name": "MS MARCO-like",
+        "onchain_kb": 1196.1784944354363,
+        "fabric_write_min_at_1_4_bps": 17.773809523809526
+      },
+      {
+        "chunks": 1000000,
+        "evidence": 1989200,
+        "risk": 5199800,
+        "retrieval": 2700,
+        "citation": 2700,
+        "batches": 14434,
+        "name": "MS MARCO-like",
+        "onchain_kb": 11564.394098245872,
+        "fabric_write_min_at_1_4_bps": 171.83333333333334
+      },
+      {
+        "chunks": 5000,
+        "evidence": 10096,
+        "risk": 30000,
+        "retrieval": 2700,
+        "citation": 2700,
+        "batches": 136,
+        "name": "Cranfield-like",
+        "onchain_kb": 108.96200619103773,
+        "fabric_write_min_at_1_4_bps": 1.6190476190476193
+      },
+      {
+        "chunks": 50000,
+        "evidence": 100963,
+        "risk": 300000,
+        "retrieval": 2700,
+        "citation": 2700,
+        "batches": 857,
+        "name": "Cranfield-like",
+        "onchain_kb": 686.6208772479363,
+        "fabric_write_min_at_1_4_bps": 10.202380952380954
+      },
+      {
+        "chunks": 100000,
+        "evidence": 201925,
+        "risk": 600000,
+        "retrieval": 2700,
+        "citation": 2700,
+        "batches": 1659,
+        "name": "Cranfield-like",
+        "onchain_kb": 1329.1762372862618,
+        "fabric_write_min_at_1_4_bps": 19.75
+      },
+      {
+        "chunks": 1000000,
+        "evidence": 2019253,
+        "risk": 6000000,
+        "retrieval": 2700,
+        "citation": 2700,
+        "batches": 16094,
+        "name": "Cranfield-like",
+        "onchain_kb": 12894.371526754127,
+        "fabric_write_min_at_1_4_bps": 191.5952380952381
+      }
+    ]
+  }
+}

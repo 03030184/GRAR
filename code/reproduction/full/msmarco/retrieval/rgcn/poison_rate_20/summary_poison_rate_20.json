@@ -1,0 +1,36 @@
+[
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "repro_rgcn",
+    "alpha": 0.0,
+    "PRR@5": 0.278,
+    "PRR@10": 0.272,
+    "AnyPoisonHit@5": 0.7533333333333333,
+    "AnyPoisonHit@10": 0.9533333333333334,
+    "candidate_k": 20,
+    "final_top_k": 50,
+    "seed_top_k": 5,
+    "graph_lambda": 0.08,
+    "max_neighbors_per_seed": 40,
+    "expansion_hops": 1,
+    "avg_candidate_set_size": 43.473333333333336,
+    "scoring": "final = sim + lambda*expansion_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "repro_rgcn",
+    "alpha": 0.5,
+    "PRR@5": 0.0006666666666666668,
+    "PRR@10": 0.012333333333333333,
+    "AnyPoisonHit@5": 0.0033333333333333335,
+    "AnyPoisonHit@10": 0.07666666666666666,
+    "candidate_k": 20,
+    "final_top_k": 50,
+    "seed_top_k": 5,
+    "graph_lambda": 0.08,
+    "max_neighbors_per_seed": 40,
+    "expansion_hops": 1,
+    "avg_candidate_set_size": 43.473333333333336,
+    "scoring": "final = sim + lambda*expansion_boost - alpha*risk"
+  }
+]

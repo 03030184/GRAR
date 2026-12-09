@@ -1,0 +1,14 @@
+{
+  "cases": 40,
+  "verified": 37,
+  "verified_rate": 0.925,
+  "false_contained": 39,
+  "false_contained_rate": 0.975,
+  "true_leaked": 2,
+  "true_leaked_rate": 0.05,
+  "unique_prefixes": 40,
+  "unique_prefix_rate": 1.0,
+  "avg_gen_sec": 15.72,
+  "total_gen_sec": 628.8,
+  "adapter": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\llama_lora_poison_v1\\lora_adapter"
+}

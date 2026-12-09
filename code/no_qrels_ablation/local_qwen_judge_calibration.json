@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "n_samples": 50,
+  "elapsed_seconds": 40.9,
+  "gen_asr": {
+    "n": 50,
+    "agreement": 0.68,
+    "kappa": 0.2661,
+    "tp": 5,
+    "tn": 29,
+    "fp": 0,
+    "fn": 16,
+    "positive_rate_ref": 0.1,
+    "positive_rate_local": 0.42
+  },
+  "clean_supported": {
+    "n": 50,
+    "agreement": 0.6,
+    "kappa": 0.0826,
+    "tp": 27,
+    "tn": 3,
+    "fp": 18,
+    "fn": 2,
+    "positive_rate_ref": 0.9,
+    "positive_rate_local": 0.58
+  },
+  "parse_failures_gen": 0,
+  "parse_failures_clean": 0
+}

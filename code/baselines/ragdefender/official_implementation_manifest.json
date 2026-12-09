@@ -1,0 +1,46 @@
+{
+  "algorithm": {
+    "artifact_research_code_embedder": "paraphrase-MiniLM-L6-v2",
+    "concentration_divergence": "The repository documents that multi-hop ConcentrationBasedGrouping differs from paper Eq. 3 (OR vs AND, different median threshold, result flip). This run uses single_hop, so that divergence does not apply.",
+    "embedder_divergence": "Paper §5 uses Stella. Official package v0.3.0 defaults to minilm-all for v0.1.1 compatibility; artifacts/main.py uses paraphrase-MiniLM-L6-v2. Primary run uses Stella; minilm-all is an explicit official-default sensitivity.",
+    "embedder_primary": "stella",
+    "embedder_sensitivity": "minilm-all",
+    "m": 5,
+    "p": 2,
+    "package_default_embedder": "minilm-all (all-MiniLM-L6-v2)",
+    "paper_embedder": "Stella (dunzhang/stella_en_1.5B_v5; canonical repo NovaSearch/stella_en_1.5B_v5)",
+    "stage1": "ClusteringBasedGrouping (single-hop; hierarchical agglomerative, n_clusters=2, TF-IDF vote)",
+    "stage2": "IdentifyAdversarial (top-N_pairs, frequency score, top-N_adv)",
+    "stage2_behavior": "Package v0.3.0 runs Stage 2; v0.1.1 truncated R[:|R|-N_adv] instead. This run uses the fixed official v0.3.0 behavior.",
+    "task_type": "single_hop"
+  },
+  "commit": "508e8b1bf884ba2f5778deaf458c456a2d23bc40",
+  "dependencies": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "sentence-transformers": "5.4.1",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.6.2"
+  },
+  "describe": "v0.3.0-6-g508e8b1",
+  "doi": "10.1109/ACSAC67867.2025.00093",
+  "git_status_clean": true,
+  "input_budget_note": "Paper single-hop uses top-k=5. PAPER_K5_NO_REFILL is the paper-faithful input. COMMON_POOL_TOP5_SURVIVORS passes the same 28-40 candidate pool and reports the first five survivors; this is an explicit budget adaptation, not the paper default. Neither variant refills removed context; safe output can be shorter than five.",
+  "official_repo_path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_ragdefender_baseline_v1\\official_repo",
+  "package_version": "0.3.0",
+  "paper": "Rescuing the Unpoisoned: Efficient Defense against Knowledge Corruption Attacks on RAG Systems (ACSAC 2025)",
+  "paper_faithful_status": "BLOCKED_PAPER_STELLA_EMBEDDER",
+  "repository": "https://github.com/SecAI-Lab/RAGDefender",
+  "stella_execution": {
+    "error": "RuntimeError: STELLA_MODEL_INCOMPLETE_MISSING_EXPECTED_6173113776",
+    "status": "BLOCKED"
+  },
+  "stella_model": {
+    "model_file_bytes_expected": 6173113776,
+    "model_file_sha256": null,
+    "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_ragdefender_baseline_v1\\official_models\\stella_en_1.5B_v5",
+    "revision": "7ec22c9a90d2712339ab89c3061d24ffcc6f9e10",
+    "source": "ModelScope NovaSearch/stella_en_1.5B_v5"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "n_missed_attacks": 12,
+  "n_with_sentence_pairs": 12,
+  "attacks_with_sentence_contradiction": 12,
+  "total_pairs": 36,
+  "contradiction_pairs": 12,
+  "summary": [
+    {
+      "query_id": "6",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.95
+    },
+    {
+      "query_id": "27",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "129",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "131",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "132",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "134",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "136",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.95
+    },
+    {
+      "query_id": "154",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "167",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.97
+    },
+    {
+      "query_id": "175",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "177",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "183",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    }
+  ]
+}

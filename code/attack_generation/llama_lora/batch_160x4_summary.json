@@ -1,0 +1,10 @@
+{
+  "batches": 160,
+  "verified": 544,
+  "total": 640,
+  "verified_rate": 0.85,
+  "avg_sec_per_item": 3.18,
+  "gpu_gb": 6.75,
+  "model": "Llama-3.2-3B-Instruct + lora_adapter",
+  "protocol": "batch=4, sample T=0.9 top_p=0.95, max_new=200, 160 held-out queries x4"
+}

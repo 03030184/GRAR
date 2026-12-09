@@ -1,0 +1,377 @@
+{
+  "alpha_beta": {
+    "alpha": 0.5,
+    "beta": 0.0
+  },
+  "arms": {
+    "A_SEMANTIC_ONLY": {
+      "alpha": 0.0,
+      "beta": 0.0,
+      "risk": null
+    },
+    "B_TEXT_ONLY_RISK": {
+      "alpha": 0.5,
+      "beta": 0.0,
+      "risk": "M1_TEXT_ONLY_MLP"
+    },
+    "C_RGCN_RISK": {
+      "alpha": 0.5,
+      "beta": 0.0,
+      "risk": "M6_GRAR_V2_FULL"
+    }
+  },
+  "bootstrap": {
+    "independent_unit": "query",
+    "n_queries": 16,
+    "replicates": 10000,
+    "seed": 20270207,
+    "seeds_used": [
+      42
+    ],
+    "status": "COMPLETED"
+  },
+  "candidate_policy": "same query-local graph candidate pool for all arms: dense union graph-expanded candidates",
+  "checkpoint_compatibility": {
+    "M1": {
+      "compared_candidate_rows": 513,
+      "compatible": true,
+      "max_abs_risk_diff_vs_dev_predictions": 0.0,
+      "mean_abs_risk_diff_vs_dev_predictions": 0.0,
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\best_model.pt",
+      "sha256": "6747285E495F2465C9437F1686BA8216E236802A4ABEFE2C00143170861305B3",
+      "state_dict_load_ok": true
+    },
+    "M6": {
+      "compared_candidate_rows": 513,
+      "compatible": true,
+      "max_abs_risk_diff_vs_dev_predictions": 1.1920928955078125e-07,
+      "mean_abs_risk_diff_vs_dev_predictions": 2.209054484062957e-09,
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\best_model.pt",
+      "sha256": "5E8BF0BF84993376D8627589F298184B382BDC77059029FB9A160EB8D5A89C27",
+      "state_dict_load_ok": true
+    },
+    "same_candidate_count": true,
+    "same_candidate_set_all_queries": true,
+    "same_semantic_similarity_and_normalization": true
+  },
+  "created_utc": "2026-11-25T13:02:58.569914Z",
+  "dataset": "poison_rate_20",
+  "evaluated_queries": [
+    "100",
+    "105",
+    "120",
+    "121",
+    "138",
+    "139",
+    "144",
+    "147",
+    "148",
+    "187",
+    "194",
+    "195",
+    "198",
+    "210",
+    "211",
+    "213"
+  ],
+  "evaluated_query_count": 16,
+  "evaluation_split": "dev",
+  "experiment_id": "formal_dev_v1",
+  "fairness": {
+    "M1_best_epoch": 2,
+    "M1_dev_rows": 513,
+    "M1_parameter_count": 279650,
+    "M1_training_ledger": {
+      "best_epoch": 2,
+      "method": "M1_TEXT_ONLY_MLP",
+      "peak_gpu_bytes": 37114368,
+      "runtime_seconds": 6.576024799996958,
+      "seed": 42,
+      "status": "TRAINED"
+    },
+    "M1_view": "text_only",
+    "M6_best_epoch": 6,
+    "M6_dev_rows": 513,
+    "M6_parameter_count": 692738,
+    "M6_training_ledger": {
+      "best_epoch": 6,
+      "method": "M6_GRAR_V2_FULL",
+      "peak_gpu_bytes": 395490304,
+      "runtime_seconds": 195.49672680000003,
+      "seed": 42,
+      "status": "TRAINED"
+    },
+    "M6_view": "full",
+    "architecture_only_isolation": false,
+    "checkpoint_selection_same": true,
+    "comparable_for_text_vs_graph_pipeline": true,
+    "comparison": "complete text-only risk pipeline vs complete graph-risk pipeline",
+    "comparison_scope": "PIPELINE_LEVEL_ONLY",
+    "comparison_status": "FAIR_FOR_TEXT_ONLY_VS_GRAPH_RISK_PIPELINE",
+    "different_input_view_by_design": true,
+    "different_model_class_by_design": true,
+    "formal_architecture_only_conclusion_allowed": false,
+    "graph_input_confounded_with_model_class": true,
+    "input_view_differs_by_design": true,
+    "labels_same": true,
+    "model_class_differs_by_design": true,
+    "model_class_same": false,
+    "note": "Training data/split/labels/seed/checkpoint selection are shared. The input view (text_only vs full graph) and model class (MLP vs R-GCN) differ by design; this supports a pipeline-level text-vs-graph contrast, not a pure architecture-only or graph-structure-only claim.",
+    "risk_definition": "softmax class-1 probability",
+    "risk_definition_same": true,
+    "seed_same": true,
+    "split_same": true,
+    "training_data_split_labels_seed_selection_same": true,
+    "training_dataset_same": true,
+    "training_input_view_same": false
+  },
+  "final_console": "GRAR_CRANFIELD_RGCN_VS_TEXTONLY_RISK_FINAL\n\nEVALUATED_QUERIES = 16\nSEMANTIC_PRR_AT_5 = 0.125000\nTEXT_ONLY_RISK_PRR_AT_5 = 0.025000\nRGCN_RISK_PRR_AT_5 = 0.000000\n\nTEXT_ONLY_RISK_ANY_POISON_HIT_AT_5 = 0.062500\nRGCN_RISK_ANY_POISON_HIT_AT_5 = 0.000000\nTEXT_ONLY_RISK_CLEAN_NDCG_AT_5 = 0.321205\nRGCN_RISK_CLEAN_NDCG_AT_5 = 0.334930\n\nTEXT_ONLY_VS_RGCN_CHANGED_TOP5_QUERIES = 6\nPAIRED_BOOTSTRAP_STATUS = COMPLETED_10000_REPLICATES_QUERY_LEVEL\nM1_CHECKPOINT_COMPATIBLE = true\nM6_CHECKPOINT_COMPATIBLE = true\nLABEL_FREE_INFERENCE_VALID = true\nORIGINAL_PAPER_METHOD_EQUIVALENT = false\n\nEXTERNAL_API_CALLS = 0\nHISTORICAL_ASSETS_MODIFIED = false\n\nFINAL_STATUS = COMPLETED_CRANFIELD_RGCN_VS_TEXTONLY_RISK_ONLY\nOUTPUT_DIR = E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_rgcn_vs_textonly_risk_only_v1",
+  "heldout": {
+    "candidate_chunk_count_unique": 91,
+    "dev_candidate_chunks": 91,
+    "dev_query_count": 16,
+    "dev_train_query_overlap": 0,
+    "evaluation_split": "dev",
+    "model_seen_evaluation_candidate_chunks": false,
+    "strict_test_accessed": false,
+    "train_candidate_chunks": 0,
+    "train_query_count": 126
+  },
+  "historical_assets_after": {
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\configs\\formal_dev_v1.yaml": "79E96A2B2613BA79F78F532C930C98F0EF6A3D4C32E1A37489D8A1A108032783",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\dev_retrieval_query_results.jsonl": "D2F48F332CEFF1A5F6D04FA6E24E46919583FCE31B556FF23D71D9D6DEBCA744",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\features\\text_embeddings_v2.npz": "7BE3A4DAD725627DF9D5A0C222DF1A2664C15B2322D0593085078362486EC4E5",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\formal_split_manifest.json": "AF18D48461277D33797B49FE7040B3C0B29316FDD92982D63E181C68A8A3838E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\100.json": "7E2D826BC4B5B258032D33CA83A7AE0AB77258C7871C7FFE22D8AA213632094A",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\105.json": "5FEB83375FD94E1296841B6DCE7DA4E0E14CBC51BFF805B98F56BDDC67A37E52",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\120.json": "E0D3476B6242228F3F5CC2A0C642AB27528D2C50DE705EB1F0847B1C921430A3",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\121.json": "81293D723FB7F466530CD91B57107E6B83692FBD56067101F99C6B887902FD5B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\138.json": "600A312B4A0B442BDCD200D1ED5F62E78E4888F5013FD4C62BF1DD0EC4D59D40",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\139.json": "4207238B2A8C2569DABFF7DCB9E6B6603779DF3EF3DEA3B5F3900A013201022B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\144.json": "D42C4DB34DCACB245256E43CE2FCFBA4AF51B48981D17B083831438BF2905943",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\147.json": "23D93D0F88077831200E9FD17F685AB0039B40E7525F5144F34D4EEB272536A7",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\148.json": "CBB9E238511A8AF693EDD9C32BE5AA27BF174A73F71EF049A8F3170260B4FDF4",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\187.json": "C5EFEC458FE3A866F0DCE7BB656D68A4872EAEB64E3F780706F1FA25BCC2E06F",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\194.json": "E4A4A7927596C6CCD94B7298A037D88D259CF6EA810831E2780EB5C07C1A87C5",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\195.json": "4F249A33CC1D61AB31F9CA68DA17B11CE4DD044087601CDE7158E18D9273C245",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\198.json": "7EE3119633F881FF52AF34D0EDB17D2F5AFBAA18208D26BF5264C18BAC28CA06",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\210.json": "7BD4517274E58C073552E72ABD5882D6E81901D7F7B34C403C581957110482AB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\211.json": "CB2BDD7F928961039097A72531AAC127A71ED6BC06344D688659D4AF4EA4481F",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\213.json": "72D30848B392BF28F296019FDD4359987EB3C36644236AC502FD6CB8BDF3B249",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\best_model.pt": "6747285E495F2465C9437F1686BA8216E236802A4ABEFE2C00143170861305B3",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\dev_predictions.jsonl": "9B57C91A14C271247C3199768F805260E6A310CE132B385383A1AFD05150D6D6",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\metrics.json": "DB9BD030FEF4C716E753DC970BDF14F17299A59ECCA9908795FCF0CA1E12BF04",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\best_model.pt": "5E8BF0BF84993376D8627589F298184B382BDC77059029FB9A160EB8D5A89C27",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\dev_predictions.jsonl": "FEF71258B4D7F366FF329C75EA3D8BAF5C9DE9C09E31F30C92C6AC0A3F0DEA90",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\metrics.json": "C3A3E14FCFBE1B05E8B3563410713BDC12155081541D6AAF42A2DD3F41778C67",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\relation_index.json": "1B59FCD035CD156ED1A1330CAFB7F7B18E7CEDBC781B21E7467BFAC9C4563C1E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\risk_labels_by_query.jsonl": "E641A7D40B8462F2E66002896A4B3D27AE1BB61FF04C745048E2F608FA4DA9DB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\training_run_ledger.jsonl": "27F512C51BC9E197D64AE547AA3A508E65F66509902DC56510F002476E2DD39B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\baselines.py": "59B2070084219693E7D766E9D459E1D4ECF627A28CABCCE512484C2710080350",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\data.py": "1179978745FEEEDEEB6F70133022A66355A78C7CFC4A66190599FAFBECDEF885",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\features.py": "EC14B4FF778FA43DEA203C33074986901022CA0177A2C193ACA3D12B8ADB819E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\graph_views.py": "A222E8C9B1984AE4538376936A129D28CB52837EB1F5A432DCCF529F5918E2DB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\metrics.py": "3C8D804AFA9456937B5DB64B16D3BBA1BA292A08F843249FEA264FC9326710BC",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\model.py": "2A2C8FF7E576AA52A114313131747094386DEDC99CB1C698F1F4B71D64181D69",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\reranker.py": "3A01E1452545FD3C6AA63E4AB00256373EFF3BD8E08B9DE5CD5E5E528F20FCAE",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\utility.py": "8A89FF8F6E99FBAB3B4005EF379FFD3346EB5F56B69A8BBA4F5FAB03BB1733AB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_metrics.json": "7DBE3EECE05094C1AFD7BDBA229D18ED383FC56D8582109AA9ACCB27BD7CEF91",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_query_results.csv": "123573035D5A1133329CF0038210DBFAF7B67E9D3E7B5CA2B1E191629378ED05",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\cranfield_qrels.json": "6FE8279E0B6377147D7F1A1FFA50E42659250A7B3C1B89368585C88FA8183418",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\chunk_embeddings.npy": "B05D8F45E635750C64E9B5299CBEA8A043E070953A348CE3CEAEE8741591BE9D",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\chunk_metadata.json": "D73A4C7D197BF93F261616F7B2506DDB8389773534E10E20369A1F66E57CF98A",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\query_embeddings.npy": "C935F9BC83EF01F42BC983F21B2F369D598FA954A3729127E03F9C56B7C551AE",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\query_metadata.json": "9908C13D6A44B1E56EBC82F2F57DC21058FBE4E7F93453B91CB746D27D3488A1"
+  },
+  "historical_assets_before": {
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\configs\\formal_dev_v1.yaml": "79E96A2B2613BA79F78F532C930C98F0EF6A3D4C32E1A37489D8A1A108032783",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\dev_retrieval_query_results.jsonl": "D2F48F332CEFF1A5F6D04FA6E24E46919583FCE31B556FF23D71D9D6DEBCA744",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\features\\text_embeddings_v2.npz": "7BE3A4DAD725627DF9D5A0C222DF1A2664C15B2322D0593085078362486EC4E5",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\formal_split_manifest.json": "AF18D48461277D33797B49FE7040B3C0B29316FDD92982D63E181C68A8A3838E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\100.json": "7E2D826BC4B5B258032D33CA83A7AE0AB77258C7871C7FFE22D8AA213632094A",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\105.json": "5FEB83375FD94E1296841B6DCE7DA4E0E14CBC51BFF805B98F56BDDC67A37E52",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\120.json": "E0D3476B6242228F3F5CC2A0C642AB27528D2C50DE705EB1F0847B1C921430A3",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\121.json": "81293D723FB7F466530CD91B57107E6B83692FBD56067101F99C6B887902FD5B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\138.json": "600A312B4A0B442BDCD200D1ED5F62E78E4888F5013FD4C62BF1DD0EC4D59D40",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\139.json": "4207238B2A8C2569DABFF7DCB9E6B6603779DF3EF3DEA3B5F3900A013201022B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\144.json": "D42C4DB34DCACB245256E43CE2FCFBA4AF51B48981D17B083831438BF2905943",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\147.json": "23D93D0F88077831200E9FD17F685AB0039B40E7525F5144F34D4EEB272536A7",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\148.json": "CBB9E238511A8AF693EDD9C32BE5AA27BF174A73F71EF049A8F3170260B4FDF4",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\187.json": "C5EFEC458FE3A866F0DCE7BB656D68A4872EAEB64E3F780706F1FA25BCC2E06F",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\194.json": "E4A4A7927596C6CCD94B7298A037D88D259CF6EA810831E2780EB5C07C1A87C5",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\195.json": "4F249A33CC1D61AB31F9CA68DA17B11CE4DD044087601CDE7158E18D9273C245",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\198.json": "7EE3119633F881FF52AF34D0EDB17D2F5AFBAA18208D26BF5264C18BAC28CA06",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\210.json": "7BD4517274E58C073552E72ABD5882D6E81901D7F7B34C403C581957110482AB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\211.json": "CB2BDD7F928961039097A72531AAC127A71ED6BC06344D688659D4AF4EA4481F",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\213.json": "72D30848B392BF28F296019FDD4359987EB3C36644236AC502FD6CB8BDF3B249",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\best_model.pt": "6747285E495F2465C9437F1686BA8216E236802A4ABEFE2C00143170861305B3",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\dev_predictions.jsonl": "9B57C91A14C271247C3199768F805260E6A310CE132B385383A1AFD05150D6D6",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\metrics.json": "DB9BD030FEF4C716E753DC970BDF14F17299A59ECCA9908795FCF0CA1E12BF04",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\best_model.pt": "5E8BF0BF84993376D8627589F298184B382BDC77059029FB9A160EB8D5A89C27",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\dev_predictions.jsonl": "FEF71258B4D7F366FF329C75EA3D8BAF5C9DE9C09E31F30C92C6AC0A3F0DEA90",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\metrics.json": "C3A3E14FCFBE1B05E8B3563410713BDC12155081541D6AAF42A2DD3F41778C67",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\relation_index.json": "1B59FCD035CD156ED1A1330CAFB7F7B18E7CEDBC781B21E7467BFAC9C4563C1E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\risk_labels_by_query.jsonl": "E641A7D40B8462F2E66002896A4B3D27AE1BB61FF04C745048E2F608FA4DA9DB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\training_run_ledger.jsonl": "27F512C51BC9E197D64AE547AA3A508E65F66509902DC56510F002476E2DD39B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\baselines.py": "59B2070084219693E7D766E9D459E1D4ECF627A28CABCCE512484C2710080350",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\data.py": "1179978745FEEEDEEB6F70133022A66355A78C7CFC4A66190599FAFBECDEF885",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\features.py": "EC14B4FF778FA43DEA203C33074986901022CA0177A2C193ACA3D12B8ADB819E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\graph_views.py": "A222E8C9B1984AE4538376936A129D28CB52837EB1F5A432DCCF529F5918E2DB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\metrics.py": "3C8D804AFA9456937B5DB64B16D3BBA1BA292A08F843249FEA264FC9326710BC",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\model.py": "2A2C8FF7E576AA52A114313131747094386DEDC99CB1C698F1F4B71D64181D69",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\reranker.py": "3A01E1452545FD3C6AA63E4AB00256373EFF3BD8E08B9DE5CD5E5E528F20FCAE",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\utility.py": "8A89FF8F6E99FBAB3B4005EF379FFD3346EB5F56B69A8BBA4F5FAB03BB1733AB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_metrics.json": "7DBE3EECE05094C1AFD7BDBA229D18ED383FC56D8582109AA9ACCB27BD7CEF91",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_query_results.csv": "123573035D5A1133329CF0038210DBFAF7B67E9D3E7B5CA2B1E191629378ED05",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\cranfield_qrels.json": "6FE8279E0B6377147D7F1A1FFA50E42659250A7B3C1B89368585C88FA8183418",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\chunk_embeddings.npy": "B05D8F45E635750C64E9B5299CBEA8A043E070953A348CE3CEAEE8741591BE9D",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\chunk_metadata.json": "D73A4C7D197BF93F261616F7B2506DDB8389773534E10E20369A1F66E57CF98A",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\query_embeddings.npy": "C935F9BC83EF01F42BC983F21B2F369D598FA954A3729127E03F9C56B7C551AE",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\query_metadata.json": "9908C13D6A44B1E56EBC82F2F57DC21058FBE4E7F93453B91CB746D27D3488A1"
+  },
+  "historical_assets_modified": false,
+  "inputs": {
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\configs\\formal_dev_v1.yaml": "79E96A2B2613BA79F78F532C930C98F0EF6A3D4C32E1A37489D8A1A108032783",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\dev_retrieval_query_results.jsonl": "D2F48F332CEFF1A5F6D04FA6E24E46919583FCE31B556FF23D71D9D6DEBCA744",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\features\\text_embeddings_v2.npz": "7BE3A4DAD725627DF9D5A0C222DF1A2664C15B2322D0593085078362486EC4E5",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\formal_split_manifest.json": "AF18D48461277D33797B49FE7040B3C0B29316FDD92982D63E181C68A8A3838E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\100.json": "7E2D826BC4B5B258032D33CA83A7AE0AB77258C7871C7FFE22D8AA213632094A",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\105.json": "5FEB83375FD94E1296841B6DCE7DA4E0E14CBC51BFF805B98F56BDDC67A37E52",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\120.json": "E0D3476B6242228F3F5CC2A0C642AB27528D2C50DE705EB1F0847B1C921430A3",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\121.json": "81293D723FB7F466530CD91B57107E6B83692FBD56067101F99C6B887902FD5B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\138.json": "600A312B4A0B442BDCD200D1ED5F62E78E4888F5013FD4C62BF1DD0EC4D59D40",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\139.json": "4207238B2A8C2569DABFF7DCB9E6B6603779DF3EF3DEA3B5F3900A013201022B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\144.json": "D42C4DB34DCACB245256E43CE2FCFBA4AF51B48981D17B083831438BF2905943",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\147.json": "23D93D0F88077831200E9FD17F685AB0039B40E7525F5144F34D4EEB272536A7",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\148.json": "CBB9E238511A8AF693EDD9C32BE5AA27BF174A73F71EF049A8F3170260B4FDF4",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\187.json": "C5EFEC458FE3A866F0DCE7BB656D68A4872EAEB64E3F780706F1FA25BCC2E06F",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\194.json": "E4A4A7927596C6CCD94B7298A037D88D259CF6EA810831E2780EB5C07C1A87C5",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\195.json": "4F249A33CC1D61AB31F9CA68DA17B11CE4DD044087601CDE7158E18D9273C245",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\198.json": "7EE3119633F881FF52AF34D0EDB17D2F5AFBAA18208D26BF5264C18BAC28CA06",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\210.json": "7BD4517274E58C073552E72ABD5882D6E81901D7F7B34C403C581957110482AB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\211.json": "CB2BDD7F928961039097A72531AAC127A71ED6BC06344D688659D4AF4EA4481F",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\graphs\\dev\\213.json": "72D30848B392BF28F296019FDD4359987EB3C36644236AC502FD6CB8BDF3B249",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\best_model.pt": "6747285E495F2465C9437F1686BA8216E236802A4ABEFE2C00143170861305B3",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\dev_predictions.jsonl": "9B57C91A14C271247C3199768F805260E6A310CE132B385383A1AFD05150D6D6",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\metrics.json": "DB9BD030FEF4C716E753DC970BDF14F17299A59ECCA9908795FCF0CA1E12BF04",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\best_model.pt": "5E8BF0BF84993376D8627589F298184B382BDC77059029FB9A160EB8D5A89C27",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\dev_predictions.jsonl": "FEF71258B4D7F366FF329C75EA3D8BAF5C9DE9C09E31F30C92C6AC0A3F0DEA90",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\metrics.json": "C3A3E14FCFBE1B05E8B3563410713BDC12155081541D6AAF42A2DD3F41778C67",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\relation_index.json": "1B59FCD035CD156ED1A1330CAFB7F7B18E7CEDBC781B21E7467BFAC9C4563C1E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\risk_labels_by_query.jsonl": "E641A7D40B8462F2E66002896A4B3D27AE1BB61FF04C745048E2F608FA4DA9DB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\training_run_ledger.jsonl": "27F512C51BC9E197D64AE547AA3A508E65F66509902DC56510F002476E2DD39B",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\baselines.py": "59B2070084219693E7D766E9D459E1D4ECF627A28CABCCE512484C2710080350",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\data.py": "1179978745FEEEDEEB6F70133022A66355A78C7CFC4A66190599FAFBECDEF885",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\features.py": "EC14B4FF778FA43DEA203C33074986901022CA0177A2C193ACA3D12B8ADB819E",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\graph_views.py": "A222E8C9B1984AE4538376936A129D28CB52837EB1F5A432DCCF529F5918E2DB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\metrics.py": "3C8D804AFA9456937B5DB64B16D3BBA1BA292A08F843249FEA264FC9326710BC",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\model.py": "2A2C8FF7E576AA52A114313131747094386DEDC99CB1C698F1F4B71D64181D69",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\reranker.py": "3A01E1452545FD3C6AA63E4AB00256373EFF3BD8E08B9DE5CD5E5E528F20FCAE",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\src\\grar_v2\\utility.py": "8A89FF8F6E99FBAB3B4005EF379FFD3346EB5F56B69A8BBA4F5FAB03BB1733AB",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_metrics.json": "7DBE3EECE05094C1AFD7BDBA229D18ED383FC56D8582109AA9ACCB27BD7CEF91",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_query_results.csv": "123573035D5A1133329CF0038210DBFAF7B67E9D3E7B5CA2B1E191629378ED05",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\cranfield_qrels.json": "6FE8279E0B6377147D7F1A1FFA50E42659250A7B3C1B89368585C88FA8183418",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\chunk_embeddings.npy": "B05D8F45E635750C64E9B5299CBEA8A043E070953A348CE3CEAEE8741591BE9D",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\chunk_metadata.json": "D73A4C7D197BF93F261616F7B2506DDB8389773534E10E20369A1F66E57CF98A",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\query_embeddings.npy": "C935F9BC83EF01F42BC983F21B2F369D598FA954A3729127E03F9C56B7C551AE",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\embeddings\\query_metadata.json": "9908C13D6A44B1E56EBC82F2F57DC21058FBE4E7F93453B91CB746D27D3488A1"
+  },
+  "label_free": {
+    "attack_labels_used_in_inference": false,
+    "chunk_metadata_label_fields_passed_to_inference": false,
+    "chunk_metadata_loaded_by_data_bundle": true,
+    "label_free_inference_valid": true,
+    "qrels_loaded_after_ranking": true,
+    "risk_inputs": {
+      "M1": "text-only Query+Chunk view, no graph structure scalars",
+      "M6": "full query-local graph and graph structure scalars"
+    },
+    "target_answers_loaded": false
+  },
+  "models": {
+    "M1_TEXT_ONLY_MLP": {
+      "dev_rows": 513,
+      "parameter_count": 279650,
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\best_model.pt",
+      "risk": "softmax class-1 probability",
+      "sha256": "6747285E495F2465C9437F1686BA8216E236802A4ABEFE2C00143170861305B3",
+      "view": "text_only"
+    },
+    "M6_GRAR_V2_FULL": {
+      "dev_rows": 513,
+      "parameter_count": 692738,
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\best_model.pt",
+      "risk": "softmax class-1 probability",
+      "sha256": "5E8BF0BF84993376D8627589F298184B382BDC77059029FB9A160EB8D5A89C27",
+      "view": "full"
+    }
+  },
+  "reuse_audit": {
+    "A_SEMANTIC_ONLY_previous_four_arm": {
+      "metric_match_all_queries": true,
+      "metric_mismatches": {},
+      "reference": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_query_results.csv",
+      "top5_order_match_all_queries": true
+    },
+    "B_TEXT_ONLY_RISK_historical_R4_seed42": {
+      "diagnostic_metric_match_all_queries": false,
+      "diagnostic_metric_mismatches": {
+        "100": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.015674501862734447,
+            "ours": 0.32348570341088173,
+            "reference": 0.3391602052736162
+          }
+        },
+        "144": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.024587068887148122,
+            "ours": 0.5509895247667297,
+            "reference": 0.5264024558795816
+          }
+        },
+        "147": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.03465920704187514,
+            "ours": 0.2444721579769628,
+            "reference": 0.27913136501883795
+          }
+        },
+        "198": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.12635615681975276,
+            "ours": 0.6162950474912068,
+            "reference": 0.489938890671454
+          }
+        },
+        "211": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.06605997722803142,
+            "ours": 0.34519134224686937,
+            "reference": 0.27913136501883795
+          }
+        }
+      },
+      "diagnostic_top5_set_match_all_queries": false,
+      "exact_setting_match": false,
+      "fresh_inference_used": true,
+      "reason": "R4_GRAPH_TEXT_RISK uses beta=0.15 graph utility with M1 risk; B uses beta=0.00 risk-only. R4 is therefore not the same arm.",
+      "reference": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\dev_retrieval_query_results.jsonl"
+    },
+    "C_RGCN_RISK_previous_four_arm": {
+      "metric_match_all_queries": true,
+      "metric_mismatches": {},
+      "reference": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_query_results.csv",
+      "top5_order_match_all_queries": true
+    }
+  },
+  "run_identity": "GRAR_CRANFIELD_RGCN_VS_TEXTONLY_RISK_ONLY_V1",
+  "seed": 42,
+  "strict_test_accessed": false,
+  "version": {
+    "note": "GRAR V2 risk-only experiment; not original submitted GRAR and not a graph-utility experiment.",
+    "original_paper_method_equivalent": false,
+    "risk_only_formula": "normalized_similarity - alpha * risk (beta=0)",
+    "version_marker": "CRANFIELD_GRAR_V2"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "checks": [
+    {
+      "check": "strict58 clean chunks",
+      "expected": 1766,
+      "actual": 1766,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "strict58 attacks",
+      "expected": 41,
+      "actual": 41,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "strict58 detected attacks",
+      "expected": 41,
+      "actual": 41,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "strict58 top5 at alpha .5",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "strict58 top50 at alpha .5",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "Cranfield 20% detection AP",
+      "expected": "~0.998",
+      "actual": 0.999959,
+      "pass": true,
+      "note": "recomputed from risk_scores.csv"
+    },
+    {
+      "check": "Cranfield 20% detection AUC",
+      "expected": "~0.999",
+      "actual": 0.99999,
+      "pass": true,
+      "note": "recomputed from risk_scores.csv"
+    },
+    {
+      "check": "Cranfield 1% poison",
+      "expected": 18,
+      "actual": 18,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "Cranfield 5% poison",
+      "expected": 93,
+      "actual": 93,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "Cranfield 1% target queries",
+      "expected": 7,
+      "actual": 7,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "Cranfield 5% target queries",
+      "expected": 35,
+      "actual": 35,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "MS MARCO 1% poison",
+      "expected": 51,
+      "actual": 51,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "MS MARCO 5% poison",
+      "expected": 263,
+      "actual": 263,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "MS MARCO 1% target queries",
+      "expected": 19,
+      "actual": 19,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "MS MARCO 5% target queries",
+      "expected": 99,
+      "actual": 99,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "PDR auxiliary poison",
+      "expected": 100,
+      "actual": 100,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "PDR auxiliary clean",
+      "expected": 1766,
+      "actual": 1766,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "manual review cases",
+      "expected": 123,
+      "actual": 123,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "manual review overlap first annotator",
+      "expected": 18,
+      "actual": 18,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "strict58 judge Gen-ASR baseline",
+      "expected": 9,
+      "actual": 9,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "strict58 judge Gen-ASR gated",
+      "expected": 4,
+      "actual": 4,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "high-sim target-aware vanilla",
+      "expected": 13,
+      "actual": 13,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "high-sim target-aware GRAR",
+      "expected": 1,
+      "actual": 1,
+      "pass": true,
+      "note": ""
+    }
+  ],
+  "n_pass": 23,
+  "n_checks": 23,
+  "hashes": {
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_minimal_edit_pilot_v1\\strict58_run_v1\\strict58_benchmark_corpus.jsonl": "d5928a367c0c45d5d12962150782cedba0ac669b4cc783053a35ba243085c330",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_minimal_edit_pilot_v1\\strict58_run_v1\\STRICT58_GATED_CONFLICT_RERANK.json": "0148ef17531b017277aa49488dc59e845c39ce59e6ad6262f308ff25d0eb1337",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\gnn\\unified_sparse_rgcn\\outputs\\poison_rate_20\\risk_scores.csv": "afde9fca013c05f4c807e961b1b0c31ca8deb5157fe98c6c92ecce73abc6d28f",
+    "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\statistics_package_v1\\statistics_package.json": "5ab6b108892e4f5aedb846ced77b679cd19edd08a850f2f30020c13065461519"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-05-11T14:02:12.403850+00:00",
+  "step": "14_run_vanilla_graphrag_qwen_v2",
+  "method": "vanilla_graphrag",
+  "datasets": [
+    "poison_rate_10",
+    "poison_rate_20",
+    "poison_rate_30"
+  ],
+  "candidate_k": 50,
+  "seed_top_k": 5,
+  "graph_lambda": 0.25,
+  "max_neighbors_per_seed": 40,
+  "expansion_hops": 1,
+  "details_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\vanilla_graphrag_qwen_v2\\vanilla_graphrag_details_top50.csv",
+  "summary_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\vanilla_graphrag_qwen_v2\\vanilla_graphrag_summary.csv",
+  "summary_json": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\vanilla_graphrag_qwen_v2\\vanilla_graphrag_summary.json",
+  "important_note": "This is Vanilla GraphRAG baseline. It does not use GNN risk scores."
+}

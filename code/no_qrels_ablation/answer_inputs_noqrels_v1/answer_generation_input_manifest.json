@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-11-30T10:28:02.480763+00:00",
+  "num_cases": 2025,
+  "arms": [
+    "vanilla_rag",
+    "mlp_textonly_risk",
+    "grar_noqrels"
+  ],
+  "top_k": 5,
+  "source_detail_files": {
+    "vanilla_rag": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_no_qrels_ablation_v1\\retrieval_noqrels\\retrieval_details_top50.csv",
+    "mlp_textonly_risk": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_no_qrels_ablation_v1\\retrieval_mlp\\retrieval_details_top50.csv",
+    "grar_noqrels": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_no_qrels_ablation_v1\\retrieval_noqrels\\retrieval_details_top50.csv"
+  }
+}

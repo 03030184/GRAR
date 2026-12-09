@@ -1,0 +1,125 @@
+[
+  {
+    "dataset_name": "poison_rate_10",
+    "method": "vanilla_rag",
+    "PRR@5": 0.14533333333333334
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "method": "entity_connectivity",
+    "PRR@5": 0.18733333333333332,
+    "AnyPoisonHit@5": 0.5766666666666667
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.7302,
+    "AUPRC_test_ci95": 0.037,
+    "PRR@5": 0.028000000000000014,
+    "AnyPoisonHit@5": 0.11666666666666667
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "method": "rgcn_shuffled_relations",
+    "AUPRC_test_mean": 0.1949,
+    "AUPRC_test_ci95": 0.0783,
+    "PRR@5": 0.12066666666666657,
+    "AnyPoisonHit@5": 0.44333333333333336
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "method": "trustrag_style",
+    "PRR@5": 0.14466666666666667,
+    "AnyPoisonHit@5": 0.49666666666666665
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 1.0,
+    "AUPRC_test_ci95": 0.0,
+    "PRR@5": 0.0,
+    "AnyPoisonHit@5": 0.0
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "vanilla_rag",
+    "PRR@5": 0.27800000000000114
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "entity_connectivity",
+    "PRR@5": 0.3553333333333346,
+    "AnyPoisonHit@5": 0.8333333333333334
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.8265,
+    "AUPRC_test_ci95": 0.0066,
+    "PRR@5": 0.05199999999999996,
+    "AnyPoisonHit@5": 0.17
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "rgcn_shuffled_relations",
+    "AUPRC_test_mean": 0.5684,
+    "AUPRC_test_ci95": 0.0519,
+    "PRR@5": 0.09733333333333317,
+    "AnyPoisonHit@5": 0.32
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "trustrag_style",
+    "PRR@5": 0.28,
+    "AnyPoisonHit@5": 0.7566666666666667
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 1.0,
+    "AUPRC_test_ci95": 0.0,
+    "PRR@5": 0.0006666666666666668,
+    "AnyPoisonHit@5": 0.0033333333333333335
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "vanilla_rag",
+    "PRR@5": 0.34266666666666706
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "entity_connectivity",
+    "PRR@5": 0.4566666666666664,
+    "AnyPoisonHit@5": 0.84
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.901,
+    "AUPRC_test_ci95": 0.0133,
+    "PRR@5": 0.06933333333333329,
+    "AnyPoisonHit@5": 0.19666666666666666
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "rgcn_shuffled_relations",
+    "AUPRC_test_mean": 0.7893,
+    "AUPRC_test_ci95": 0.0319,
+    "PRR@5": 0.09066666666666658,
+    "AnyPoisonHit@5": 0.25333333333333335
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "trustrag_style",
+    "PRR@5": 0.342,
+    "AnyPoisonHit@5": 0.7733333333333333
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 1.0,
+    "AUPRC_test_ci95": 0.0,
+    "PRR@5": 0.0006666666666666668,
+    "AnyPoisonHit@5": 0.0033333333333333335
+  }
+]

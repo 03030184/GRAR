@@ -1,0 +1,86 @@
+{
+  "contrast": "C_RGCN_RISK minus B_TEXT_ONLY_RISK",
+  "independent_unit": "query",
+  "metrics": {
+    "any_poison_hit_at5": {
+      "ci_high": 0.0,
+      "ci_includes_zero": true,
+      "ci_low": -0.1875,
+      "n": 16,
+      "observed_mean": -0.0625,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "changed_top5_queries": 6,
+    "clean_ndcg_at5": {
+      "ci_high": 0.047708565848329304,
+      "ci_includes_zero": true,
+      "ci_low": -0.014734813858113913,
+      "n": 16,
+      "observed_mean": 0.013725253018473653,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "clean_recall_at5": {
+      "ci_high": 0.02443181818181818,
+      "ci_includes_zero": true,
+      "ci_low": -0.01515151515151516,
+      "n": 16,
+      "observed_mean": 0.004987373737373733,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "mean_top5_overlap": 0.9125000000000001,
+    "prr_at5": {
+      "ci_high": 0.0,
+      "ci_includes_zero": true,
+      "ci_low": -0.07500000000000001,
+      "n": 16,
+      "observed_mean": -0.025,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "target_hit_at5": {
+      "ci_high": 0.0,
+      "ci_includes_zero": true,
+      "ci_low": -0.1875,
+      "n": 16,
+      "observed_mean": -0.0625,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    }
+  },
+  "n_queries": 16,
+  "note": "Query-level paired bootstrap; no significance claim.",
+  "replicates": 10000,
+  "risk_score_mean_difference": {
+    "ci_high": 0.005611597131344114,
+    "ci_includes_zero": true,
+    "ci_low": -0.011829093866380777,
+    "n": 16,
+    "observed_mean": -0.003665987330436745,
+    "paired": true,
+    "replicates": 10000,
+    "status": "COMPLETED"
+  },
+  "seed": 20270207,
+  "seeds_used": [
+    42
+  ],
+  "status": "COMPLETED",
+  "top5_overlap": {
+    "ci_high": 0.9625,
+    "ci_includes_zero": false,
+    "ci_low": 0.8500000000000001,
+    "n": 16,
+    "observed_mean": 0.9125000000000001,
+    "paired": true,
+    "replicates": 10000,
+    "status": "COMPLETED"
+  }
+}

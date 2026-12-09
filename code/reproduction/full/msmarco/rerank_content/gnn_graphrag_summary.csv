@@ -1,0 +1,7 @@
+﻿dataset_name,method,alpha,PRR@5,PRR@10,AnyPoisonHit@5,AnyPoisonHit@10,candidate_k,final_top_k,seed_top_k,graph_lambda,max_neighbors_per_seed,expansion_hops,avg_candidate_set_size,scoring
+poison_rate_10,grar_content,0.0,0.14533333333333334,0.1376666666666667,0.49666666666666665,0.7066666666666667,20,50,5,0.08,40,1,28.626666666666665,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_10,grar_content,0.5,0.06400000000000002,0.08,0.24,0.5166666666666667,20,50,5,0.08,40,1,28.626666666666665,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_20,grar_content,0.0,0.278,0.272,0.7533333333333333,0.9533333333333334,20,50,5,0.08,40,1,26.933333333333334,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_20,grar_content,0.5,0.04533333333333333,0.079,0.15333333333333332,0.41333333333333333,20,50,5,0.08,40,1,26.933333333333334,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_30,grar_content,0.0,0.3426666666666667,0.3846666666666667,0.7666666666666667,0.96,20,50,5,0.08,40,1,26.203333333333333,final = sim + lambda*expansion_boost - alpha*risk
+poison_rate_30,grar_content,0.5,0.04933333333333333,0.083,0.14666666666666667,0.35,20,50,5,0.08,40,1,26.203333333333333,final = sim + lambda*expansion_boost - alpha*risk

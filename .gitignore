@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets / local configuration
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa
+id_ed25519
+credentials.json
+
+# Data and model artifacts (not redistributed)
+data/
+datasets/
+embeddings/
+corpora/
+checkpoints/
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.parquet
+*.feather
+*.sqlite
+*.db
+*.index
+*.faiss
+*.jsonl
+*.log
+
+# Fabric local material
+crypto-config/
+organizations/
+wallet/
+wallets/
+node_modules/
+vendor/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

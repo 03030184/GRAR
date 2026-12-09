@@ -1,0 +1,13 @@
+{
+  "task": "POISONEDRAG_STYLE_AUXILIARY",
+  "n_clean": 1766,
+  "n_poison": 100,
+  "n_queries": 100,
+  "construction": "query + target_false_answer + existing typed poison text",
+  "splits": {
+    "train": 60,
+    "val": 20,
+    "test": 20
+  },
+  "note": "Auxiliary comparability benchmark; typed-poison main data remains unchanged."
+}

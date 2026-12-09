@@ -1,0 +1,7 @@
+{
+  "num_chunks": 100000,
+  "sampling_rule": "ordered pass over train parquets, md5 dedup, prefix nesting",
+  "source": "E:\\ms_marco",
+  "file": "clean_chunks_100k.json",
+  "nested_with": "scaling/corpora/clean_chunks_25k.json and clean_chunks_50k.json"
+}

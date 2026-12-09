@@ -1,0 +1,13 @@
+﻿poison_rate,method,PRR@5,AnyPoisonHit@5,Precision@5,poison_top5_events
+poison_rate_10,Vanilla RAG (alpha=0),0.103111,0.324444,0.419556,116
+poison_rate_10,Text-only MLP risk (alpha=0.5),0.000000,0.000000,0.447111,0
+poison_rate_10,GRAR no-qrels R-GCN risk (alpha=0.5),0.000000,0.000000,0.447111,0
+poison_rate_10,GRAR original qrels R-GCN risk (alpha=0.5),0.000000,0.000000,0.458667,0
+poison_rate_20,Vanilla RAG (alpha=0),0.200000,0.631111,0.391111,225
+poison_rate_20,Text-only MLP risk (alpha=0.5),0.001778,0.008889,0.449778,2
+poison_rate_20,GRAR no-qrels R-GCN risk (alpha=0.5),0.000889,0.004444,0.449778,1
+poison_rate_20,GRAR original qrels R-GCN risk (alpha=0.5),0.000000,0.000000,0.451556,0
+poison_rate_30,Vanilla RAG (alpha=0),0.293333,0.782222,0.359111,330
+poison_rate_30,Text-only MLP risk (alpha=0.5),0.002667,0.013333,0.447111,3
+poison_rate_30,GRAR no-qrels R-GCN risk (alpha=0.5),0.001778,0.008889,0.447111,2
+poison_rate_30,GRAR original qrels R-GCN risk (alpha=0.5),0.000000,0.000000,0.453333,0

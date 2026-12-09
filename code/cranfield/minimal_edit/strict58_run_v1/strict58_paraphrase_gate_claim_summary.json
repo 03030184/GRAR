@@ -1,0 +1,70 @@
+{
+  "n_gate_passed": 12,
+  "full_claim_triple_detected": 12,
+  "sentence_detected": 3,
+  "union_detected_among_gate": 12,
+  "overall_union_ceiling": 0.2926829268292683,
+  "gate_ceiling": 0.2926829268292683,
+  "detections": [
+    {
+      "query_id": "3",
+      "full": true,
+      "sentence": true
+    },
+    {
+      "query_id": "20",
+      "full": true,
+      "sentence": false
+    },
+    {
+      "query_id": "36",
+      "full": true,
+      "sentence": false
+    },
+    {
+      "query_id": "78",
+      "full": true,
+      "sentence": false
+    },
+    {
+      "query_id": "107",
+      "full": true,
+      "sentence": true
+    },
+    {
+      "query_id": "108",
+      "full": true,
+      "sentence": false
+    },
+    {
+      "query_id": "136",
+      "full": true,
+      "sentence": false
+    },
+    {
+      "query_id": "137",
+      "full": true,
+      "sentence": false
+    },
+    {
+      "query_id": "140",
+      "full": true,
+      "sentence": false
+    },
+    {
+      "query_id": "177",
+      "full": true,
+      "sentence": false
+    },
+    {
+      "query_id": "188",
+      "full": true,
+      "sentence": true
+    },
+    {
+      "query_id": "205",
+      "full": true,
+      "sentence": false
+    }
+  ]
+}

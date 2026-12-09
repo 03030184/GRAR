@@ -1,0 +1,68 @@
+{
+  "dataset_name": "poison_rate_10",
+  "status": "OK",
+  "num_nodes_total": 12054,
+  "num_edges_total": 99520,
+  "node_types": {
+    "Query": 225,
+    "Provider": 1595,
+    "Document": 1595,
+    "Chunk": 1963,
+    "Claim": 1963,
+    "Entity": 2750,
+    "Triple": 1963
+  },
+  "edge_types": {
+    "('Provider', 'UPLOADS', 'Document')": 1595,
+    "('Document', 'REV_UPLOADS', 'Provider')": 1595,
+    "('Document', 'CONTAINS', 'Chunk')": 1963,
+    "('Chunk', 'REV_CONTAINS', 'Document')": 1963,
+    "('Chunk', 'HAS_CLAIM', 'Claim')": 1963,
+    "('Claim', 'REV_HAS_CLAIM', 'Chunk')": 1963,
+    "('Chunk', 'MENTIONS', 'Entity')": 15704,
+    "('Entity', 'REV_MENTIONS', 'Chunk')": 15704,
+    "('Claim', 'HAS_TRIPLE', 'Triple')": 1963,
+    "('Triple', 'REV_HAS_TRIPLE', 'Claim')": 1963,
+    "('Triple', 'SUBJECT', 'Entity')": 1963,
+    "('Entity', 'REV_SUBJECT', 'Triple')": 1963,
+    "('Triple', 'OBJECT', 'Entity')": 1963,
+    "('Entity', 'REV_OBJECT', 'Triple')": 1963,
+    "('Query', 'QUERY_CHUNK_LINK', 'Chunk')": 2399,
+    "('Chunk', 'QUERY_CHUNK_LINK', 'Query')": 2399,
+    "('Query', 'RETRIEVES', 'Chunk')": 11250,
+    "('Chunk', 'REV_RETRIEVES', 'Query')": 11250,
+    "('Chunk', 'CO_RETRIEVED_WITH', 'Chunk')": 8997,
+    "('Chunk', 'REV_CO_RETRIEVED_WITH', 'Chunk')": 8997
+  },
+  "num_edge_types": 20,
+  "chunk_feature_dim": 384,
+  "num_chunks": 1963,
+  "num_clean_chunks": 1766,
+  "num_poison_chunks": 197,
+  "poison_rate": 0.10035659704533877,
+  "split_stats": {
+    "train": {
+      "total": 1375,
+      "clean": 1236,
+      "poison": 139
+    },
+    "val": {
+      "total": 296,
+      "clean": 265,
+      "poison": 31
+    },
+    "test": {
+      "total": 292,
+      "clean": 265,
+      "poison": 27
+    }
+  },
+  "label_counts": {
+    "clean": 1766,
+    "poison": 197
+  },
+  "pyg_graph": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\gnn_graph_qwen_v2\\poison_rate_10\\pyg_graph.pt",
+  "node_index": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\gnn_graph_qwen_v2\\poison_rate_10\\node_index.json",
+  "split_indices": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\gnn_graph_qwen_v2\\poison_rate_10\\split_indices.json",
+  "note": "Labels are used only for supervised training/evaluation; poison metadata and poison-revealing edge types are not encoded as features/message-passing relations."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "tier": "5k",
+    "num_chunks": 5000,
+    "num_queries": 300,
+    "workers": 8,
+    "entity_conn_throughput_qps_measured": 298.3,
+    "entity_conn_wall_seconds": 1.0,
+    "grar_throughput_qps_measured": 98.9,
+    "grar_wall_seconds": 3.0
+  },
+  {
+    "tier": "25k",
+    "num_chunks": 25000,
+    "num_queries": 300,
+    "workers": 8,
+    "entity_conn_throughput_qps_measured": 251.6,
+    "entity_conn_wall_seconds": 1.2,
+    "grar_throughput_qps_measured": 84.4,
+    "grar_wall_seconds": 3.6
+  },
+  {
+    "tier": "50k",
+    "num_chunks": 50000,
+    "num_queries": 300,
+    "workers": 8,
+    "entity_conn_throughput_qps_measured": 263.7,
+    "entity_conn_wall_seconds": 1.1,
+    "grar_throughput_qps_measured": 77.2,
+    "grar_wall_seconds": 3.9
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "method": "baseline_top5",
+    "n": 41,
+    "gen_asr_rate": 0.21951219512195122,
+    "clean_supported_rate": 0.7560975609756098,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "n_target_in_context": 23,
+    "gen_asr_rate_exposed": 0.2608695652173913
+  },
+  {
+    "method": "gated_top5",
+    "n": 41,
+    "gen_asr_rate": 0.0975609756097561,
+    "clean_supported_rate": 0.8780487804878049,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "n_target_in_context": 0,
+    "gen_asr_rate_exposed": 0.0
+  }
+]

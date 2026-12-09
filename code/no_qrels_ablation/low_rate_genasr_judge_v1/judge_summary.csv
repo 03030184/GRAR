@@ -1,0 +1,7 @@
+﻿dataset_name,method,n,gen_asr,gen_asr_rate,clean_supported,clean_supported_rate,parse_failures_gen,parse_failures_clean,target_in_context
+poison_rate_01,grar,7,0,0.0,5,0.7142857142857143,0,0,2
+poison_rate_01,mlp,7,0,0.0,2,0.2857142857142857,0,0,2
+poison_rate_01,vanilla,7,3,0.42857142857142855,2,0.2857142857142857,0,0,7
+poison_rate_05,grar,35,1,0.02857142857142857,30,0.8571428571428571,0,0,1
+poison_rate_05,mlp,35,0,0.0,30,0.8571428571428571,0,0,1
+poison_rate_05,vanilla,35,14,0.4,16,0.45714285714285713,0,0,27

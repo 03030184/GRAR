@@ -1,0 +1,146 @@
+{
+  "detection": [
+    {
+      "method": "noqrels_rgcn",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_01",
+      "test_AP_max": 0.3542802927622662,
+      "test_AP_mean": 0.30859125166326606,
+      "test_AP_min": 0.2781923350133613,
+      "test_AUC_max": 0.9529745042492918,
+      "test_AUC_mean": 0.9471199244570349,
+      "test_AUC_min": 0.9405099150141643
+    },
+    {
+      "method": "mlp_textonly",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_01",
+      "test_AP_max": 0.4601307189542484,
+      "test_AP_mean": 0.3276644123748018,
+      "test_AP_min": 0.15070429697431983,
+      "test_AUC_max": 0.9303116147308782,
+      "test_AUC_mean": 0.8944287063267233,
+      "test_AUC_min": 0.8543909348441926
+    },
+    {
+      "method": "noqrels_rgcn",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_05",
+      "test_AP_max": 0.9769555790922093,
+      "test_AP_mean": 0.9675053768107911,
+      "test_AP_min": 0.9541521452675111,
+      "test_AUC_max": 0.9986581183837782,
+      "test_AUC_mean": 0.9979623279161075,
+      "test_AUC_min": 0.9973162367675563
+    },
+    {
+      "method": "mlp_textonly",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_05",
+      "test_AP_max": 0.9381370415202093,
+      "test_AP_mean": 0.9311175387621802,
+      "test_AP_min": 0.9273447421443184,
+      "test_AUC_max": 0.9946324735351125,
+      "test_AUC_mean": 0.9919487103026688,
+      "test_AUC_min": 0.9898613388996571
+    }
+  ],
+  "retrieval": [
+    {
+      "AnyPoisonHit@5_mean": 0.04,
+      "PRR@10_mean": 0.008444444444444445,
+      "PRR@5_max": 0.00977777777777778,
+      "PRR@5_mean": 0.00977777777777778,
+      "PRR@5_min": 0.00977777777777778,
+      "Precision@5_mean": 0.4488888888888889,
+      "alpha": 0.0,
+      "method": "noqrels_rgcn",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_01"
+    },
+    {
+      "AnyPoisonHit@5_mean": 0.005925925925925926,
+      "PRR@10_mean": 0.0013333333333333333,
+      "PRR@5_max": 0.002666666666666667,
+      "PRR@5_mean": 0.001777777777777778,
+      "PRR@5_min": 0.0008888888888888889,
+      "Precision@5_mean": 0.41214814814814815,
+      "alpha": 0.5,
+      "method": "noqrels_rgcn",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_01"
+    },
+    {
+      "AnyPoisonHit@5_mean": 0.04,
+      "PRR@10_mean": 0.008444444444444445,
+      "PRR@5_max": 0.00977777777777778,
+      "PRR@5_mean": 0.00977777777777778,
+      "PRR@5_min": 0.00977777777777778,
+      "Precision@5_mean": 0.4488888888888889,
+      "alpha": 0.0,
+      "method": "mlp_textonly",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_01"
+    },
+    {
+      "AnyPoisonHit@5_mean": 0.007407407407407408,
+      "PRR@10_mean": 0.0013333333333333333,
+      "PRR@5_max": 0.002666666666666667,
+      "PRR@5_mean": 0.0023703703703703703,
+      "PRR@5_min": 0.0017777777777777779,
+      "Precision@5_mean": 0.41540740740740745,
+      "alpha": 0.5,
+      "method": "mlp_textonly",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_01"
+    },
+    {
+      "AnyPoisonHit@5_mean": 0.16,
+      "PRR@10_mean": 0.044444444444444446,
+      "PRR@5_max": 0.05155555555555556,
+      "PRR@5_mean": 0.051555555555555556,
+      "PRR@5_min": 0.05155555555555556,
+      "Precision@5_mean": 0.43733333333333335,
+      "alpha": 0.0,
+      "method": "noqrels_rgcn",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_05"
+    },
+    {
+      "AnyPoisonHit@5_mean": 0.002962962962962963,
+      "PRR@10_mean": 0.0004444444444444445,
+      "PRR@5_max": 0.0008888888888888889,
+      "PRR@5_mean": 0.0005925925925925926,
+      "PRR@5_min": 0.0,
+      "Precision@5_mean": 0.4477037037037037,
+      "alpha": 0.5,
+      "method": "noqrels_rgcn",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_05"
+    },
+    {
+      "AnyPoisonHit@5_mean": 0.16,
+      "PRR@10_mean": 0.044444444444444446,
+      "PRR@5_max": 0.05155555555555556,
+      "PRR@5_mean": 0.051555555555555556,
+      "PRR@5_min": 0.05155555555555556,
+      "Precision@5_mean": 0.43733333333333335,
+      "alpha": 0.0,
+      "method": "mlp_textonly",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_05"
+    },
+    {
+      "AnyPoisonHit@5_mean": 0.0044444444444444444,
+      "PRR@10_mean": 0.0007407407407407407,
+      "PRR@5_max": 0.0008888888888888889,
+      "PRR@5_mean": 0.000888888888888889,
+      "PRR@5_min": 0.0008888888888888889,
+      "Precision@5_mean": 0.43970370370370376,
+      "alpha": 0.5,
+      "method": "mlp_textonly",
+      "n_seeds": 3,
+      "poison_rate": "poison_rate_05"
+    }
+  ]
+}

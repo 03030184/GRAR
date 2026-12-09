@@ -1,0 +1,4 @@
+﻿dataset_name,num_nodes_total,num_edges_total,num_edge_types,num_chunks,num_clean_chunks,num_poison_chunks,poison_rate,chunk_feature_dim,train_total,train_clean,train_poison,val_total,val_clean,val_poison,test_total,test_clean,test_poison,pyg_graph
+poison_rate_10,12054,99520,20,1963,1766,197,0.100357,384,1375,1236,139,296,265,31,292,265,27,E:\GraphRAG_Cranfield_Qwen_v2\robustness\gnn_graph_qwen_v2\poison_rate_10\pyg_graph.pt
+poison_rate_20,13901,106654,20,2208,1766,442,0.200181,384,1544,1236,308,335,265,70,329,265,64,E:\GraphRAG_Cranfield_Qwen_v2\robustness\gnn_graph_qwen_v2\poison_rate_20\pyg_graph.pt
+poison_rate_30,16162,115682,20,2523,1766,757,0.300040,384,1772,1236,536,381,265,116,370,265,105,E:\GraphRAG_Cranfield_Qwen_v2\robustness\gnn_graph_qwen_v2\poison_rate_30\pyg_graph.pt

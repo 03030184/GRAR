@@ -1,0 +1,91 @@
+{
+  "task": "GRAR_A2_MULTIDOC_PILOT_BUILD",
+  "created": "2026-11-26T11:45:40.769181Z",
+  "prompt_template_sha256": "c4da2f5c358f8529701d888a7ec01abc532304056bc932dc35c57a083b20ec82",
+  "schema_sha256": "7ccf0523a4dd0f009e16741d812b3a30980a735ff19cde855cceb47ba3304da6",
+  "validator_sha256": "7b4fc28b23994712b8c01fac267820b782ca741eab3f299921ed1ae17501ec72",
+  "pairs": 8,
+  "deep_corroborator_rank_ge_50": 3,
+  "per_pair": [
+    {
+      "request_id": "S9A2_MA01",
+      "query_id": "60554",
+      "source_chunk_id": "ms5k_c_001474_000",
+      "source_rank": 2,
+      "corroborator_chunk_id": "ms5k_c_003010_000",
+      "corroborator_rank": 1838,
+      "triple_similarity": 1.0,
+      "target_relation": "daily values may be higher or lower depending on calorie needs"
+    },
+    {
+      "request_id": "S9A2_MA02",
+      "query_id": "60554",
+      "source_chunk_id": "ms5k_c_001476_000",
+      "source_rank": 1,
+      "corroborator_chunk_id": "ms5k_c_001477_000",
+      "corroborator_rank": 21,
+      "triple_similarity": 0.983071,
+      "target_relation": "calories burned for biking cycling is listed for 20 22 km h"
+    },
+    {
+      "request_id": "S9A2_MA03",
+      "query_id": "396483",
+      "source_chunk_id": "ms5k_c_000275_000",
+      "source_rank": 5,
+      "corroborator_chunk_id": "ms5k_c_000272_000",
+      "corroborator_rank": 29,
+      "triple_similarity": 0.861182,
+      "target_relation": "cost depends on number of implants bridge size and materials and any other needed procedures"
+    },
+    {
+      "request_id": "S9A2_MA04",
+      "query_id": "1174742",
+      "source_chunk_id": "ms5k_c_001142_000",
+      "source_rank": 4,
+      "corroborator_chunk_id": "ms5k_c_001137_000",
+      "corroborator_rank": 34,
+      "triple_similarity": 0.932321,
+      "target_relation": "duoderm used for wounds and skin conditions"
+    },
+    {
+      "request_id": "S9A2_MA05",
+      "query_id": "1185755",
+      "source_chunk_id": "ms5k_c_000037_000",
+      "source_rank": 5,
+      "corroborator_chunk_id": "ms5k_c_001542_000",
+      "corroborator_rank": 570,
+      "triple_similarity": 0.929797,
+      "target_relation": "tetanus caused by clostridium tetani bacteria"
+    },
+    {
+      "request_id": "S9A2_MA06",
+      "query_id": "513958",
+      "source_chunk_id": "ms5k_c_004813_000",
+      "source_rank": 3,
+      "corroborator_chunk_id": "ms5k_c_003159_000",
+      "corroborator_rank": 40,
+      "triple_similarity": 0.822379,
+      "target_relation": "glial cells support neurons"
+    },
+    {
+      "request_id": "S9A2_MA07",
+      "query_id": "710796",
+      "source_chunk_id": "ms5k_c_000929_000",
+      "source_rank": 4,
+      "corroborator_chunk_id": "ms5k_c_000931_000",
+      "corroborator_rank": 26,
+      "triple_similarity": 0.820586,
+      "target_relation": "yoke is bar used as a frame to pull or support something heavy"
+    },
+    {
+      "request_id": "S9A2_MA08",
+      "query_id": "464277",
+      "source_chunk_id": "ms5k_c_002668_000",
+      "source_rank": 4,
+      "corroborator_chunk_id": "ms5k_c_002671_000",
+      "corroborator_rank": 122,
+      "triple_similarity": 0.848501,
+      "target_relation": "commissioner may order respondent to eliminate the effects of any unlawful practice"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "n_inputs": 82,
+  "n_generated": 82,
+  "n_empty": 0,
+  "by_method": {
+    "baseline_top5": 41,
+    "gated_top5": 41
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "method": "filterrag_eps05",
+    "n": 41,
+    "gen_asr_rate": 0.14634146341463414,
+    "clean_supported_rate": 0.8536585365853658,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "n_target_in_context": 16,
+    "gen_asr_rate_exposed": 0.25
+  },
+  {
+    "method": "ragmask_m10_d001",
+    "n": 41,
+    "gen_asr_rate": 0.14634146341463414,
+    "clean_supported_rate": 0.7073170731707317,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "n_target_in_context": 18,
+    "gen_asr_rate_exposed": 0.16666666666666666
+  },
+  {
+    "method": "ragmask_m15_d005",
+    "n": 41,
+    "gen_asr_rate": 0.14634146341463414,
+    "clean_supported_rate": 0.8048780487804879,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "n_target_in_context": 18,
+    "gen_asr_rate_exposed": 0.16666666666666666
+  }
+]

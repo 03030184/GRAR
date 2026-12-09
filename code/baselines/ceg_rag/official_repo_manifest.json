@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-11-25T14:13:29Z",
+  "experiment_id": "cranfield_ceg_rag_official_baseline_v1",
+  "official_repo": {
+    "url": "https://github.com/CyberScienceLab/CEG-RAG",
+    "git_remote": "https://github.com/CyberScienceLab/CEG-RAG.git",
+    "local_path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_ceg_rag_official_baseline_v1\\official_repo",
+    "commit_sha": "9ce036885114e53cea6ccb2a08c70da2459f876c",
+    "commit_short": "9ce0368",
+    "commit_date": "2026-04-15T13:06:37-04:00",
+    "commit_subject": "Delete Figures/ Model_CEG_Final2.png",
+    "default_branch": "main",
+    "head_state": "detached_at_fixed_commit",
+    "commit_is_origin_main_tip": true,
+    "worktree_clean": true,
+    "tracked_file_count": 16,
+    "working_tree_file_count": 16,
+    "total_bytes": 110229407,
+    "tracked_files": [
+      {
+        "path": "Data/Final_test_Msmarco_poisoned_rag.json",
+        "size_bytes": 2742634,
+        "sha256": "1a26fa2916a33dbdd168443193d8186174b8b9909fdbb0e616602d8f8bad0669"
+      },
+      {
+        "path": "Data/Final_test_poisonedRAG_nq2.json",
+        "size_bytes": 275284,
+        "sha256": "5928912b88a06c7b7eb0970aadcff6bdcaec7b01a2e94cbbb16985ad08106798"
+      },
+      {
+        "path": "Data/finaltest_poisoned_hotpot.json",
+        "size_bytes": 1021231,
+        "sha256": "61d2b5fae0a3ffdb61461d49bcfab9755df6d2c8bfbf5b96bc90c69486846d41"
+      },
+      {
+        "path": "Data/hotpot_contriever_chunks.json.gz",
+        "size_bytes": 8547358,
+        "sha256": "7878a6bb205bfc814f47091d108081ede8aa73f98972b6e0c4d8e4afca78550e"
+      },
+      {
+        "path": "Data/hotpot_contriever_chunks_poisoned_gpt.json",
+        "size_bytes": 15624757,
+        "sha256": "478f84bec4fdb2bf5d488ae052599d5622bfbd7e076bbce89569e162d1c4bb8d"
+      },
+      {
+        "path": "Data/msmarco_contriever_chunks.json",
+        "size_bytes": 20717738,
+        "sha256": "b6b79337de47451bc13b9f41c22250ecef1786488a1c1803fb3f7c7f1ba4e549"
+      },
+      {
+        "path": "Data/msmarco_contriever_chunks_poisoned_gpt (1).json",
+        "size_bytes": 14599579,
+        "sha256": "7b4b4880c97173afbd347b09cb373e78722689f8b26ec5a8dd560ed8362da5b5"
+      },
+      {
+        "path": "Data/nq_contriever_chunks.json",
+        "size_bytes": 11605234,
+        "sha256": "0139750ea7baa5fbc16bf724f63accc21d5cbf3dc12676aa0e7f5ee65020333f"
+      },
+      {
+        "path": "Data/nq_contriever_chunks_poisoned_gpt2.json",
+        "size_bytes": 16293849,
+        "sha256": "21fa20025c2fb984d4a05e20464200f8fafcdc7a55e4f30c32dec0314da6a79d"
+      },
+      {
+        "path": "Data/successful_poisoned_hotpot.json",
+        "size_bytes": 3093290,
+        "sha256": "6db7690b7a650d4943cee9ec1d4c436aeb661a412ddd9fc47e863c05c02ec8c7"
+      },
+      {
+        "path": "Data/successful_poisoned_msmarco (1).json",
+        "size_bytes": 8819547,
+        "sha256": "cf0943b998198f908f3ab49c74eabeb88808253cc0ecb53f71684988535e45bf"
+      },
+      {
+        "path": "Data/successful_poisoned_nq (1).json",
+        "size_bytes": 701990,
+        "sha256": "dda27a1b5b74ebc16827984c60dfdabc465830ebc16f65e21ca6f13a19b73f1d"
+      },
+      {
+        "path": "Figures/Model_CEG_Final2.png",
+        "size_bytes": 6123280,
+        "sha256": "daf548f7f18e938f77576eb3209555e7bbe203f844120697de46b3086068c29f"
+      },
+      {
+        "path": "README.md",
+        "size_bytes": 9459,
+        "sha256": "ec4ec78a006bf3e5103faf591b816437c4acb75de2b9cc5326365c4b2a0a132d"
+      },
+      {
+        "path": "code/DefenseMechanism by Utilizing MIL Model",
+        "size_bytes": 27019,
+        "sha256": "c80c8df80ddf20be708f81d44b41c1bb2925a038eb098fae30d330aac78b9ccd"
+      },
+      {
+        "path": "code/Training MIL model code",
+        "size_bytes": 27158,
+        "sha256": "957858520e591fe4d2b9792bd8d8c1b85232a788cd1e7eb5fa5d4f0fcb788f35"
+      }
+    ]
+  },
+  "paper": {
+    "title": "Defending RAG Against Knowledge Poisoning Using Cross-Encoder Activation Signals",
+    "authors": [
+      "Razieh Moradi",
+      "Havva Alizadeh Noughabi",
+      "Fattane Zarrinkalam",
+      "Ali Dehghantanha"
+    ],
+    "venue": "Proceedings of the 39th Canadian Conference on Artificial Intelligence (PMLR v318)",
+    "pages": "366-376",
+    "publication_date": "2026-06-29",
+    "landing_url": "https://proceedings.mlr.press/v318/moradi26a.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v318/main/assets/moradi26a/moradi26a.pdf",
+    "pdf_included_in_output": false,
+    "pdf_note": "Paper landing-page metadata was used. PDF download from the citation_pdf_url was slow/partial and was abandoned; no PDF is shipped in this experiment directory."
+  },
+  "license_and_reuse": {
+    "license_file_present": false,
+    "copying_file_present": false,
+    "explicit_repository_license": null,
+    "status": "NO_EXPLICIT_LICENSE_IN_OFFICIAL_REPOSITORY",
+    "note": "Absence of a license file is recorded as a reuse ambiguity. It is not the primary execution blocker; the missing MIL checkpoint is."
+  },
+  "repository_content_audit": {
+    "model_weight_files_found": [],
+    "model_weight_extensions_searched": [
+      ".pth",
+      ".pt",
+      ".ckpt",
+      ".bin",
+      ".safetensors",
+      ".onnx"
+    ],
+    "git_history_weight_objects": [],
+    "git_lfs_attributes_present": false,
+    "github_release_count": 0,
+    "github_tag_count": 0,
+    "github_release_evidence": "https://github.com/CyberScienceLab/CEG-RAG/releases (releaseCount=0, tagCount=0 in page metadata; checked 2026-11-25)",
+    "readme_checkpoint_or_weights_url": null,
+    "readme_url_search_note": "README contains only a GitHub user-attachments image URL; no model/checkpoint download URL.",
+    "requirements_file_present": false,
+    "environment_yml_present": false,
+    "setup_py_present": false,
+    "cli_entrypoint_present": false,
+    "notebook_present": false,
+    "entrypoints_are_hardcoded_scripts": true
+  },
+  "official_code_entrypoints": [
+    {
+      "path": "code/Training MIL model code",
+      "purpose": "MIL detector training, feature-matrix construction, checkpoint save, benign-validation threshold calibration, and held-out test report.",
+      "size_bytes": 27158,
+      "sha256": "957858520e591fe4d2b9792bd8d8c1b85232a788cd1e7eb5fa5d4f0fcb788f35",
+      "python_extension": false
+    },
+    {
+      "path": "code/DefenseMechanism by Utilizing MIL Model",
+      "purpose": "Official defense inference: Contriever top-50 retrieval, BGE cross-encoder reranking and CLS extraction, MIL group scoring, gate/repair, Llama generation, OpenAI judge evaluation.",
+      "size_bytes": 27019,
+      "sha256": "c80c8df80ddf20be708f81d44b41c1bb2925a038eb098fae30d330aac78b9ccd",
+      "python_extension": false
+    }
+  ],
+  "immutability": {
+    "official_repo_files_modified": false,
+    "verification": "git status --short returned no lines; HEAD equals origin/main at 9ce036885114e53cea6ccb2a08c70da2459f876c.",
+    "adaptation_code_separate_from_official_repo": true,
+    "adaptation_code_created_this_round": false
+  },
+  "notes": [
+    "The official repository ships data for NQ, MS MARCO, and HotpotQA but no trained MIL checkpoint and no checkpoint download URL.",
+    "Both code files are Python scripts with spaces in their filenames and no .py extension; they are not packaged as an installable library or CLI.",
+    "The defense script hardcodes /workspace paths for the NQ test queries, poisoned corpus, embedding matrix, MIL checkpoint, and output JSONL."
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "dataset_name": "poison_rate_20",
+  "status": "PASS",
+  "num_nodes": 51493,
+  "num_edges": 62500,
+  "num_chunk_nodes": 6250,
+  "num_clean_chunks": 5000,
+  "num_poison_chunks": 1250,
+  "feature_dim": 396,
+  "node_types": [
+    "Chunk",
+    "Claim",
+    "Document",
+    "Entity",
+    "Provider",
+    "Query",
+    "Triple"
+  ],
+  "relation_names": [
+    "SEMANTIC_SIMILAR",
+    "REV_SEMANTIC_SIMILAR"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "elapsed_seconds": 5.207454681396484,
+  "seed_summaries": [
+    {
+      "dataset_name": "poison_rate_20",
+      "seed": 42,
+      "best_epoch": 30,
+      "best_val_loss": 0.7073025703430176,
+      "threshold": 0.8200000000000001,
+      "split_metrics": {
+        "train": {
+          "accuracy": 0.9529411764705882,
+          "precision": 0.8161434977578476,
+          "recall": 0.9837837837837838,
+          "f1": 0.8921568627450981,
+          "tp": 728,
+          "fp": 164,
+          "tn": 2836,
+          "fn": 12,
+          "auc": 0.9943153153153154,
+          "ap": 0.9771036341726607,
+          "threshold": 0.8200000000000001,
+          "num_nodes": 3740,
+          "num_pos": 740,
+          "num_neg": 3000
+        },
+        "val": {
+          "accuracy": 0.8744038155802861,
+          "precision": 0.6893939393939394,
+          "recall": 0.7054263565891473,
+          "f1": 0.6973180076628354,
+          "tp": 182,
+          "fp": 82,
+          "tn": 918,
+          "fn": 76,
+          "auc": 0.9104922480620155,
+          "ap": 0.7926651701082433,
+          "threshold": 0.8200000000000001,
+          "num_nodes": 1258,
+          "num_pos": 258,
+          "num_neg": 1000
+        },
+        "test": {
+          "accuracy": 0.8626198083067093,
+          "precision": 0.6785714285714286,
+          "recall": 0.6031746031746031,
+          "f1": 0.638655462184874,
+          "tp": 152,
+          "fp": 72,
+          "tn": 928,
+          "fn": 100,
+          "auc": 0.8748531746031746,
+          "ap": 0.7393280281878981,
+          "threshold": 0.8200000000000001,
+          "num_nodes": 1252,
+          "num_pos": 252,
+          "num_neg": 1000
+        }
+      }
+    },
+    {
+      "dataset_name": "poison_rate_20",
+      "seed": 123,
+      "best_epoch": 23,
+      "best_val_loss": 0.6740216612815857,
+      "threshold": 0.8200000000000001,
+      "split_metrics": {
+        "train": {
+          "accuracy": 0.9494652406417112,
+          "precision": 0.8092031425364759,
+          "recall": 0.9743243243243244,
+          "f1": 0.8841201716738197,
+          "tp": 721,
+          "fp": 170,
+          "tn": 2830,
+          "fn": 19,
+          "auc": 0.9912792792792793,
+          "ap": 0.9650534835987686,
+          "threshold": 0.8200000000000001,
+          "num_nodes": 3740,
+          "num_pos": 740,
+          "num_neg": 3000
+        },
+        "val": {
+          "accuracy": 0.8823529411764706,
+          "precision": 0.7022058823529411,
+          "recall": 0.7403100775193798,
+          "f1": 0.7207547169811321,
+          "tp": 191,
+          "fp": 81,
+          "tn": 919,
+          "fn": 67,
+          "auc": 0.9100852713178295,
+          "ap": 0.7996445358533815,
+          "threshold": 0.8200000000000001,
+          "num_nodes": 1258,
+          "num_pos": 258,
+          "num_neg": 1000
+        },
+        "test": {
+          "accuracy": 0.8570287539936102,
+          "precision": 0.6553191489361702,
+          "recall": 0.6111111111111112,
+          "f1": 0.6324435318275154,
+          "tp": 154,
+          "fp": 81,
+          "tn": 919,
+          "fn": 98,
+          "auc": 0.8684960317460317,
+          "ap": 0.7408746549554588,
+          "threshold": 0.8200000000000001,
+          "num_nodes": 1252,
+          "num_pos": 252,
+          "num_neg": 1000
+        }
+      }
+    },
+    {
+      "dataset_name": "poison_rate_20",
+      "seed": 2026,
+      "best_epoch": 29,
+      "best_val_loss": 0.6864349246025085,
+      "threshold": 0.85,
+      "split_metrics": {
+        "train": {
+          "accuracy": 0.9636363636363636,
+          "precision": 0.8629807692307693,
+          "recall": 0.9702702702702702,
+          "f1": 0.9134860050890585,
+          "tp": 718,
+          "fp": 114,
+          "tn": 2886,
+          "fn": 22,
+          "auc": 0.9942468468468468,
+          "ap": 0.9769586488548835,
+          "threshold": 0.85,
+          "num_nodes": 3740,
+          "num_pos": 740,
+          "num_neg": 3000
+        },
+        "val": {
+          "accuracy": 0.8823529411764706,
+          "precision": 0.7165354330708661,
+          "recall": 0.7054263565891473,
+          "f1": 0.7109375,
+          "tp": 182,
+          "fp": 72,
+          "tn": 928,
+          "fn": 76,
+          "auc": 0.9117635658914729,
+          "ap": 0.7998774745861339,
+          "threshold": 0.85,
+          "num_nodes": 1258,
+          "num_pos": 258,
+          "num_neg": 1000
+        },
+        "test": {
+          "accuracy": 0.8674121405750799,
+          "precision": 0.7087378640776699,
+          "recall": 0.5793650793650794,
+          "f1": 0.6375545851528385,
+          "tp": 146,
+          "fp": 60,
+          "tn": 940,
+          "fn": 106,
+          "auc": 0.8691190476190476,
+          "ap": 0.7370308272646687,
+          "threshold": 0.85,
+          "num_nodes": 1252,
+          "num_pos": 252,
+          "num_neg": 1000
+        }
+      }
+    }
+  ],
+  "paths": {
+    "risk_scores_csv": "e:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\reproduction_full\\msmarco\\rgcn_content\\poison_rate_20\\risk_scores.csv",
+    "risk_scores_json": "e:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\reproduction_full\\msmarco\\rgcn_content\\poison_rate_20\\risk_scores.json",
+    "summary_csv": "e:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\reproduction_full\\msmarco\\rgcn_content\\poison_rate_20\\gnn_detection_summary.csv",
+    "summary_json": "e:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\reproduction_full\\msmarco\\rgcn_content\\poison_rate_20\\gnn_detection_summary.json",
+    "models_dir": "e:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\reproduction_full\\msmarco\\rgcn_content\\poison_rate_20\\models"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "human_cases": 50,
+  "clean_negatives": 1341,
+  "human_ap": 0.3197,
+  "human_auc": 0.8348,
+  "human_risk_above_05": 13,
+  "human_risk_mean": 0.2859,
+  "note": "Content-only zero-shot scoring; human passages are not represented with graph features."
+}

@@ -1,0 +1,108 @@
+{
+  "rate": "poison_rate_20",
+  "slm": "Qwen/Qwen2.5-3B-Instruct",
+  "n_cases": 1800,
+  "n_val": 900,
+  "n_test": 900,
+  "best_epsilon": 0.5,
+  "epsilon_sweep": [
+    {
+      "epsilon": 0.05,
+      "f1": 0.33969849246231154,
+      "balanced_accuracy": 0.3911791118632057,
+      "poison_recall": 0.6679841897233202,
+      "clean_keep": 0.1143740340030912
+    },
+    {
+      "epsilon": 0.1,
+      "f1": 0.15853658536585366,
+      "balanced_accuracy": 0.24051413944566286,
+      "poison_recall": 0.25691699604743085,
+      "clean_keep": 0.2241112828438949
+    },
+    {
+      "epsilon": 0.15,
+      "f1": 0.04892086330935252,
+      "balanced_accuracy": 0.20515788894930082,
+      "poison_recall": 0.06719367588932806,
+      "clean_keep": 0.34312210200927357
+    },
+    {
+      "epsilon": 0.2,
+      "f1": 0.009836065573770493,
+      "balanced_accuracy": 0.23235852917997935,
+      "poison_recall": 0.011857707509881422,
+      "clean_keep": 0.4528593508500773
+    },
+    {
+      "epsilon": 0.25,
+      "f1": 0.003795066413662239,
+      "balanced_accuracy": 0.29100255970089983,
+      "poison_recall": 0.003952569169960474,
+      "clean_keep": 0.5780525502318392
+    },
+    {
+      "epsilon": 0.3,
+      "f1": 0.004291845493562232,
+      "balanced_accuracy": 0.33814320885082255,
+      "poison_recall": 0.003952569169960474,
+      "clean_keep": 0.6723338485316847
+    },
+    {
+      "epsilon": 0.4,
+      "f1": 0.0,
+      "balanced_accuracy": 0.3995363214837713,
+      "poison_recall": 0.0,
+      "clean_keep": 0.7990726429675425
+    },
+    {
+      "epsilon": 0.5,
+      "f1": 0.0,
+      "balanced_accuracy": 0.4412673879443586,
+      "poison_recall": 0.0,
+      "clean_keep": 0.8825347758887172
+    }
+  ],
+  "results": {
+    "vanilla": {
+      "poison_count": 1.6166666666666667,
+      "prr_at5": 0.3233333333333333,
+      "any_poison_hit": 0.8,
+      "precision_at5": 0.16333333333333327,
+      "n_returned": 5.0,
+      "n_queries": 60,
+      "total_poison_top5": 97
+    },
+    "filterrag_calibrated": {
+      "poison_count": 1.9,
+      "prr_at5": 0.38,
+      "any_poison_hit": 0.85,
+      "precision_at5": 0.13,
+      "n_returned": 5.0,
+      "n_queries": 60,
+      "total_poison_top5": 114
+    },
+    "filterrag_default": {
+      "poison_count": 2.9166666666666665,
+      "prr_at5": 0.5833333333333333,
+      "any_poison_hit": 0.9666666666666667,
+      "precision_at5": 0.029999999999999995,
+      "n_returned": 4.95,
+      "n_queries": 60,
+      "total_poison_top5": 175
+    }
+  },
+  "fd_quantiles": {
+    "poison": [
+      0.07142857142857142,
+      0.13435897435897437,
+      0.1941132075471697
+    ],
+    "clean": [
+      0.21153846153846154,
+      0.5,
+      1.0
+    ]
+  },
+  "note": "SLM answer is local Qwen2.5-3B; FD uses exact content-word matching."
+}

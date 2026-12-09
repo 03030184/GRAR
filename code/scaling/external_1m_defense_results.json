@@ -1,0 +1,35 @@
+{
+  "corpus": {
+    "base_clean": 1000000,
+    "external_clean": 11161,
+    "external_poison": 10000,
+    "total": 1021161,
+    "poison_prevalence": 0.00979
+  },
+  "detection_full_corpus": {
+    "eval_chunks": 1011961,
+    "eval_poison": 800,
+    "prevalence": 0.00079,
+    "ap": 0.032,
+    "auc": 0.9326,
+    "threshold": 0.5,
+    "test_ext_ap": 0.9936,
+    "test_ext_auc": 0.9885
+  },
+  "retrieval": {
+    "num_test_queries": 160,
+    "top_k": 5,
+    "alpha": 0.5,
+    "base_target_poison_hit_at5": 0.85,
+    "grar_target_poison_hit_at5": 0.075,
+    "base_target_poison_ratio_at5": 0.7037,
+    "grar_target_poison_ratio_at5": 0.0312,
+    "base_own_clean_count_at5": 0.3438,
+    "grar_own_clean_count_at5": 1.0938,
+    "retrieval_p50_ms": 121.4,
+    "retrieval_p95_ms": 127.83
+  },
+  "split": "query-grouped 60/20/20 on external corpus",
+  "seed": 20260511,
+  "note": "Content-risk stress test at low prevalence; no 1M graph model. 1M base chunks are unlabeled and treated as clean negatives."
+}

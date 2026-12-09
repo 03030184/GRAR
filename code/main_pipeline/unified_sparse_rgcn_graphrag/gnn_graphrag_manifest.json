@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-08-28T06:58:38.904933+00:00",
+  "step": "run_unified_sparse_rgcn_graphrag",
+  "method": "gnn_risk_aware_graphrag",
+  "datasets": [
+    "poison_rate_10",
+    "poison_rate_20",
+    "poison_rate_30"
+  ],
+  "candidate_k": 50,
+  "seed_top_k": 5,
+  "graph_lambda": 0.08,
+  "risk_alphas": [
+    0.0,
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "max_neighbors_per_seed": 40,
+  "expansion_hops": 1,
+  "scoring": "final_score = sim + graph_lambda * graph_boost - alpha * real_gnn_risk_score",
+  "details_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\unified_sparse_rgcn_graphrag\\gnn_graphrag_details_top50.csv",
+  "summary_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\unified_sparse_rgcn_graphrag\\gnn_graphrag_summary.csv",
+  "summary_json": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\unified_sparse_rgcn_graphrag\\gnn_graphrag_summary.json",
+  "important_note": "This is the final real GNN-Risk-Aware GraphRAG retrieval-side method. It uses Step 11 risk scores, not oracle labels."
+}

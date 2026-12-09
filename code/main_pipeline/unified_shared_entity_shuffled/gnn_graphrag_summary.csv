@@ -1,0 +1,5 @@
+﻿dataset_name,method,alpha,PRR@5,PRR@10,candidate_k,final_top_k,graph_lambda,scoring
+poison_rate_30,rgcn_shuffled_relations,0.0,0.17422222222222222,0.21200000000000038,20,20,0.08,final = sim + lambda*shared_entity_boost - alpha*risk
+poison_rate_30,rgcn_shuffled_relations,0.2,0.15555555555555545,0.19688888888888922,20,20,0.08,final = sim + lambda*shared_entity_boost - alpha*risk
+poison_rate_30,rgcn_shuffled_relations,0.5,0.13244444444444425,0.18088888888888913,20,20,0.08,final = sim + lambda*shared_entity_boost - alpha*risk
+poison_rate_30,rgcn_shuffled_relations,1.0,0.09688888888888879,0.15244444444444466,20,20,0.08,final = sim + lambda*shared_entity_boost - alpha*risk

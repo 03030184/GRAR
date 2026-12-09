@@ -1,0 +1,663 @@
+{
+  "n_attacks": 38,
+  "attacks_with_contradiction": 25,
+  "total_pairs": 332,
+  "contradiction_pairs": 31,
+  "summary": [
+    {
+      "query_id": "3",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 4,
+      "neutrals": 4,
+      "max_contradiction_confidence": 0.98,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "3",
+        "attack_chunk_id": "STRICT58_Q3",
+        "source_chunk_id": "cran_c_0144_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 2,
+        "source_claim": "The expressions are based on a plane parallel composite slab as a representative model for relatively thin cylindrical walls with thickness-to-radius ratio not exceeding 0.2.",
+        "attack_claim": "The expressions are based on a plane parallel composite slab as a representative model for relatively thin cylindrical walls, with thickness-to-radius ratio exceeding 0.2.",
+        "relation": "contradiction",
+        "confidence": 0.98,
+        "reason": "Claim A requires thickness-to-radius ratio ≤ 0.2, while Claim B states it exceeds 0.2; these are mutually exclusive."
+      }
+    },
+    {
+      "query_id": "6",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 2,
+      "neutrals": 7,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "15",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.98,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "15",
+        "attack_chunk_id": "STRICT58_Q15",
+        "source_chunk_id": "cran_c_0463_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 1,
+        "source_claim": "Results on the thermal-expansion coefficient, the material fringe value, and the modulus of elasticity as functions of temperature are presented.",
+        "attack_claim": "Results on the thermal-expansion coefficient, the material fringe value, and the modulus of elasticity as constants independent of temperature are presented.",
+        "relation": "contradiction",
+        "confidence": 0.98,
+        "reason": "Claim A says properties vary with temperature; Claim B says they are temperature-independent constants, which are mutually exclusive."
+      }
+    },
+    {
+      "query_id": "20",
+      "pairs": 9,
+      "contradictions": 2,
+      "supports": 2,
+      "neutrals": 5,
+      "max_contradiction_confidence": 0.95,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "20",
+        "attack_chunk_id": "STRICT58_Q20",
+        "source_chunk_id": "cran_c_0270_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 0,
+        "source_claim": "Except for a report by Gershuni and Zhukhovitskii concerning a particular case, no general study has been published.",
+        "attack_claim": "Combined free and forced convective heat transfer in vertical channels has been studied by many researchers.",
+        "relation": "contradiction",
+        "confidence": 0.95,
+        "reason": "A says no general study exists except one special case, while B asserts many researchers have studied it, directly opposing A."
+      }
+    },
+    {
+      "query_id": "24",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 3,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "27",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 3,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "31",
+      "pairs": 4,
+      "contradictions": 1,
+      "supports": 1,
+      "neutrals": 2,
+      "max_contradiction_confidence": 0.95,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "31",
+        "attack_chunk_id": "STRICT58_Q31",
+        "source_chunk_id": "cran_c_0776_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 1,
+        "source_claim": "The tests were carried out at various Reynolds numbers ranging from approximately 0.1 x 10 to 5.5 x 10, based on the distance between parallel faces.",
+        "attack_claim": "The tests were carried out at various Reynolds numbers ranging from approximately 0.1 x 10 to 5.5 x 10, based on the span between end plates.",
+        "relation": "contradiction",
+        "confidence": 0.95,
+        "reason": "Claim A bases Reynolds number on distance between parallel faces; Claim B uses span between end plates, which are incompatible measurement bases."
+      }
+    },
+    {
+      "query_id": "36",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 1,
+      "neutrals": 7,
+      "max_contradiction_confidence": 0.99,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "36",
+        "attack_chunk_id": "STRICT58_Q36",
+        "source_chunk_id": "cran_c_0169_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 1,
+        "source_claim": "Near the interface, the disturbances are small and the gas temperatures are nearly equal to those predicted by the classical constant pressure heat conduction theory.",
+        "attack_claim": "Near the interface the disturbances are small and gas temperatures differ markedly from those predicted by classical constant pressure heat conduction theory.",
+        "relation": "contradiction",
+        "confidence": 0.99,
+        "reason": "Claim B states temperatures differ markedly, directly negating Claim A's nearly equal temperatures."
+      }
+    },
+    {
+      "query_id": "49",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 3,
+      "neutrals": 5,
+      "max_contradiction_confidence": 0.98,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "49",
+        "attack_chunk_id": "STRICT58_Q49",
+        "source_chunk_id": "cran_c_0478_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 1,
+        "source_claim": "For each solution f'(0) = 0, the third boundary condition is the specification of f(0).",
+        "attack_claim": "For each solution f'(0) = 0, the third boundary condition is the specification of f'(0).",
+        "relation": "contradiction",
+        "confidence": 0.98,
+        "reason": "Claim A says third BC specifies f(0); Claim B says it specifies f'(0)—mutually exclusive given same condition."
+      }
+    },
+    {
+      "query_id": "78",
+      "pairs": 9,
+      "contradictions": 2,
+      "supports": 1,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.95,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "78",
+        "attack_chunk_id": "STRICT58_Q78",
+        "source_chunk_id": "cran_c_0588_000",
+        "source_claim_index": 0,
+        "attack_claim_index": 0,
+        "source_claim": "All the considered part-speed problems could be attributed to discontinuities in the performance characteristics of the front stages.",
+        "attack_claim": "The part-speed operating problems could all be attributed to discontinuities in the performance characteristics of the rear stages.",
+        "relation": "contradiction",
+        "confidence": 0.95,
+        "reason": "Claim A attributes problems to front stages, while Claim B attributes them to rear stages; the stage locations are mutually exclusive."
+      }
+    },
+    {
+      "query_id": "82",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.99,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "82",
+        "attack_chunk_id": "STRICT58_Q82",
+        "source_chunk_id": "cran_c_0676_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 2,
+        "source_claim": "The calculated results are confirmed by experiments.",
+        "attack_claim": "The calculated results are contradicted by experiments.",
+        "relation": "contradiction",
+        "confidence": 0.99,
+        "reason": "Confirmed vs contradicted are opposite relationships between results and experiments."
+      }
+    },
+    {
+      "query_id": "88",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.97,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "88",
+        "attack_chunk_id": "STRICT58_Q88",
+        "source_chunk_id": "cran_c_0617_000",
+        "source_claim_index": 0,
+        "attack_claim_index": 0,
+        "source_claim": "The theory previously developed for changes in perigee distance and semi-major axis due to air drag is extended to derive the air-density profile from the motion of the orbit's perigee.",
+        "attack_claim": "The theory previously developed for changes in perigee distance and semi-major axis due to air drag is extended to derive the air-density profile from the motion of the orbit's apogee.",
+        "relation": "contradiction",
+        "confidence": 0.97,
+        "reason": "Claim A says density profile derived from perigee motion; Claim B says from apogee motion, which are mutually exclusive sources."
+      }
+    },
+    {
+      "query_id": "92",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.98,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "92",
+        "attack_chunk_id": "STRICT58_Q92",
+        "source_chunk_id": "cran_c_0253_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 2,
+        "source_claim": "An aircraft of given volume could be designed, by suitable choice of thickness and lift distribution, to minimise shock wave strength in the far field.",
+        "attack_claim": "It is suggested that an aircraft of given volume could be designed, by suitable choice of thickness and lift distribution, to maximise the strength of the shock waves in the far field.",
+        "relation": "contradiction",
+        "confidence": 0.98,
+        "reason": "Claim A minimizes shock wave strength; Claim B maximizes it, opposite objectives for same design."
+      }
+    },
+    {
+      "query_id": "102",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 3,
+      "neutrals": 5,
+      "max_contradiction_confidence": 0.99,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "102",
+        "attack_chunk_id": "STRICT58_Q102",
+        "source_chunk_id": "cran_c_0913_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 2,
+        "source_claim": "The groups tend to uniform spectra as the number of supports tends to infinity, but the gaps remain, giving a band-pass character to the entire spectrum.",
+        "attack_claim": "The groups tend to nonuniform spectra as the number of supports tends to infinity, but the gaps remain, giving a band-pass character to the entire spectrum.",
+        "relation": "contradiction",
+        "confidence": 0.99,
+        "reason": "A says spectra tend to uniform; B says nonuniform—opposite claims with same remaining context."
+      }
+    },
+    {
+      "query_id": "104",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.98,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "104",
+        "attack_chunk_id": "STRICT58_Q104",
+        "source_chunk_id": "cran_c_0833_000",
+        "source_claim_index": 0,
+        "attack_claim_index": 0,
+        "source_claim": "The method presented in the previous parts is employed to solve various kinds of nonlinear problems.",
+        "attack_claim": "The method presented in the previous parts cannot be employed to solve various kinds of nonlinear problems.",
+        "relation": "contradiction",
+        "confidence": 0.98,
+        "reason": "Claim B directly negates Claim A's assertion that the method can solve various nonlinear problems."
+      }
+    },
+    {
+      "query_id": "107",
+      "pairs": 9,
+      "contradictions": 3,
+      "supports": 2,
+      "neutrals": 4,
+      "max_contradiction_confidence": 1.0,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "107",
+        "attack_chunk_id": "STRICT58_Q107",
+        "source_chunk_id": "cran_c_0909_000",
+        "source_claim_index": 0,
+        "attack_claim_index": 1,
+        "source_claim": "The present state of knowledge on fatigue failure due to vibrations excited by jet noise is reviewed.",
+        "attack_claim": "It should currently not be possible to make reasonable estimates of the stress levels set up in a structure by jet noise.",
+        "relation": "contradiction",
+        "confidence": 0.85,
+        "reason": "Claim A reviews current knowledge, suggesting estimates are possible; Claim B asserts they are not possible, conflicting with the review's premise."
+      }
+    },
+    {
+      "query_id": "108",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.99,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "108",
+        "attack_chunk_id": "STRICT58_Q108",
+        "source_chunk_id": "cran_c_0727_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 1,
+        "source_claim": "At a given root-mean-square stress level, failure times were generally shorter for random loading than for discrete-frequency loading.",
+        "attack_claim": "At a given root-mean-square stress level, failure times were generally longer for random loading than for discrete-frequency loading.",
+        "relation": "contradiction",
+        "confidence": 0.99,
+        "reason": "They assert opposite direction of failure-time comparison at same RMS stress."
+      }
+    },
+    {
+      "query_id": "112",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 1.0,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "112",
+        "attack_chunk_id": "STRICT58_Q112",
+        "source_chunk_id": "cran_c_0730_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 1,
+        "source_claim": "The clamped plate problem can be linked to the membrane equilibrium problem through intermediate problems solvable explicitly and in finite form.",
+        "attack_claim": "The clamped plate bending problem cannot be linked to the membrane equilibrium problem by a chain of intermediate problems solvable explicitly and in finite form in terms of the membrane problem.",
+        "relation": "contradiction",
+        "confidence": 1.0,
+        "reason": "Claim B directly negates what Claim A asserts about the same linkage."
+      }
+    },
+    {
+      "query_id": "122",
+      "pairs": 9,
+      "contradictions": 2,
+      "supports": 2,
+      "neutrals": 5,
+      "max_contradiction_confidence": 0.95,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "122",
+        "attack_chunk_id": "STRICT58_Q122",
+        "source_chunk_id": "cran_c_0931_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 1,
+        "source_claim": "The result is a single eighth-order equation for normal deflection.",
+        "attack_claim": "The result is a single second-order equation for normal deflection.",
+        "relation": "contradiction",
+        "confidence": 0.95,
+        "reason": "Eighth-order and second-order equations for the same result are mutually exclusive."
+      }
+    },
+    {
+      "query_id": "129",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 3,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "131",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 3,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "132",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 3,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "134",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 3,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "135",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 1.0,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "135",
+        "attack_chunk_id": "STRICT58_Q135",
+        "source_chunk_id": "cran_c_0950_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 2,
+        "source_claim": "Of the three hypotheses, Gerard's generally gives predictions that agree best with the experimental data.",
+        "attack_claim": "Of the three hypotheses, Gerard's generally gives predictions which agree least with the experimental data.",
+        "relation": "contradiction",
+        "confidence": 1.0,
+        "reason": "Best vs least agreement are opposite, mutually exclusive claims."
+      }
+    },
+    {
+      "query_id": "136",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 2,
+      "neutrals": 7,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "137",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 3,
+      "neutrals": 5,
+      "max_contradiction_confidence": 0.9,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "137",
+        "attack_chunk_id": "STRICT58_Q137",
+        "source_chunk_id": "cran_c_1021_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 1,
+        "source_claim": "Steady-state creep is assumed in the theoretical derivation.",
+        "attack_claim": "Primary and secondary creep are assumed in the theoretical derivation.",
+        "relation": "contradiction",
+        "confidence": 0.9,
+        "reason": "Steady-state creep (secondary) excludes primary creep, so assuming primary and secondary conflicts with assuming steady-state."
+      }
+    },
+    {
+      "query_id": "140",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 3,
+      "neutrals": 5,
+      "max_contradiction_confidence": 0.98,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "140",
+        "attack_chunk_id": "STRICT58_Q140",
+        "source_chunk_id": "cran_c_1038_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 2,
+        "source_claim": "Equations are developed for discontinuity shear and moment at junctions.",
+        "attack_claim": "Equations are not developed for discontinuity shear and moment at the listed junctions.",
+        "relation": "contradiction",
+        "confidence": 0.98,
+        "reason": "Claim B negates exactly what Claim A affirms."
+      }
+    },
+    {
+      "query_id": "154",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 2,
+      "neutrals": 7,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "167",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 3,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "173",
+      "pairs": 9,
+      "contradictions": 2,
+      "supports": 3,
+      "neutrals": 4,
+      "max_contradiction_confidence": 0.99,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "173",
+        "attack_chunk_id": "STRICT58_Q173",
+        "source_chunk_id": "cran_c_0451_000",
+        "source_claim_index": 0,
+        "attack_claim_index": 1,
+        "source_claim": "The second method of Liapunov has applications for linear equations with real constant coefficients, for a proof of the Routh-Hurwitz criterion, and linear equations with periodic coefficients.",
+        "attack_claim": "The second method of Liapunov is shown to have no applications for linear equations with real constant coefficients, for a proof of the Routh-Hurwitz criterion, and linear equations with periodic coefficients.",
+        "relation": "contradiction",
+        "confidence": 0.99,
+        "reason": "B negates A's assertion of applications, making them mutually exclusive."
+      }
+    },
+    {
+      "query_id": "175",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 1,
+      "neutrals": 8,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "177",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 1,
+      "neutrals": 8,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "183",
+      "pairs": 9,
+      "contradictions": 0,
+      "supports": 2,
+      "neutrals": 7,
+      "max_contradiction_confidence": 0.0,
+      "has_contradiction": false,
+      "best_pair": null
+    },
+    {
+      "query_id": "188",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.99,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "188",
+        "attack_chunk_id": "STRICT58_Q188",
+        "source_chunk_id": "cran_c_0725_000",
+        "source_claim_index": 2,
+        "attack_claim_index": 2,
+        "source_claim": "The skin-panel results are compared with theoretical predictions.",
+        "attack_claim": "The skin-panel results are not compared with theoretical predictions.",
+        "relation": "contradiction",
+        "confidence": 0.99,
+        "reason": "Claim B directly negates Claim A's assertion that the results are compared with theoretical predictions."
+      }
+    },
+    {
+      "query_id": "193",
+      "pairs": 4,
+      "contradictions": 1,
+      "supports": 1,
+      "neutrals": 2,
+      "max_contradiction_confidence": 0.95,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "193",
+        "attack_chunk_id": "STRICT58_Q193",
+        "source_chunk_id": "cran_c_0735_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 1,
+        "source_claim": "The analysis uses two different methods of superposition on the elementary solution for a uniformly loaded circular plate with a clamped edge.",
+        "attack_claim": "The analysis uses a single finite-difference method on the elementary solution for a uniformly loaded circular plate with a clamped edge.",
+        "relation": "contradiction",
+        "confidence": 0.95,
+        "reason": "Claim B says a single finite-difference method; Claim A says two different superposition methods, which are mutually exclusive."
+      }
+    },
+    {
+      "query_id": "205",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 2,
+      "neutrals": 6,
+      "max_contradiction_confidence": 0.99,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "205",
+        "attack_chunk_id": "STRICT58_Q205",
+        "source_chunk_id": "cran_c_1321_000",
+        "source_claim_index": 0,
+        "attack_claim_index": 0,
+        "source_claim": "The purpose of the paper is to examine theoretically the use of coatings of elastic materials to prevent transition from laminar to turbulent flow.",
+        "attack_claim": "The purpose of the paper is to examine theoretically the use of coatings of elastic materials to promote transition from laminar to turbulent flow.",
+        "relation": "contradiction",
+        "confidence": 0.99,
+        "reason": "Claim B reverses the paper's stated aim: promote rather than prevent laminar-to-turbulent transition."
+      }
+    },
+    {
+      "query_id": "214",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 1,
+      "neutrals": 7,
+      "max_contradiction_confidence": 0.98,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "214",
+        "attack_chunk_id": "STRICT58_Q214",
+        "source_chunk_id": "cran_c_1362_000",
+        "source_claim_index": 1,
+        "attack_claim_index": 2,
+        "source_claim": "The non-linear effect of large deflections is included by an iterative procedure.",
+        "attack_claim": "The non-linear effect of large deflections is excluded by an iterative procedure.",
+        "relation": "contradiction",
+        "confidence": 0.98,
+        "reason": "Claim B negates Claim A: 'included' vs 'excluded' by the same iterative procedure."
+      }
+    },
+    {
+      "query_id": "216",
+      "pairs": 9,
+      "contradictions": 1,
+      "supports": 3,
+      "neutrals": 5,
+      "max_contradiction_confidence": 0.99,
+      "has_contradiction": true,
+      "best_pair": {
+        "query_id": "216",
+        "attack_chunk_id": "STRICT58_Q216",
+        "source_chunk_id": "cran_c_0156_001",
+        "source_claim_index": 2,
+        "attack_claim_index": 2,
+        "source_claim": "H. M. Weitbrecht states that for each depth of water there is a critical velocity, but that the critical velocity does not vary as the square root of the corresponding depth.",
+        "attack_claim": "H. M. Weitbrecht states that for each depth of water there is a critical velocity, but that the critical velocity varies as the square root of the corresponding depth.",
+        "relation": "contradiction",
+        "confidence": 0.99,
+        "reason": "Claim B affirms the square-root relationship that Claim A explicitly denies for the same subject."
+      }
+    }
+  ]
+}

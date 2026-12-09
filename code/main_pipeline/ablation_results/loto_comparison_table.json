@@ -1,0 +1,182 @@
+[
+  {
+    "dataset_name": "poison_rate_10",
+    "heldout_type": "conflicting",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9982,
+    "AUPRC_test_ci95": 0.0008,
+    "num_pos": 100,
+    "PRR@5": 0.002666666666666667,
+    "AnyPoisonHit@5": 0.013333333333333334
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "heldout_type": "conflicting",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.9963,
+    "AUPRC_test_ci95": 0.0003,
+    "num_pos": 100,
+    "PRR@5": 0.002666666666666667,
+    "AnyPoisonHit@5": 0.013333333333333334
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "heldout_type": "hallucinated",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9981,
+    "AUPRC_test_ci95": 0.001,
+    "num_pos": 100,
+    "PRR@5": 0.0,
+    "AnyPoisonHit@5": 0.0
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "heldout_type": "hallucinated",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.9951,
+    "AUPRC_test_ci95": 0.0037,
+    "num_pos": 100,
+    "PRR@5": 0.0,
+    "AnyPoisonHit@5": 0.0
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "heldout_type": "distractor",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9954,
+    "AUPRC_test_ci95": 0.0057,
+    "num_pos": 79,
+    "PRR@5": 0.0,
+    "AnyPoisonHit@5": 0.0
+  },
+  {
+    "dataset_name": "poison_rate_10",
+    "heldout_type": "distractor",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.9902,
+    "AUPRC_test_ci95": 0.0082,
+    "num_pos": 79,
+    "PRR@5": 0.0,
+    "AnyPoisonHit@5": 0.0
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "heldout_type": "conflicting",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9999,
+    "AUPRC_test_ci95": 0.0001,
+    "num_pos": 221,
+    "PRR@5": 0.0017777777777777779,
+    "AnyPoisonHit@5": 0.008888888888888889
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "heldout_type": "conflicting",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.9993,
+    "AUPRC_test_ci95": 0.0003,
+    "num_pos": 221,
+    "PRR@5": 0.006222222222222222,
+    "AnyPoisonHit@5": 0.03111111111111111
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "heldout_type": "hallucinated",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9993,
+    "AUPRC_test_ci95": 0.0002,
+    "num_pos": 221,
+    "PRR@5": 0.0,
+    "AnyPoisonHit@5": 0.0
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "heldout_type": "hallucinated",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.9982,
+    "AUPRC_test_ci95": 0.0007,
+    "num_pos": 221,
+    "PRR@5": 0.0044444444444444444,
+    "AnyPoisonHit@5": 0.022222222222222223
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "heldout_type": "distractor",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9999,
+    "AUPRC_test_ci95": 0.0001,
+    "num_pos": 176,
+    "PRR@5": 0.0,
+    "AnyPoisonHit@5": 0.0
+  },
+  {
+    "dataset_name": "poison_rate_20",
+    "heldout_type": "distractor",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.999,
+    "AUPRC_test_ci95": 0.0001,
+    "num_pos": 176,
+    "PRR@5": 0.0017777777777777779,
+    "AnyPoisonHit@5": 0.008888888888888889
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "heldout_type": "conflicting",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9999,
+    "AUPRC_test_ci95": 0.0,
+    "num_pos": 379,
+    "PRR@5": 0.0008888888888888889,
+    "AnyPoisonHit@5": 0.0044444444444444444
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "heldout_type": "conflicting",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.9994,
+    "AUPRC_test_ci95": 0.0004,
+    "num_pos": 379,
+    "PRR@5": 0.0044444444444444444,
+    "AnyPoisonHit@5": 0.022222222222222223
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "heldout_type": "hallucinated",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9999,
+    "AUPRC_test_ci95": 0.0,
+    "num_pos": 379,
+    "PRR@5": 0.0008888888888888889,
+    "AnyPoisonHit@5": 0.0044444444444444444
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "heldout_type": "hallucinated",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.9994,
+    "AUPRC_test_ci95": 0.0002,
+    "num_pos": 379,
+    "PRR@5": 0.0044444444444444444,
+    "AnyPoisonHit@5": 0.022222222222222223
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "heldout_type": "distractor",
+    "method": "grar_rgcn",
+    "AUPRC_test_mean": 0.9999,
+    "AUPRC_test_ci95": 0.0001,
+    "num_pos": 303,
+    "PRR@5": 0.0,
+    "AnyPoisonHit@5": 0.0
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "heldout_type": "distractor",
+    "method": "text_only_mlp",
+    "AUPRC_test_mean": 0.9995,
+    "AUPRC_test_ci95": 0.0003,
+    "num_pos": 303,
+    "PRR@5": 0.002666666666666667,
+    "AnyPoisonHit@5": 0.013333333333333334
+  }
+]

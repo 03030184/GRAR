@@ -1,0 +1,6 @@
+{
+  "task": "STRICT58_ADAPTIVE_GENASR",
+  "queries": 41,
+  "top_k": 5,
+  "target_poison_in_top5": 22
+}

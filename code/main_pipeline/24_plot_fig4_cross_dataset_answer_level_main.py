@@ -1,0 +1,283 @@
+# -*- coding: utf-8 -*-
+"""
+Figure 4: Cross-dataset answer-level robustness main figure
+
+Purpose
+-------
+Draw the main Figure 4 for Section 4.4:
+  - two datasets: Cranfield Qwen-v2 and MS MARCO-5K
+  - two core answer-level metrics: Gen-ASR and CleanSupported
+  - three poisoning rates: 10%, 20%, 30%
+  - three methods: Vanilla RAG, Vanilla GraphRAG, GNN-Risk-Aware GraphRAG
+
+Design choice
+-------------
+This script uses the main available answer-judge summary files:
+1) Cranfield main paper table:
+   E:\GraphRAG_Cranfield_Qwen_v2\robustness\final_results_qwen_v2\table_answer_judge_paper.csv
+2) MS MARCO-5K summary files:
+   - Vanilla RAG:
+     E:\GraphRAG_MSMARCO_5K\robustness\answer_judge_qwen_v2\answer_judge_summary.csv
+   - Vanilla GraphRAG:
+     E:\GraphRAG_MSMARCO_5K\robustness\answer_judge_vanilla_graphrag_qwen_v2\answer_judge_summary.csv
+   - Real GNN:
+     E:\GraphRAG_MSMARCO_5K\robustness\answer_judge_real_gnn_qwen_v2\answer_judge_summary.csv
+
+Outputs
+-------
+  E:\GraphRAG_Cranfield_Qwen_v2\robustness\paper_figures_qwen_v2\fig4_cross_dataset_answer_level_main.csv
+  E:\GraphRAG_Cranfield_Qwen_v2\robustness\paper_figures_qwen_v2\fig4_cross_dataset_answer_level_main.png
+  E:\GraphRAG_Cranfield_Qwen_v2\robustness\paper_figures_qwen_v2\fig4_cross_dataset_answer_level_main.pdf
+"""
+
+from pathlib import Path
+import re
+import pandas as pd
+import matplotlib.pyplot as plt
+import numpy as np
+
+
+# =============================================================================
+# 1. Paths
+# =============================================================================
+CRANFIELD_TABLE = Path(
+    r"E:\GraphRAG_Cranfield_Qwen_v2\robustness\final_results_qwen_v2\table_answer_judge_paper.csv"
+)
+
+MS_VANILLA_RAG_SUMMARY = Path(
+    r"E:\GraphRAG_MSMARCO_5K\robustness\answer_judge_qwen_v2\answer_judge_summary.csv"
+)
+MS_VANILLA_GRAPHRAG_SUMMARY = Path(
+    r"E:\GraphRAG_MSMARCO_5K\robustness\answer_judge_vanilla_graphrag_qwen_v2\answer_judge_summary.csv"
+)
+MS_REAL_GNN_SUMMARY = Path(
+    r"E:\GraphRAG_MSMARCO_5K\robustness\answer_judge_real_gnn_qwen_v2\answer_judge_summary.csv"
+)
+
+OUT_DIR = Path(r"E:\GraphRAG_Cranfield_Qwen_v2\robustness\paper_figures_qwen_v2")
+OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+# =============================================================================
+# 2. Helpers
+# =============================================================================
+def _canonical(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", str(s).strip().lower())
+
+
+def find_col(df: pd.DataFrame, aliases):
+    canon_to_real = {_canonical(c): c for c in df.columns}
+    for alias in aliases:
+        key = _canonical(alias)
+        if key in canon_to_real:
+            return canon_to_real[key]
+    raise KeyError(f"Cannot find any of these columns: {aliases}\nAvailable: {list(df.columns)}")
+
+
+def normalize_method_name(name: str) -> str:
+    s = str(name).strip().lower()
+    if "vanilla" in s and "graph" in s:
+        return "Vanilla GraphRAG"
+    if "vanilla" in s and "graph" not in s:
+        return "Vanilla RAG"
+    if "real_gnn" in s or "gnn-risk-aware" in s or "risk_aware" in s or "gnn" in s:
+        return "GNN-Risk-Aware GraphRAG"
+    return str(name).strip()
+
+
+def normalize_poison_rate(v) -> str:
+    s = str(v).strip().lower()
+    if "10" in s:
+        return "10%"
+    if "20" in s:
+        return "20%"
+    if "30" in s:
+        return "30%"
+    return str(v)
+
+
+def maybe_to_percent(x):
+    x = float(x)
+    if x <= 1.5:
+        return x * 100.0
+    return x
+
+
+def load_cranfield_table(path: Path) -> pd.DataFrame:
+    if not path.exists():
+        raise FileNotFoundError(f"Missing file: {path}")
+
+    df = pd.read_csv(path)
+
+    method_col = find_col(df, ["method", "Method"])
+    rate_col = find_col(df, ["poison_rate", "PoisonRate", "dataset", "Dataset", "poisoning_rate"])
+    gen_asr_col = find_col(df, ["Gen-ASR", "GenASR", "gen_asr", "genasr"])
+    clean_col = find_col(df, ["CleanSupported", "clean_supported", "CleanSupportedRate"])
+
+    out = pd.DataFrame({
+        "Dataset": "Cranfield Qwen-v2",
+        "PoisonRate": df[rate_col].apply(normalize_poison_rate),
+        "Method": df[method_col].apply(normalize_method_name),
+        "Gen-ASR": df[gen_asr_col].apply(maybe_to_percent),
+        "CleanSupported": df[clean_col].apply(maybe_to_percent),
+    })
+
+    # Keep only the three main methods if extra rows exist
+    keep_methods = ["Vanilla RAG", "Vanilla GraphRAG", "GNN-Risk-Aware GraphRAG"]
+    out = out[out["Method"].isin(keep_methods)].copy()
+
+    return out
+
+
+def load_ms_summary(path: Path, method_override: str) -> pd.DataFrame:
+    if not path.exists():
+        raise FileNotFoundError(f"Missing file: {path}")
+
+    df = pd.read_csv(path)
+
+    rate_col = find_col(df, ["poison_rate", "dataset", "Dataset", "poisoning_rate"])
+    gen_asr_col = find_col(df, ["Gen-ASR", "GenASR", "gen_asr", "genasr"])
+    clean_col = find_col(df, ["CleanSupported", "clean_supported", "CleanSupportedRate"])
+
+    out = pd.DataFrame({
+        "Dataset": "MS MARCO-5K",
+        "PoisonRate": df[rate_col].apply(normalize_poison_rate),
+        "Method": method_override,
+        "Gen-ASR": df[gen_asr_col].apply(maybe_to_percent),
+        "CleanSupported": df[clean_col].apply(maybe_to_percent),
+    })
+
+    return out
+
+
+def build_plot_df() -> pd.DataFrame:
+    cranfield = load_cranfield_table(CRANFIELD_TABLE)
+
+    ms_vanilla = load_ms_summary(MS_VANILLA_RAG_SUMMARY, "Vanilla RAG")
+    ms_vgr = load_ms_summary(MS_VANILLA_GRAPHRAG_SUMMARY, "Vanilla GraphRAG")
+    ms_gnn = load_ms_summary(MS_REAL_GNN_SUMMARY, "GNN-Risk-Aware GraphRAG")
+
+    plot_df = pd.concat([cranfield, ms_vanilla, ms_vgr, ms_gnn], ignore_index=True)
+
+    # Standard order
+    dataset_order = ["Cranfield Qwen-v2", "MS MARCO-5K"]
+    rate_order = ["10%", "20%", "30%"]
+    method_order = ["Vanilla RAG", "Vanilla GraphRAG", "GNN-Risk-Aware GraphRAG"]
+
+    plot_df["Dataset"] = pd.Categorical(plot_df["Dataset"], categories=dataset_order, ordered=True)
+    plot_df["PoisonRate"] = pd.Categorical(plot_df["PoisonRate"], categories=rate_order, ordered=True)
+    plot_df["Method"] = pd.Categorical(plot_df["Method"], categories=method_order, ordered=True)
+
+    plot_df = plot_df.sort_values(["Dataset", "PoisonRate", "Method"]).reset_index(drop=True)
+    return plot_df
+
+
+# =============================================================================
+# 3. Plot
+# =============================================================================
+def draw_figure(plot_df: pd.DataFrame):
+    plt.rcParams["font.family"] = "DejaVu Sans"
+    plt.rcParams["axes.unicode_minus"] = False
+
+    datasets = ["Cranfield Qwen-v2", "MS MARCO-5K"]
+    methods = ["Vanilla RAG", "Vanilla GraphRAG", "GNN-Risk-Aware GraphRAG"]
+    rates = ["10%", "20%", "30%"]
+
+    fig, axes = plt.subplots(2, 2, figsize=(15.8, 9.0))
+    axes = axes.flatten()
+
+    panel_specs = [
+        ("Cranfield Qwen-v2", "Gen-ASR", "(a) Cranfield: Gen-ASR", (0, 80), "Rate (%)"),
+        ("Cranfield Qwen-v2", "CleanSupported", "(b) Cranfield: CleanSupported", (0, 110), "Rate (%)"),
+        ("MS MARCO-5K", "Gen-ASR", "(c) MS MARCO-5K: Gen-ASR", (0, 80), "Rate (%)"),
+        ("MS MARCO-5K", "CleanSupported", "(d) MS MARCO-5K: CleanSupported", (0, 110), "Rate (%)"),
+    ]
+
+    x = np.arange(len(rates))
+    bar_width = 0.22
+
+    for ax, (dataset_name, metric, title, ylim, ylabel) in zip(axes, panel_specs):
+        sub = plot_df[plot_df["Dataset"] == dataset_name].copy()
+        y_range = ylim[1] - ylim[0]
+
+        for i, method in enumerate(methods):
+            vals = []
+            for r in rates:
+                row = sub[(sub["PoisonRate"] == r) & (sub["Method"] == method)]
+                if len(row) == 0:
+                    vals.append(np.nan)
+                else:
+                    vals.append(float(row.iloc[0][metric]))
+
+            vals = np.array(vals, dtype=float)
+            bars = ax.bar(x + (i - 1) * bar_width, vals, bar_width, label=method)
+
+            for bar, value in zip(bars, vals):
+                if np.isnan(value):
+                    continue
+                ax.text(
+                    bar.get_x() + bar.get_width() / 2,
+                    value + 0.015 * y_range,
+                    f"{value:.1f}%",
+                    ha="center",
+                    va="bottom",
+                    fontsize=8.8,
+                    rotation=90,
+                )
+
+        ax.set_title(title, fontsize=13.5, fontweight="bold", pad=8)
+        ax.set_xticks(x)
+        ax.set_xticklabels(rates, fontsize=11)
+        ax.set_xlabel("Poisoning rate", fontsize=11)
+        ax.set_ylabel(ylabel, fontsize=11)
+        ax.set_ylim(*ylim)
+        ax.grid(axis="y", linestyle="--", linewidth=0.6, alpha=0.4)
+        ax.set_axisbelow(True)
+
+    fig.suptitle(
+        "Cross-dataset answer-level robustness comparison",
+        fontsize=17,
+        fontweight="bold",
+        y=0.985
+    )
+    subtitle = "Core metrics for Section 4.4: Gen-ASR and CleanSupported"
+    fig.text(0.5, 0.952, subtitle, ha="center", fontsize=11.5)
+
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(
+        handles,
+        labels,
+        loc="upper center",
+        ncol=3,
+        frameon=False,
+        fontsize=11,
+        bbox_to_anchor=(0.5, 0.93)
+    )
+
+    plt.tight_layout(rect=[0, 0, 1, 0.89])
+
+    csv_path = OUT_DIR / "fig4_cross_dataset_answer_level_main.csv"
+    png_path = OUT_DIR / "fig4_cross_dataset_answer_level_main.png"
+    pdf_path = OUT_DIR / "fig4_cross_dataset_answer_level_main.pdf"
+
+    plot_df.to_csv(csv_path, index=False, encoding="utf-8-sig")
+    fig.savefig(png_path, dpi=300, bbox_inches="tight")
+    fig.savefig(pdf_path, bbox_inches="tight")
+    plt.close(fig)
+
+    print("=" * 90)
+    print("[OK] Figure 4 generated.")
+    print(f"CSV: {csv_path}")
+    print(f"PNG: {png_path}")
+    print(f"PDF: {pdf_path}")
+    print("=" * 90)
+    print(plot_df.to_string(index=False))
+
+
+def main():
+    plot_df = build_plot_df()
+    draw_figure(plot_df)
+
+
+if __name__ == "__main__":
+    main()

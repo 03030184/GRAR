@@ -1,0 +1,11 @@
+{
+  "n_cases": 126,
+  "by_rate_arm": {
+    "poison_rate_01/vanilla": 7,
+    "poison_rate_01/grar": 7,
+    "poison_rate_01/mlp": 7,
+    "poison_rate_05/vanilla": 35,
+    "poison_rate_05/grar": 35,
+    "poison_rate_05/mlp": 35
+  }
+}

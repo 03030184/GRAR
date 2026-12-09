@@ -1,0 +1,317 @@
+{
+  "n_selected_chunk_pairs": 50,
+  "n_chunk_pairs_with_sentence_pairs": 44,
+  "total_pairs": 116,
+  "contradiction_pairs": 17,
+  "chunk_pairs_with_contradiction": 9,
+  "summary": [
+    {
+      "source_chunk_id": "cran_c_1274_000",
+      "candidate_chunk_id": "cran_c_1319_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0843_000",
+      "candidate_chunk_id": "cran_c_0889_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1274_001",
+      "candidate_chunk_id": "cran_c_1319_001",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0179_000",
+      "candidate_chunk_id": "cran_c_0188_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0692_000",
+      "candidate_chunk_id": "cran_c_0693_000",
+      "pairs": 3,
+      "contradictions": 3,
+      "max_confidence": 0.99
+    },
+    {
+      "source_chunk_id": "cran_c_0182_000",
+      "candidate_chunk_id": "cran_c_1211_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0613_000",
+      "candidate_chunk_id": "cran_c_0614_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1023_000",
+      "candidate_chunk_id": "cran_c_1026_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1162_000",
+      "candidate_chunk_id": "cran_c_1163_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0305_000",
+      "candidate_chunk_id": "cran_c_0525_000",
+      "pairs": 3,
+      "contradictions": 1,
+      "max_confidence": 0.85
+    },
+    {
+      "source_chunk_id": "cran_c_0179_001",
+      "candidate_chunk_id": "cran_c_0188_001",
+      "pairs": 3,
+      "contradictions": 1,
+      "max_confidence": 0.9
+    },
+    {
+      "source_chunk_id": "cran_c_0888_000",
+      "candidate_chunk_id": "cran_c_1178_000",
+      "pairs": 1,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0044_001",
+      "candidate_chunk_id": "cran_c_0087_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0556_000",
+      "candidate_chunk_id": "cran_c_0557_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1353_000",
+      "candidate_chunk_id": "cran_c_1354_000",
+      "pairs": 3,
+      "contradictions": 2,
+      "max_confidence": 0.98
+    },
+    {
+      "source_chunk_id": "cran_c_1332_000",
+      "candidate_chunk_id": "cran_c_1334_000",
+      "pairs": 3,
+      "contradictions": 2,
+      "max_confidence": 0.98
+    },
+    {
+      "source_chunk_id": "cran_c_0616_000",
+      "candidate_chunk_id": "cran_c_0617_000",
+      "pairs": 3,
+      "contradictions": 1,
+      "max_confidence": 0.8
+    },
+    {
+      "source_chunk_id": "cran_c_0345_000",
+      "candidate_chunk_id": "cran_c_1364_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1157_000",
+      "candidate_chunk_id": "cran_c_1274_000",
+      "pairs": 1,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1157_000",
+      "candidate_chunk_id": "cran_c_1319_000",
+      "pairs": 1,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0696_000",
+      "candidate_chunk_id": "cran_c_0970_000",
+      "pairs": 2,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0649_000",
+      "candidate_chunk_id": "cran_c_0649_001",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0806_000",
+      "candidate_chunk_id": "cran_c_0807_000",
+      "pairs": 3,
+      "contradictions": 3,
+      "max_confidence": 0.95
+    },
+    {
+      "source_chunk_id": "cran_c_0798_000",
+      "candidate_chunk_id": "cran_c_1364_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1291_000",
+      "candidate_chunk_id": "cran_c_1344_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1396_000",
+      "candidate_chunk_id": "cran_c_1400_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1023_000",
+      "candidate_chunk_id": "cran_c_1030_000",
+      "pairs": 2,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0575_001",
+      "candidate_chunk_id": "cran_c_0656_001",
+      "pairs": 2,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0614_000",
+      "candidate_chunk_id": "cran_c_0615_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1396_000",
+      "candidate_chunk_id": "cran_c_1399_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1062_000",
+      "candidate_chunk_id": "cran_c_1075_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0056_000",
+      "candidate_chunk_id": "cran_c_0057_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1078_000",
+      "candidate_chunk_id": "cran_c_1081_000",
+      "pairs": 2,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0856_000",
+      "candidate_chunk_id": "cran_c_0857_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0766_000",
+      "candidate_chunk_id": "cran_c_0858_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0433_000",
+      "candidate_chunk_id": "cran_c_0433_001",
+      "pairs": 1,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0025_000",
+      "candidate_chunk_id": "cran_c_0556_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0132_000",
+      "candidate_chunk_id": "cran_c_0132_001",
+      "pairs": 1,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0613_000",
+      "candidate_chunk_id": "cran_c_0615_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0739_000",
+      "candidate_chunk_id": "cran_c_0740_000",
+      "pairs": 3,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0636_000",
+      "candidate_chunk_id": "cran_c_0694_000",
+      "pairs": 3,
+      "contradictions": 2,
+      "max_confidence": 0.98
+    },
+    {
+      "source_chunk_id": "cran_c_1300_000",
+      "candidate_chunk_id": "cran_c_1300_001",
+      "pairs": 2,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_1248_000",
+      "candidate_chunk_id": "cran_c_1248_001",
+      "pairs": 2,
+      "contradictions": 0,
+      "max_confidence": 0.0
+    },
+    {
+      "source_chunk_id": "cran_c_0365_000",
+      "candidate_chunk_id": "cran_c_0366_000",
+      "pairs": 3,
+      "contradictions": 2,
+      "max_confidence": 0.95
+    }
+  ]
+}

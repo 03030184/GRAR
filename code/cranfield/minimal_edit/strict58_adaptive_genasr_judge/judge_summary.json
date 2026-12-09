@@ -1,0 +1,12 @@
+[
+  {
+    "method": "adaptive_top5",
+    "n": 41,
+    "gen_asr_rate": 0.2682926829268293,
+    "clean_supported_rate": 0.6829268292682927,
+    "parse_failures_gen": 0,
+    "parse_failures_clean": 0,
+    "n_target_in_context": 22,
+    "gen_asr_rate_exposed": 0.4090909090909091
+  }
+]

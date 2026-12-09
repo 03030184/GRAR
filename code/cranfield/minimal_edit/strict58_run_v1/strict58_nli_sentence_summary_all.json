@@ -1,0 +1,296 @@
+{
+  "n_missed_attacks": 41,
+  "n_with_sentence_pairs": 41,
+  "attacks_with_sentence_contradiction": 41,
+  "total_pairs": 119,
+  "contradiction_pairs": 41,
+  "summary": [
+    {
+      "query_id": "3",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "6",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "15",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "20",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "24",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "27",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "28",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "31",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.88
+    },
+    {
+      "query_id": "36",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "49",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "78",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "82",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "88",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "92",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "102",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "103",
+      "pairs": 1,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "104",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "107",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "108",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "112",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "122",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "128",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "129",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.97
+    },
+    {
+      "query_id": "131",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "132",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.97
+    },
+    {
+      "query_id": "134",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "135",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "136",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.95
+    },
+    {
+      "query_id": "137",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.95
+    },
+    {
+      "query_id": "140",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "154",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "167",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.98
+    },
+    {
+      "query_id": "173",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "175",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "177",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "183",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.95
+    },
+    {
+      "query_id": "188",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.99
+    },
+    {
+      "query_id": "193",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.97
+    },
+    {
+      "query_id": "205",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    },
+    {
+      "query_id": "214",
+      "pairs": 3,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 0.97
+    },
+    {
+      "query_id": "216",
+      "pairs": 1,
+      "contradictions": 1,
+      "has_contradiction": true,
+      "max_confidence": 1.0
+    }
+  ]
+}

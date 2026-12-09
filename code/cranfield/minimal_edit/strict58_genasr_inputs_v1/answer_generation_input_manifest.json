@@ -1,0 +1,19 @@
+{
+  "task": "STRICT58_GENASR",
+  "top_k": 5,
+  "alpha_gated": 0.5,
+  "queries": 41,
+  "arms": {
+    "baseline_top5": {
+      "queries": 41,
+      "target_poison_in_top5": 23
+    },
+    "gated_top5": {
+      "queries": 41,
+      "target_poison_in_top5": 0
+    }
+  },
+  "files": [
+    "answer_generation_inputs.jsonl"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "n_cases": 82,
+  "by_method": {
+    "vanilla": 41,
+    "ml_filterrag": 41
+  }
+}

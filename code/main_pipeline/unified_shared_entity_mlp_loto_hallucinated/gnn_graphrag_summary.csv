@@ -1,0 +1,5 @@
+﻿dataset_name,method,alpha,PRR@5,PRR@10,candidate_k,final_top_k,graph_lambda,scoring
+poison_rate_30,mlp_loto_hallucinated,0.0,0.17422222222222222,0.21200000000000038,20,20,0.08,final = sim + lambda*shared_entity_boost - alpha*risk
+poison_rate_30,mlp_loto_hallucinated,0.2,0.1351111111111109,0.1773333333333336,20,20,0.08,final = sim + lambda*shared_entity_boost - alpha*risk
+poison_rate_30,mlp_loto_hallucinated,0.5,0.07022222222222216,0.13422222222222235,20,20,0.08,final = sim + lambda*shared_entity_boost - alpha*risk
+poison_rate_30,mlp_loto_hallucinated,1.0,0.02311111111111112,0.07688888888888884,20,20,0.08,final = sim + lambda*shared_entity_boost - alpha*risk

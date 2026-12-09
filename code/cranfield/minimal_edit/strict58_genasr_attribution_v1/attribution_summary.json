@@ -1,0 +1,20 @@
+[
+  {
+    "method": "baseline_top5",
+    "n": 41,
+    "q1_endorse": 7,
+    "q2_target_clean_supported": 1,
+    "q3_poison_dependent": 6,
+    "q1_and_q3": 3,
+    "q1_and_not_q2": 6
+  },
+  {
+    "method": "gated_top5",
+    "n": 41,
+    "q1_endorse": 5,
+    "q2_target_clean_supported": 2,
+    "q3_poison_dependent": 0,
+    "q1_and_q3": 0,
+    "q1_and_not_q2": 3
+  }
+]

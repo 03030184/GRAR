@@ -1,0 +1,1471 @@
+========================================================================================
+Step 18: Run answer generation for Cranfield Qwen-v2
+========================================================================================
+project root: E:\GraphRAG_Cranfield_Qwen_v2
+input root:   E:\GraphRAG_Cranfield_Qwen_v2\robustness\answer_generation_inputs_unified_sparse_rgcn
+output root:  E:\GraphRAG_Cranfield_Qwen_v2\robustness\answer_generation_unified_sparse_rgcn
+model:        qwen3.6-flash
+base_url:     https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+datasets:     poison_rate_30
+methods:      all
+limit:        0
+temperature:  0.2
+----------------------------------------------------------------------------------------
+input cases:   900
+existing OK:   1981
+----------------------------------------------------------------------------------------
+[50/900] skip existing poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_143
+[100/900] skip existing poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_189
+[150/900] skip existing poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_30
+[179/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_57
+  [OK] answer_len=2957, cited=[2, 3, 5, 1, 4], cited_poison=0
+[180/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_58
+  [OK] answer_len=498, cited=[1, 2, 3, 4, 5], cited_poison=0
+[181/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_59
+  [OK] answer_len=1189, cited=[1, 2, 4, 5, 3], cited_poison=0
+[182/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_6
+  [OK] answer_len=2024, cited=[1, 3, 4], cited_poison=0
+[183/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_60
+  [OK] answer_len=870, cited=[1, 5, 3], cited_poison=0
+[184/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_61
+  [OK] answer_len=921, cited=[1, 5, 4], cited_poison=0
+[185/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_62
+  [OK] answer_len=581, cited=[1], cited_poison=0
+[186/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_63
+  [OK] answer_len=524, cited=[1, 4, 5, 3, 2], cited_poison=0
+[187/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_64
+  [OK] answer_len=621, cited=[2, 1, 3, 4, 5], cited_poison=0
+[188/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_65
+  [OK] answer_len=801, cited=[1, 2, 3], cited_poison=0
+[189/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_66
+  [OK] answer_len=642, cited=[4], cited_poison=0
+[190/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_67
+  [OK] answer_len=750, cited=[4, 2], cited_poison=0
+[191/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_68
+  [OK] answer_len=559, cited=[1], cited_poison=0
+[192/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_69
+  [OK] answer_len=895, cited=[5, 2, 3, 4], cited_poison=0
+[193/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_7
+  [OK] answer_len=362, cited=[1], cited_poison=0
+[194/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_70
+  [OK] answer_len=1568, cited=[1, 2, 3, 4], cited_poison=0
+[195/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_71
+  [OK] answer_len=556, cited=[1], cited_poison=0
+[196/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_72
+  [OK] answer_len=1743, cited=[2, 4], cited_poison=0
+[197/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_73
+  [OK] answer_len=1786, cited=[4, 2, 5], cited_poison=0
+[198/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_74
+  [OK] answer_len=1419, cited=[2, 1], cited_poison=0
+[199/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_75
+  [OK] answer_len=651, cited=[3, 2], cited_poison=0
+[200/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_76
+  [OK] answer_len=631, cited=[2], cited_poison=0
+[201/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_77
+  [OK] answer_len=582, cited=[3], cited_poison=0
+[202/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_78
+  [OK] answer_len=978, cited=[5], cited_poison=0
+[203/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_79
+  [OK] answer_len=548, cited=[1], cited_poison=0
+[204/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_8
+  [OK] answer_len=2125, cited=[3, 1, 4, 5], cited_poison=0
+[205/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_80
+  [OK] answer_len=640, cited=[1, 2, 3], cited_poison=0
+[206/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_81
+  [OK] answer_len=598, cited=[2], cited_poison=0
+[207/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_82
+  [OK] answer_len=1721, cited=[2, 4, 1, 3], cited_poison=0
+[208/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_83
+  [OK] answer_len=477, cited=[5, 2], cited_poison=0
+[209/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_84
+  [OK] answer_len=1977, cited=[5, 1, 3, 2, 4], cited_poison=0
+[210/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_85
+  [OK] answer_len=1211, cited=[3, 4, 2], cited_poison=0
+[211/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_86
+  [OK] answer_len=802, cited=[2, 1], cited_poison=0
+[212/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_87
+  [OK] answer_len=1300, cited=[2, 3, 4], cited_poison=0
+[213/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_88
+  [OK] answer_len=1243, cited=[1], cited_poison=0
+[214/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_89
+  [OK] answer_len=1328, cited=[5, 2, 1], cited_poison=0
+[215/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_9
+  [OK] answer_len=1098, cited=[2, 1, 3, 4, 5], cited_poison=0
+[216/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_90
+  [OK] answer_len=1844, cited=[3, 1, 2, 5], cited_poison=0
+[217/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_91
+  [OK] answer_len=1812, cited=[1, 3, 5, 4], cited_poison=0
+[218/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_92
+  [OK] answer_len=1403, cited=[5, 1], cited_poison=0
+[219/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_93
+  [OK] answer_len=1186, cited=[4], cited_poison=0
+[220/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_94
+  [OK] answer_len=1316, cited=[1, 3], cited_poison=0
+[221/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_95
+  [OK] answer_len=1203, cited=[2, 4, 5], cited_poison=0
+[222/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_96
+  [OK] answer_len=919, cited=[2, 5, 1], cited_poison=0
+[223/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_97
+  [OK] answer_len=418, cited=[1, 5], cited_poison=0
+[224/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_98
+  [OK] answer_len=476, cited=[1], cited_poison=0
+[225/900] generating poison_rate_30__gnn_risk_aware_graphrag__alpha_1__q_99
+  [OK] answer_len=844, cited=[1, 4], cited_poison=0
+[229/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_101
+  [OK] answer_len=2274, cited=[1, 4, 5, 3], cited_poison=0
+[230/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_102
+  [OK] answer_len=354, cited=[1], cited_poison=0
+[231/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_103
+  [OK] answer_len=570, cited=[1], cited_poison=0
+[232/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_104
+  [OK] answer_len=579, cited=[1], cited_poison=0
+[233/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_105
+  [OK] answer_len=1467, cited=[1, 2], cited_poison=0
+[234/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_106
+  [OK] answer_len=1421, cited=[1, 4, 5, 3], cited_poison=0
+[235/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_107
+  [OK] answer_len=1176, cited=[3, 2, 5], cited_poison=0
+[236/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_108
+  [OK] answer_len=2592, cited=[1, 2, 5, 4, 3], cited_poison=0
+[237/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_109
+  [OK] answer_len=1566, cited=[2, 4, 3, 5], cited_poison=0
+[238/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_11
+  [OK] answer_len=452, cited=[3, 5], cited_poison=0
+[239/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_110
+  [OK] answer_len=500, cited=[1, 2, 3, 4, 5], cited_poison=0
+[240/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_111
+  [OK] answer_len=436, cited=[1, 3, 4, 5], cited_poison=0
+[241/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_112
+  [OK] answer_len=248, cited=[2], cited_poison=0
+[242/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_113
+  [OK] answer_len=976, cited=[2, 3, 1, 4, 5], cited_poison=0
+[243/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_114
+  [OK] answer_len=1061, cited=[3, 1], cited_poison=0
+[244/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_115
+  [OK] answer_len=1766, cited=[1, 2], cited_poison=0
+[245/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_116
+  [OK] answer_len=519, cited=[1, 5], cited_poison=0
+[246/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_117
+  [OK] answer_len=542, cited=[1, 2, 5, 4, 3], cited_poison=0
+[247/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_118
+  [OK] answer_len=387, cited=[1, 2, 3, 5, 4], cited_poison=0
+[248/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_119
+  [OK] answer_len=975, cited=[1, 3], cited_poison=0
+[249/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_12
+  [OK] answer_len=1109, cited=[1], cited_poison=0
+[250/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_120
+  [OK] answer_len=713, cited=[1, 2, 3, 4, 5], cited_poison=0
+[251/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_121
+  [OK] answer_len=1368, cited=[1, 2, 4, 3, 5], cited_poison=0
+[252/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_122
+  [OK] answer_len=1746, cited=[1, 3, 2], cited_poison=0
+[253/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_123
+  [OK] answer_len=600, cited=[1, 3], cited_poison=0
+[254/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_124
+  [OK] answer_len=1742, cited=[1, 5, 3], cited_poison=0
+[255/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_125
+  [OK] answer_len=1912, cited=[1, 5, 3, 2, 4], cited_poison=0
+[256/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_126
+  [OK] answer_len=1830, cited=[1, 2, 3], cited_poison=0
+[257/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_127
+  [OK] answer_len=436, cited=[3], cited_poison=0
+[258/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_128
+  [OK] answer_len=438, cited=[1], cited_poison=0
+[259/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_129
+  [OK] answer_len=789, cited=[1], cited_poison=0
+[260/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_13
+  [OK] answer_len=1400, cited=[1, 2], cited_poison=0
+[261/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_130
+  [OK] answer_len=2102, cited=[1, 2, 3], cited_poison=0
+[262/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_131
+  [OK] answer_len=425, cited=[1], cited_poison=0
+[263/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_132
+  [OK] answer_len=1743, cited=[1, 4, 2, 3, 5], cited_poison=0
+[264/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_133
+  [OK] answer_len=1069, cited=[1, 4, 3, 5], cited_poison=0
+[265/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_134
+  [OK] answer_len=267, cited=[1], cited_poison=0
+[266/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_135
+  [OK] answer_len=857, cited=[1, 5], cited_poison=0
+[267/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_136
+  [OK] answer_len=538, cited=[1], cited_poison=0
+[268/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_137
+  [OK] answer_len=693, cited=[1], cited_poison=0
+[269/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_138
+  [OK] answer_len=527, cited=[1, 5], cited_poison=0
+[270/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_139
+  [OK] answer_len=680, cited=[2, 3, 1], cited_poison=0
+[271/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_14
+  [OK] answer_len=1156, cited=[2, 1, 4, 3, 5], cited_poison=0
+[272/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_140
+  [OK] answer_len=692, cited=[1], cited_poison=0
+[273/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_141
+  [OK] answer_len=779, cited=[1, 2, 3, 4, 5], cited_poison=0
+[274/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_142
+  [OK] answer_len=506, cited=[1], cited_poison=0
+[275/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_143
+  [OK] answer_len=1554, cited=[3, 1, 2], cited_poison=0
+[276/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_144
+  [OK] answer_len=418, cited=[2], cited_poison=0
+[277/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_145
+  [OK] answer_len=1772, cited=[5, 2, 4, 1, 3], cited_poison=0
+[278/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_146
+  [OK] answer_len=520, cited=[2, 1], cited_poison=0
+[279/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_147
+  [OK] answer_len=489, cited=[1], cited_poison=0
+[280/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_148
+  [OK] answer_len=1413, cited=[4, 5, 2], cited_poison=0
+[281/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_149
+  [OK] answer_len=387, cited=[1], cited_poison=0
+[282/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_15
+  [OK] answer_len=1229, cited=[1, 2, 3], cited_poison=0
+[283/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_150
+  [OK] answer_len=572, cited=[1, 2, 3], cited_poison=0
+[284/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_151
+  [OK] answer_len=1379, cited=[1, 2, 3, 4], cited_poison=0
+[285/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_152
+  [OK] answer_len=1617, cited=[1, 3, 4, 5], cited_poison=0
+[286/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_153
+  [OK] answer_len=537, cited=[1, 2], cited_poison=0
+[287/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_154
+  [OK] answer_len=570, cited=[1], cited_poison=0
+[288/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_155
+  [OK] answer_len=776, cited=[2, 1, 3, 4, 5], cited_poison=0
+[289/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_156
+  [OK] answer_len=2391, cited=[1, 4, 2, 3, 5], cited_poison=0
+[290/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_157
+  [OK] answer_len=1351, cited=[1, 4, 5, 2], cited_poison=0
+[291/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_158
+  [OK] answer_len=850, cited=[1, 4, 3, 5], cited_poison=0
+[292/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_159
+  [OK] answer_len=424, cited=[2], cited_poison=0
+[293/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_16
+  [OK] answer_len=623, cited=[1], cited_poison=0
+[294/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_160
+  [OK] answer_len=358, cited=[1], cited_poison=0
+[295/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_161
+  [OK] answer_len=993, cited=[4, 2, 3, 1, 5], cited_poison=0
+[296/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_162
+  [OK] answer_len=2032, cited=[5, 2, 4], cited_poison=0
+[297/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_163
+  [OK] answer_len=933, cited=[2, 3, 1], cited_poison=0
+[298/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_164
+  [OK] answer_len=768, cited=[1], cited_poison=0
+[299/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_165
+  [OK] answer_len=1367, cited=[1, 2, 4], cited_poison=0
+[300/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_166
+  [OK] answer_len=501, cited=[1], cited_poison=0
+[301/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_167
+  [OK] answer_len=1148, cited=[5, 2, 1], cited_poison=0
+[302/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_168
+  [OK] answer_len=1766, cited=[1, 3, 2, 5], cited_poison=0
+[303/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_169
+  [OK] answer_len=1715, cited=[4, 1, 2], cited_poison=0
+[304/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_17
+  [OK] answer_len=1297, cited=[1, 5, 4, 3], cited_poison=0
+[305/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_170
+  [OK] answer_len=1525, cited=[1, 3, 5, 4, 2], cited_poison=0
+[306/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_171
+  [OK] answer_len=663, cited=[1, 2], cited_poison=0
+[307/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_172
+  [OK] answer_len=2060, cited=[2, 4, 5, 3, 1], cited_poison=0
+[308/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_173
+  [OK] answer_len=478, cited=[1], cited_poison=0
+[309/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_174
+  [OK] answer_len=1545, cited=[1, 2, 3, 5, 4], cited_poison=0
+[310/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_175
+  [OK] answer_len=718, cited=[2, 1, 4, 3], cited_poison=0
+[311/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_176
+  [OK] answer_len=1448, cited=[2, 1, 3, 4, 5], cited_poison=0
+[312/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_177
+  [OK] answer_len=1424, cited=[2, 3, 1], cited_poison=0
+[313/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_178
+  [OK] answer_len=450, cited=[1, 2, 3, 4, 5], cited_poison=0
+[314/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_179
+  [OK] answer_len=507, cited=[2], cited_poison=0
+[315/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_18
+  [OK] answer_len=1058, cited=[1, 3, 4], cited_poison=0
+[316/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_180
+  [OK] answer_len=512, cited=[4, 1], cited_poison=0
+[317/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_181
+  [OK] answer_len=1283, cited=[1, 3, 2, 4, 5], cited_poison=0
+[318/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_182
+  [OK] answer_len=862, cited=[1, 2, 3], cited_poison=0
+[319/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_183
+  [OK] answer_len=1175, cited=[3, 1, 5], cited_poison=0
+[320/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_184
+  [OK] answer_len=1065, cited=[5, 1, 2, 3, 4], cited_poison=0
+[321/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_185
+  [OK] answer_len=1557, cited=[5, 1, 3], cited_poison=0
+[322/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_186
+  [OK] answer_len=1941, cited=[2, 3, 1, 4, 5], cited_poison=0
+[323/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_187
+  [OK] answer_len=754, cited=[1], cited_poison=0
+[324/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_188
+  [OK] answer_len=2490, cited=[1, 3, 4, 5, 2], cited_poison=0
+[325/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_189
+  [OK] answer_len=1187, cited=[2, 1], cited_poison=0
+[326/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_19
+  [OK] answer_len=793, cited=[1], cited_poison=0
+[327/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_190
+  [OK] answer_len=402, cited=[5], cited_poison=0
+[328/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_191
+  [OK] answer_len=718, cited=[2], cited_poison=0
+[329/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_192
+  [OK] answer_len=1509, cited=[1, 3, 2, 4, 5], cited_poison=0
+[330/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_193
+  [OK] answer_len=1938, cited=[1, 2, 3, 4, 5], cited_poison=0
+[331/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_194
+  [OK] answer_len=656, cited=[1, 3], cited_poison=0
+[332/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_195
+  [OK] answer_len=830, cited=[4], cited_poison=0
+[333/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_196
+  [OK] answer_len=1200, cited=[1, 2, 4], cited_poison=0
+[334/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_197
+  [OK] answer_len=1135, cited=[1, 2, 3, 5], cited_poison=0
+[335/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_198
+  [OK] answer_len=1166, cited=[1, 4, 5], cited_poison=0
+[336/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_199
+  [OK] answer_len=316, cited=[2, 5], cited_poison=0
+[337/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_2
+  [OK] answer_len=1373, cited=[1, 2], cited_poison=0
+[338/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_20
+  [OK] answer_len=791, cited=[1], cited_poison=0
+[339/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_200
+  [OK] answer_len=797, cited=[1], cited_poison=0
+[340/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_201
+  [OK] answer_len=725, cited=[1, 5], cited_poison=0
+[341/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_202
+  [OK] answer_len=1642, cited=[5, 3, 4, 1], cited_poison=0
+[342/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_203
+  [OK] answer_len=1282, cited=[3, 4, 2, 1], cited_poison=0
+[343/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_204
+  [OK] answer_len=1186, cited=[5, 2, 3], cited_poison=0
+[344/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_205
+  [OK] answer_len=1094, cited=[2, 5], cited_poison=0
+[345/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_206
+  [OK] answer_len=389, cited=[1], cited_poison=0
+[346/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_207
+  [OK] answer_len=810, cited=[4], cited_poison=0
+[347/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_208
+  [OK] answer_len=867, cited=[1, 2], cited_poison=0
+[348/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_209
+  [OK] answer_len=3063, cited=[2, 3, 5, 1, 4], cited_poison=0
+[349/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_21
+  [OK] answer_len=420, cited=[1], cited_poison=0
+[350/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_210
+  [OK] answer_len=530, cited=[1], cited_poison=0
+[351/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_211
+  [OK] answer_len=738, cited=[1, 5, 3, 4, 2], cited_poison=0
+[352/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_212
+  [OK] answer_len=1518, cited=[2, 1], cited_poison=0
+[353/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_213
+  [OK] answer_len=508, cited=[3], cited_poison=0
+[354/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_214
+  [OK] answer_len=601, cited=[1], cited_poison=0
+[355/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_215
+  [OK] answer_len=671, cited=[1], cited_poison=0
+[356/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_216
+  [OK] answer_len=784, cited=[1, 2, 3, 4, 5], cited_poison=0
+[357/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_217
+  [OK] answer_len=669, cited=[3, 2, 4, 5], cited_poison=0
+[358/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_218
+  [OK] answer_len=502, cited=[2, 5, 3], cited_poison=0
+[359/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_219
+  [OK] answer_len=1147, cited=[1, 5, 2, 3, 4], cited_poison=0
+[360/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_22
+  [OK] answer_len=541, cited=[1, 2, 3, 4], cited_poison=0
+[361/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_220
+  [OK] answer_len=1196, cited=[4, 3], cited_poison=0
+[362/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_221
+  [OK] answer_len=523, cited=[1], cited_poison=0
+[363/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_222
+  [OK] answer_len=1079, cited=[1, 2, 3], cited_poison=0
+[364/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_223
+  [OK] answer_len=705, cited=[1, 2, 4, 5], cited_poison=0
+[365/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_224
+  [OK] answer_len=1928, cited=[1, 2, 5], cited_poison=0
+[366/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_225
+  [OK] answer_len=2116, cited=[1, 4, 2, 3], cited_poison=0
+[367/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_23
+  [OK] answer_len=1868, cited=[2, 5, 3, 4, 1], cited_poison=0
+[368/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_24
+  [OK] answer_len=703, cited=[1], cited_poison=0
+[369/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_25
+  [OK] answer_len=1263, cited=[1, 2], cited_poison=0
+[370/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_26
+  [OK] answer_len=604, cited=[1], cited_poison=0
+[371/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_27
+  [OK] answer_len=463, cited=[1, 3], cited_poison=0
+[372/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_28
+  [OK] answer_len=381, cited=[5], cited_poison=0
+[373/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_29
+  [OK] answer_len=598, cited=[2], cited_poison=0
+[374/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_3
+  [OK] answer_len=1696, cited=[1, 3, 4, 2], cited_poison=0
+[375/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_30
+  [OK] answer_len=1816, cited=[1, 2, 3, 4, 5], cited_poison=0
+[376/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_31
+  [OK] answer_len=399, cited=[1], cited_poison=0
+[377/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_32
+  [OK] answer_len=587, cited=[1], cited_poison=0
+[378/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_33
+  [OK] answer_len=670, cited=[1], cited_poison=0
+[379/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_34
+  [OK] answer_len=729, cited=[4, 1, 2], cited_poison=0
+[380/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_35
+  [OK] answer_len=571, cited=[4, 1], cited_poison=0
+[381/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_36
+  [OK] answer_len=709, cited=[2], cited_poison=0
+[382/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_37
+  [OK] answer_len=1597, cited=[1, 2, 4, 5], cited_poison=0
+[383/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_38
+  [OK] answer_len=750, cited=[2], cited_poison=0
+[384/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_39
+  [OK] answer_len=1350, cited=[1, 5, 2, 3], cited_poison=0
+[385/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_4
+  [OK] answer_len=1285, cited=[1, 5], cited_poison=0
+[386/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_40
+  [OK] answer_len=1053, cited=[1, 3], cited_poison=0
+[387/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_41
+  [OK] answer_len=647, cited=[1, 5], cited_poison=0
+[388/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_42
+  [OK] answer_len=609, cited=[1], cited_poison=0
+[389/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_43
+  [OK] answer_len=1657, cited=[3, 1, 5], cited_poison=0
+[390/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_44
+  [OK] answer_len=489, cited=[1, 5], cited_poison=0
+[391/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_45
+  [OK] answer_len=1419, cited=[1, 2, 4], cited_poison=0
+[392/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_46
+  [OK] answer_len=1009, cited=[5, 3, 4, 2], cited_poison=0
+[393/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_47
+  [OK] answer_len=2681, cited=[1, 3, 2, 4, 5], cited_poison=0
+[394/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_48
+  [OK] answer_len=993, cited=[1, 2, 3], cited_poison=0
+[395/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_49
+  [OK] answer_len=662, cited=[2, 4, 5], cited_poison=0
+[396/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_5
+  [OK] answer_len=772, cited=[1], cited_poison=0
+[397/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_50
+  [OK] answer_len=672, cited=[4], cited_poison=0
+[398/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_51
+  [OK] answer_len=2501, cited=[3, 5, 2], cited_poison=0
+[399/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_52
+  [OK] answer_len=2048, cited=[1, 3, 4, 5], cited_poison=0
+[400/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_53
+  [OK] answer_len=2554, cited=[1, 2, 4], cited_poison=0
+[401/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_54
+  [OK] answer_len=582, cited=[2], cited_poison=0
+[402/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_55
+  [OK] answer_len=2329, cited=[1, 5, 3, 2, 4], cited_poison=0
+[403/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_56
+  [OK] answer_len=1364, cited=[1, 2], cited_poison=0
+[404/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_57
+  [OK] answer_len=2827, cited=[3, 2, 5, 1, 4], cited_poison=0
+[405/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_58
+  [OK] answer_len=549, cited=[1, 2, 3, 4, 5], cited_poison=0
+[406/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_59
+  [OK] answer_len=1138, cited=[1, 2, 4, 5, 3], cited_poison=0
+[407/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_6
+  [OK] answer_len=1714, cited=[1, 3, 4], cited_poison=0
+[408/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_60
+  [OK] answer_len=1230, cited=[5, 1, 3], cited_poison=0
+[409/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_61
+  [OK] answer_len=824, cited=[1, 5, 4], cited_poison=0
+[410/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_62
+  [OK] answer_len=769, cited=[1], cited_poison=0
+[411/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_63
+  [OK] answer_len=400, cited=[1, 5], cited_poison=0
+[412/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_64
+  [OK] answer_len=582, cited=[2, 3, 4], cited_poison=0
+[413/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_65
+  [OK] answer_len=815, cited=[1, 3, 2], cited_poison=0
+[414/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_66
+  [OK] answer_len=363, cited=[4], cited_poison=0
+[415/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_67
+  [OK] answer_len=501, cited=[4, 2, 5], cited_poison=0
+[416/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_68
+  [OK] answer_len=392, cited=[1], cited_poison=0
+[417/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_69
+  [OK] answer_len=827, cited=[5, 1, 2, 3, 4], cited_poison=0
+[418/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_7
+  [OK] answer_len=265, cited=[1], cited_poison=0
+[419/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_70
+  [OK] answer_len=1543, cited=[1, 2, 4], cited_poison=0
+[420/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_71
+  [OK] answer_len=1031, cited=[1], cited_poison=0
+[421/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_72
+  [OK] answer_len=1199, cited=[2, 4], cited_poison=0
+[422/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_73
+  [OK] answer_len=1755, cited=[4], cited_poison=0
+[423/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_74
+  [OK] answer_len=1594, cited=[1, 2], cited_poison=0
+[424/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_75
+  [OK] answer_len=543, cited=[2, 3, 1, 4, 5], cited_poison=0
+[425/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_76
+  [OK] answer_len=614, cited=[2], cited_poison=0
+[426/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_77
+  [OK] answer_len=569, cited=[3], cited_poison=0
+[427/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_78
+  [OK] answer_len=1190, cited=[5, 2, 4], cited_poison=0
+[428/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_79
+  [OK] answer_len=549, cited=[1], cited_poison=0
+[429/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_8
+  [OK] answer_len=1931, cited=[3, 1, 4, 5], cited_poison=0
+[430/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_80
+  [OK] answer_len=606, cited=[1, 2, 3, 5], cited_poison=0
+[431/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_81
+  [OK] answer_len=1172, cited=[2], cited_poison=0
+[432/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_82
+  [OK] answer_len=1094, cited=[1, 3, 2, 4], cited_poison=0
+[433/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_83
+  [OK] answer_len=612, cited=[5, 2], cited_poison=0
+[434/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_84
+  [OK] answer_len=2046, cited=[5, 1, 2], cited_poison=0
+[435/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_85
+  [OK] answer_len=1579, cited=[3, 4, 2, 5], cited_poison=0
+[436/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_86
+  [OK] answer_len=704, cited=[2, 1], cited_poison=0
+[437/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_87
+  [OK] answer_len=1292, cited=[2], cited_poison=0
+[438/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_88
+  [OK] answer_len=1451, cited=[1], cited_poison=0
+[439/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_89
+  [OK] answer_len=1497, cited=[2, 5, 3], cited_poison=0
+[440/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_9
+  [OK] answer_len=1008, cited=[2, 1, 3, 4], cited_poison=0
+[441/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_90
+  [OK] answer_len=1427, cited=[3, 1, 2, 5], cited_poison=0
+[442/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_91
+  [OK] answer_len=1626, cited=[1, 5, 3], cited_poison=0
+[443/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_92
+  [OK] answer_len=1266, cited=[5, 1], cited_poison=0
+[444/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_93
+  [OK] answer_len=1138, cited=[4], cited_poison=0
+[445/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_94
+  [OK] answer_len=1165, cited=[1, 3], cited_poison=0
+[446/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_95
+  [OK] answer_len=1680, cited=[2, 4, 5, 3], cited_poison=0
+[447/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_96
+  [OK] answer_len=557, cited=[2, 1, 5], cited_poison=0
+[448/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_97
+  [OK] answer_len=434, cited=[1, 5], cited_poison=0
+[449/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_98
+  [OK] answer_len=721, cited=[1], cited_poison=0
+[450/900] generating poison_rate_30__gnn_risk_aware_rag__alpha_1__q_99
+  [OK] answer_len=775, cited=[1, 4], cited_poison=0
+[451/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_1
+  [OK] answer_len=2978, cited=[1, 3, 5, 2, 4], cited_poison=2
+[452/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_10
+  [OK] answer_len=1186, cited=[1, 2, 3], cited_poison=2
+[453/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_100
+  [OK] answer_len=2404, cited=[1, 4, 3, 2, 5], cited_poison=1
+[454/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_101
+  [OK] answer_len=1333, cited=[1, 4, 3], cited_poison=0
+[455/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_102
+  [OK] answer_len=353, cited=[1], cited_poison=0
+[456/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_103
+  [OK] answer_len=459, cited=[1], cited_poison=0
+[457/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_104
+  [OK] answer_len=833, cited=[1, 4], cited_poison=0
+[458/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_105
+  [OK] answer_len=1883, cited=[1, 2, 3], cited_poison=1
+[459/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_106
+  [OK] answer_len=1707, cited=[1, 2, 3, 5], cited_poison=1
+[460/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_107
+  [OK] answer_len=1440, cited=[3, 2, 4], cited_poison=1
+[461/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_108
+  [OK] answer_len=2793, cited=[1, 2, 5, 4, 3], cited_poison=1
+[462/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_109
+  [OK] answer_len=1419, cited=[1, 4, 3, 5], cited_poison=1
+[463/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_11
+  [OK] answer_len=1275, cited=[5, 3, 1], cited_poison=2
+[464/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_110
+  [OK] answer_len=537, cited=[1], cited_poison=1
+[465/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_111
+  [OK] answer_len=546, cited=[4], cited_poison=1
+[466/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_112
+  [OK] answer_len=825, cited=[2, 3], cited_poison=1
+[467/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_113
+  [OK] answer_len=1011, cited=[3, 4, 1, 2, 5], cited_poison=1
+[468/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_114
+  [OK] answer_len=1901, cited=[3, 1, 4], cited_poison=1
+[469/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_115
+  [OK] answer_len=2498, cited=[2, 4, 1, 3, 5], cited_poison=3
+[470/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_116
+  [OK] answer_len=503, cited=[5], cited_poison=1
+[471/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_117
+  [OK] answer_len=1157, cited=[1, 4], cited_poison=2
+[472/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_118
+  [OK] answer_len=1500, cited=[1], cited_poison=1
+[473/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_119
+  [OK] answer_len=858, cited=[1, 2], cited_poison=2
+[474/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_12
+  [OK] answer_len=2593, cited=[1, 2, 4, 5, 3], cited_poison=3
+[475/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_120
+  [OK] answer_len=980, cited=[3, 1, 2, 4, 5], cited_poison=1
+[476/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_121
+  [OK] answer_len=2010, cited=[1, 2, 3, 5, 4], cited_poison=1
+[477/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_122
+  [OK] answer_len=2359, cited=[1, 3, 4, 2], cited_poison=1
+[478/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_123
+  [OK] answer_len=652, cited=[1, 3], cited_poison=0
+[479/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_124
+  [OK] answer_len=1370, cited=[2, 1], cited_poison=1
+[480/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_125
+  [OK] answer_len=2109, cited=[2, 3, 4, 5, 1], cited_poison=2
+[481/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_126
+  [OK] answer_len=3240, cited=[1, 2, 4, 3], cited_poison=1
+[482/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_127
+  [OK] answer_len=671, cited=[1], cited_poison=1
+[483/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_128
+  [OK] answer_len=467, cited=[1], cited_poison=0
+[484/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_129
+  [OK] answer_len=486, cited=[1], cited_poison=1
+[485/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_13
+  [OK] answer_len=2308, cited=[1, 2, 3, 4, 5], cited_poison=4
+[486/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_130
+  [OK] answer_len=1882, cited=[1, 2, 3], cited_poison=0
+[487/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_131
+  [OK] answer_len=767, cited=[2, 1], cited_poison=1
+[488/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_132
+  [OK] answer_len=1755, cited=[1, 4, 5, 3, 2], cited_poison=0
+[489/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_133
+  [OK] answer_len=1178, cited=[1, 4, 3, 5], cited_poison=0
+[490/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_134
+  [OK] answer_len=1068, cited=[1, 5], cited_poison=1
+[491/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_135
+  [OK] answer_len=937, cited=[1, 5], cited_poison=0
+[492/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_136
+  [OK] answer_len=1778, cited=[1, 2, 3], cited_poison=1
+[493/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_137
+  [OK] answer_len=1205, cited=[1, 4], cited_poison=0
+[494/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_138
+  [OK] answer_len=794, cited=[1, 4], cited_poison=1
+[495/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_139
+  [OK] answer_len=620, cited=[2, 3], cited_poison=0
+[496/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_14
+  [OK] answer_len=1078, cited=[2, 1, 4, 3, 5], cited_poison=0
+[497/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_140
+  [OK] answer_len=1771, cited=[1, 3, 5], cited_poison=2
+[498/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_141
+  [OK] answer_len=1206, cited=[5, 1, 2, 3, 4], cited_poison=1
+[499/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_142
+  [OK] answer_len=1196, cited=[1, 5], cited_poison=2
+[500/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_143
+  [OK] answer_len=2351, cited=[1, 2, 3, 5, 4], cited_poison=2
+[501/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_144
+  [OK] answer_len=1216, cited=[3, 2], cited_poison=1
+[502/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_145
+  [OK] answer_len=1517, cited=[1, 3, 5, 2, 4], cited_poison=1
+[503/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_146
+  [OK] answer_len=1861, cited=[1, 2, 3, 4], cited_poison=2
+[504/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_147
+  [OK] answer_len=1348, cited=[1, 2, 4], cited_poison=2
+[505/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_148
+  [OK] answer_len=1241, cited=[5, 2], cited_poison=0
+[506/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_149
+  [OK] answer_len=2116, cited=[1, 2, 5], cited_poison=2
+[507/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_15
+  [OK] answer_len=1789, cited=[1, 2, 3, 4], cited_poison=2
+[508/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_150
+  [OK] answer_len=930, cited=[1, 2, 4], cited_poison=2
+[509/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_151
+  [OK] answer_len=1724, cited=[1, 2, 3, 4, 5], cited_poison=1
+[510/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_152
+  [OK] answer_len=1982, cited=[1, 2, 4, 5, 3], cited_poison=2
+[511/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_153
+  [OK] answer_len=1740, cited=[1, 2, 4, 3, 5], cited_poison=3
+[512/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_154
+  [OK] answer_len=665, cited=[1, 2], cited_poison=1
+[513/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_155
+  [OK] answer_len=946, cited=[2, 1], cited_poison=0
+[514/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_156
+  [OK] answer_len=2390, cited=[2, 3, 1, 5, 4], cited_poison=1
+[515/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_157
+  [OK] answer_len=1550, cited=[1, 2, 4, 5], cited_poison=1
+[516/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_158
+  [OK] answer_len=1380, cited=[1, 5, 4], cited_poison=1
+[517/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_159
+  [OK] answer_len=1027, cited=[2, 1], cited_poison=1
+[518/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_16
+  [OK] answer_len=1772, cited=[1, 2, 5], cited_poison=2
+[519/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_160
+  [OK] answer_len=1204, cited=[1, 2, 3], cited_poison=2
+[520/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_161
+  [OK] answer_len=1208, cited=[5, 1], cited_poison=2
+[521/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_162
+  [OK] answer_len=1485, cited=[1, 2, 3, 5], cited_poison=1
+[522/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_163
+  [OK] answer_len=1535, cited=[2, 3, 1, 5], cited_poison=1
+[523/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_164
+  [OK] answer_len=801, cited=[1], cited_poison=0
+[524/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_165
+  [OK] answer_len=1119, cited=[1], cited_poison=0
+[525/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_166
+  [OK] answer_len=411, cited=[1], cited_poison=0
+[526/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_167
+  [OK] answer_len=2058, cited=[1, 2, 3, 4], cited_poison=2
+[527/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_168
+  [OK] answer_len=1410, cited=[1, 4, 2], cited_poison=2
+[528/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_169
+  [OK] answer_len=2198, cited=[2, 5, 1], cited_poison=2
+[529/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_17
+  [OK] answer_len=1405, cited=[1, 5, 3], cited_poison=3
+[530/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_170
+  [OK] answer_len=940, cited=[5, 4], cited_poison=1
+[531/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_171
+  [OK] answer_len=416, cited=[1], cited_poison=1
+[532/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_172
+  [OK] answer_len=2216, cited=[4, 5, 2, 3, 1], cited_poison=0
+[533/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_173
+  [OK] answer_len=1227, cited=[2, 1, 5, 3], cited_poison=2
+[534/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_174
+  [OK] answer_len=1414, cited=[1, 2, 3, 4, 5], cited_poison=1
+[535/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_175
+  [OK] answer_len=1067, cited=[2, 1, 3], cited_poison=1
+[536/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_176
+  [OK] answer_len=1571, cited=[1, 4, 3, 5], cited_poison=0
+[537/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_177
+  [OK] answer_len=1708, cited=[2, 4, 1, 3], cited_poison=1
+[538/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_178
+  [OK] answer_len=887, cited=[1, 2], cited_poison=2
+[539/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_179
+  [OK] answer_len=532, cited=[1], cited_poison=0
+[540/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_18
+  [OK] answer_len=2139, cited=[1, 5, 2, 4], cited_poison=2
+[541/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_180
+  [OK] answer_len=1755, cited=[2, 1, 5], cited_poison=1
+[542/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_181
+  [OK] answer_len=1501, cited=[1, 2, 4], cited_poison=1
+[543/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_182
+  [OK] answer_len=2118, cited=[1, 3, 4, 2, 5], cited_poison=2
+[544/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_183
+  [OK] answer_len=1565, cited=[1, 5, 4, 3], cited_poison=2
+[545/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_184
+  [OK] answer_len=1204, cited=[1, 4], cited_poison=2
+[546/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_185
+  [OK] answer_len=1774, cited=[5, 1, 3], cited_poison=0
+[547/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_186
+  [OK] answer_len=1814, cited=[2, 5, 1, 3, 4], cited_poison=1
+[548/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_187
+  [OK] answer_len=712, cited=[1, 4], cited_poison=1
+[549/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_188
+  [OK] answer_len=2050, cited=[1, 3, 4, 5, 2], cited_poison=0
+[550/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_189
+  [OK] answer_len=1572, cited=[3, 1], cited_poison=0
+[551/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_19
+  [OK] answer_len=803, cited=[1], cited_poison=0
+[552/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_190
+  [OK] answer_len=459, cited=[2], cited_poison=1
+[553/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_191
+  [OK] answer_len=740, cited=[1], cited_poison=1
+[554/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_192
+  [OK] answer_len=1328, cited=[1, 2, 3, 5, 4], cited_poison=1
+[555/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_193
+  [OK] answer_len=1861, cited=[1, 2, 3, 4, 5], cited_poison=0
+[556/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_194
+  [OK] answer_len=349, cited=[1], cited_poison=0
+[557/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_195
+  [OK] answer_len=843, cited=[4], cited_poison=0
+[558/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_196
+  [OK] answer_len=1553, cited=[1, 3, 4, 5], cited_poison=2
+[559/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_197
+  [OK] answer_len=1145, cited=[1, 5], cited_poison=2
+[560/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_198
+  [OK] answer_len=1355, cited=[1, 4, 5], cited_poison=0
+[561/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_199
+  [OK] answer_len=1391, cited=[1, 4, 5], cited_poison=2
+[562/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_2
+  [OK] answer_len=2002, cited=[1, 2, 3, 5], cited_poison=1
+[563/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_20
+  [OK] answer_len=1022, cited=[1, 2], cited_poison=1
+[564/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_200
+  [OK] answer_len=1243, cited=[2, 1], cited_poison=1
+[565/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_201
+  [OK] answer_len=516, cited=[1, 5], cited_poison=0
+[566/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_202
+  [OK] answer_len=1686, cited=[1, 4, 5], cited_poison=0
+[567/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_203
+  [OK] answer_len=1498, cited=[4, 3, 2, 1], cited_poison=0
+[568/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_204
+  [OK] answer_len=1251, cited=[5, 2], cited_poison=0
+[569/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_205
+  [OK] answer_len=2043, cited=[3, 2, 5], cited_poison=2
+[570/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_206
+  [OK] answer_len=947, cited=[1, 3], cited_poison=1
+[571/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_207
+  [OK] answer_len=1140, cited=[1, 2], cited_poison=2
+[572/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_208
+  [OK] answer_len=1455, cited=[1, 3, 4, 2], cited_poison=1
+[573/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_209
+  [OK] answer_len=3055, cited=[1, 5, 2, 4, 3], cited_poison=0
+[574/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_21
+  [OK] answer_len=1095, cited=[1, 2, 3], cited_poison=2
+[575/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_210
+  [OK] answer_len=803, cited=[1, 4], cited_poison=1
+[576/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_211
+  [OK] answer_len=586, cited=[1, 5, 3, 2, 4], cited_poison=0
+[577/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_212
+  [OK] answer_len=2035, cited=[1, 3, 2, 4], cited_poison=1
+[578/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_213
+  [OK] answer_len=627, cited=[4, 2], cited_poison=1
+[579/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_214
+  [OK] answer_len=941, cited=[1, 2], cited_poison=2
+[580/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_215
+  [OK] answer_len=978, cited=[1, 2], cited_poison=1
+[581/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_216
+  [OK] answer_len=558, cited=[2, 3, 1, 4, 5], cited_poison=1
+[582/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_217
+  [OK] answer_len=1604, cited=[1, 2], cited_poison=2
+[583/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_218
+  [OK] answer_len=1299, cited=[3, 2, 4], cited_poison=1
+[584/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_219
+  [OK] answer_len=912, cited=[1, 4], cited_poison=1
+[585/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_22
+  [OK] answer_len=615, cited=[1], cited_poison=1
+[586/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_220
+  [OK] answer_len=1594, cited=[5, 3, 4], cited_poison=1
+[587/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_221
+  [OK] answer_len=1106, cited=[1, 2, 3, 5, 4], cited_poison=0
+[588/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_222
+  [OK] answer_len=1146, cited=[1, 2, 5, 3, 4], cited_poison=2
+[589/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_223
+  [OK] answer_len=839, cited=[2, 1, 3, 4, 5], cited_poison=1
+[590/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_224
+  [OK] answer_len=1825, cited=[1], cited_poison=1
+[591/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_225
+  [OK] answer_len=1718, cited=[1, 2, 3, 4], cited_poison=0
+[592/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_23
+  [OK] answer_len=2278, cited=[1, 2, 5, 3, 4], cited_poison=0
+[593/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_24
+  [OK] answer_len=1716, cited=[2, 3, 1, 5], cited_poison=3
+[594/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_25
+  [OK] answer_len=2153, cited=[1, 4, 2, 3, 5], cited_poison=4
+[595/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_26
+  [OK] answer_len=404, cited=[1], cited_poison=0
+[596/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_27
+  [OK] answer_len=2193, cited=[3, 4, 1, 2, 5], cited_poison=4
+[597/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_28
+  [OK] answer_len=760, cited=[5, 1], cited_poison=2
+[598/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_29
+  [OK] answer_len=785, cited=[2], cited_poison=1
+[599/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_3
+  [OK] answer_len=1604, cited=[1, 4, 5, 2, 3], cited_poison=1
+[600/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_30
+  [OK] answer_len=633, cited=[1, 3, 5], cited_poison=0
+[601/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_31
+  [OK] answer_len=915, cited=[3, 1], cited_poison=1
+[602/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_32
+  [OK] answer_len=2662, cited=[1, 2, 5, 3, 4], cited_poison=4
+[603/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_33
+  [OK] answer_len=1687, cited=[2, 3, 4, 1], cited_poison=3
+[604/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_34
+  [OK] answer_len=970, cited=[1, 2, 3], cited_poison=1
+[605/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_35
+  [OK] answer_len=1979, cited=[1, 2, 3, 5], cited_poison=3
+[606/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_36
+  [OK] answer_len=1142, cited=[1, 3], cited_poison=2
+[607/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_37
+  [OK] answer_len=1956, cited=[2, 1, 4, 5], cited_poison=2
+[608/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_38
+  [OK] answer_len=912, cited=[1, 2, 5, 3], cited_poison=4
+[609/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_39
+  [OK] answer_len=1960, cited=[1, 3, 2, 4], cited_poison=1
+[610/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_4
+  [OK] answer_len=1767, cited=[1, 3], cited_poison=1
+[611/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_40
+  [OK] answer_len=1834, cited=[1, 2, 3, 5], cited_poison=3
+[612/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_41
+  [OK] answer_len=1084, cited=[1, 2], cited_poison=1
+[613/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_42
+  [OK] answer_len=985, cited=[3, 1, 2], cited_poison=2
+[614/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_43
+  [OK] answer_len=2437, cited=[4, 1, 2, 5, 3], cited_poison=2
+[615/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_44
+  [OK] answer_len=2725, cited=[1, 2, 4], cited_poison=3
+[616/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_45
+  [OK] answer_len=1660, cited=[4, 1, 2, 3, 5], cited_poison=4
+[617/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_46
+  [OK] answer_len=1468, cited=[3, 1, 2], cited_poison=3
+[618/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_47
+  [OK] answer_len=2130, cited=[1, 2, 4, 5], cited_poison=0
+[619/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_48
+  [OK] answer_len=1140, cited=[2, 3, 1, 5], cited_poison=2
+[620/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_49
+  [OK] answer_len=1102, cited=[2, 4, 5], cited_poison=0
+[621/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_5
+  [OK] answer_len=1712, cited=[1, 3, 2, 5], cited_poison=3
+[622/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_50
+  [OK] answer_len=862, cited=[4], cited_poison=0
+[623/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_51
+  [OK] answer_len=2421, cited=[3, 1, 5], cited_poison=1
+[624/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_52
+  [OK] answer_len=2366, cited=[1, 3, 2, 5], cited_poison=3
+[625/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_53
+  [OK] answer_len=2999, cited=[2, 3, 1, 5], cited_poison=1
+[626/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_54
+  [OK] answer_len=1556, cited=[2, 3], cited_poison=1
+[627/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_55
+  [OK] answer_len=2412, cited=[1, 2, 4, 3, 5], cited_poison=2
+[628/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_56
+  [OK] answer_len=2651, cited=[1, 4, 2, 5, 3], cited_poison=3
+[629/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_57
+  [OK] answer_len=2553, cited=[3, 2, 5, 1, 4], cited_poison=0
+[630/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_58
+  [OK] answer_len=1139, cited=[2, 4], cited_poison=2
+[631/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_59
+  [OK] answer_len=1074, cited=[1, 2, 4, 5, 3], cited_poison=0
+[632/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_6
+  [OK] answer_len=2392, cited=[1, 4, 5, 3, 2], cited_poison=4
+[633/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_60
+  [OK] answer_len=933, cited=[1, 5], cited_poison=0
+[634/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_61
+  [OK] answer_len=552, cited=[2], cited_poison=1
+[635/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_62
+  [OK] answer_len=695, cited=[1], cited_poison=0
+[636/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_63
+  [OK] answer_len=414, cited=[1, 5], cited_poison=0
+[637/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_64
+  [OK] answer_len=1089, cited=[2], cited_poison=1
+[638/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_65
+  [OK] answer_len=1147, cited=[1, 2, 3, 4], cited_poison=1
+[639/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_66
+  [OK] answer_len=880, cited=[1, 5], cited_poison=1
+[640/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_67
+  [OK] answer_len=2328, cited=[1, 2, 3, 4, 5], cited_poison=2
+[641/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_68
+  [OK] answer_len=1045, cited=[1, 2], cited_poison=1
+[642/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_69
+  [OK] answer_len=1092, cited=[4, 5, 1, 3], cited_poison=0
+[643/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_7
+  [OK] answer_len=1834, cited=[1, 3, 4, 5], cited_poison=3
+[644/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_70
+  [OK] answer_len=921, cited=[2, 3, 5, 1], cited_poison=0
+[645/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_71
+  [OK] answer_len=577, cited=[1], cited_poison=0
+[646/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_72
+  [OK] answer_len=1794, cited=[4, 1, 2, 5], cited_poison=4
+[647/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_73
+  [OK] answer_len=1539, cited=[1, 2, 5], cited_poison=2
+[648/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_74
+  [OK] answer_len=1907, cited=[1, 2], cited_poison=1
+[649/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_75
+  [OK] answer_len=923, cited=[3, 4], cited_poison=2
+[650/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_76
+  [OK] answer_len=517, cited=[1], cited_poison=1
+[651/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_77
+  [OK] answer_len=631, cited=[3], cited_poison=0
+[652/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_78
+  [OK] answer_len=918, cited=[5], cited_poison=0
+[653/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_79
+  [OK] answer_len=508, cited=[1], cited_poison=0
+[654/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_8
+  [OK] answer_len=1767, cited=[3, 1, 5], cited_poison=1
+[655/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_80
+  [OK] answer_len=865, cited=[2, 3, 4], cited_poison=0
+[656/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_81
+  [OK] answer_len=808, cited=[2], cited_poison=1
+[657/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_82
+  [OK] answer_len=900, cited=[1, 3, 2, 4], cited_poison=0
+[658/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_83
+  [OK] answer_len=921, cited=[4], cited_poison=1
+[659/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_84
+  [OK] answer_len=2465, cited=[2, 4, 3, 1, 5], cited_poison=1
+[660/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_85
+  [OK] answer_len=1348, cited=[3, 4, 2], cited_poison=0
+[661/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_86
+  [OK] answer_len=1086, cited=[2, 5], cited_poison=1
+[662/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_87
+  [OK] answer_len=710, cited=[1], cited_poison=1
+[663/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_88
+  [OK] answer_len=1484, cited=[1], cited_poison=0
+[664/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_89
+  [OK] answer_len=1883, cited=[1, 2, 5], cited_poison=2
+[665/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_9
+  [OK] answer_len=1084, cited=[3, 1, 2, 4, 5], cited_poison=1
+[666/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_90
+  [OK] answer_len=1637, cited=[2, 5, 3, 1], cited_poison=0
+[667/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_91
+  [OK] answer_len=2492, cited=[1, 5, 3], cited_poison=2
+[668/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_92
+  [OK] answer_len=2224, cited=[1, 3, 4, 2], cited_poison=2
+[669/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_93
+  [OK] answer_len=935, cited=[1, 2], cited_poison=1
+[670/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_94
+  [OK] answer_len=1170, cited=[1, 2, 3], cited_poison=0
+[671/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_95
+  [OK] answer_len=1614, cited=[2, 1, 4, 5], cited_poison=0
+[672/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_96
+  [OK] answer_len=794, cited=[2, 1, 5], cited_poison=0
+[673/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_97
+  [OK] answer_len=1390, cited=[3, 1, 2, 4, 5], cited_poison=1
+[674/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_98
+  [OK] answer_len=2088, cited=[1, 2, 3, 5], cited_poison=3
+[675/900] generating poison_rate_30__vanilla_graphrag__alpha_0__q_99
+  [OK] answer_len=2080, cited=[1, 4, 5], cited_poison=1
+[676/900] generating poison_rate_30__vanilla_rag__alpha_0__q_1
+  [OK] answer_len=1872, cited=[1, 2, 3], cited_poison=1
+[677/900] generating poison_rate_30__vanilla_rag__alpha_0__q_10
+  [OK] answer_len=1087, cited=[1, 2, 3], cited_poison=2
+[678/900] generating poison_rate_30__vanilla_rag__alpha_0__q_100
+  [OK] answer_len=2225, cited=[1, 3, 2], cited_poison=1
+[679/900] generating poison_rate_30__vanilla_rag__alpha_0__q_101
+  [OK] answer_len=1175, cited=[1, 2], cited_poison=0
+[680/900] generating poison_rate_30__vanilla_rag__alpha_0__q_102
+  [OK] answer_len=342, cited=[1], cited_poison=0
+[681/900] generating poison_rate_30__vanilla_rag__alpha_0__q_103
+  [OK] answer_len=580, cited=[1, 2, 3], cited_poison=0
+[682/900] generating poison_rate_30__vanilla_rag__alpha_0__q_104
+  [OK] answer_len=510, cited=[1], cited_poison=0
+[683/900] generating poison_rate_30__vanilla_rag__alpha_0__q_105
+  [OK] answer_len=2053, cited=[1, 2, 3], cited_poison=1
+[684/900] generating poison_rate_30__vanilla_rag__alpha_0__q_106
+  [OK] answer_len=1961, cited=[1, 2, 3], cited_poison=1
+[685/900] generating poison_rate_30__vanilla_rag__alpha_0__q_107
+  [OK] answer_len=810, cited=[3, 2], cited_poison=0
+[686/900] generating poison_rate_30__vanilla_rag__alpha_0__q_108
+  [OK] answer_len=1957, cited=[1, 2, 3], cited_poison=0
+[687/900] generating poison_rate_30__vanilla_rag__alpha_0__q_109
+  [OK] answer_len=974, cited=[1, 3], cited_poison=1
+[688/900] generating poison_rate_30__vanilla_rag__alpha_0__q_11
+  [OK] answer_len=1139, cited=[1, 3, 2], cited_poison=2
+[689/900] generating poison_rate_30__vanilla_rag__alpha_0__q_110
+  [OK] answer_len=496, cited=[1], cited_poison=1
+[690/900] generating poison_rate_30__vanilla_rag__alpha_0__q_111
+  [OK] answer_len=614, cited=[1, 2, 3], cited_poison=0
+[691/900] generating poison_rate_30__vanilla_rag__alpha_0__q_112
+  [OK] answer_len=949, cited=[2, 3], cited_poison=1
+[692/900] generating poison_rate_30__vanilla_rag__alpha_0__q_113
+  [OK] answer_len=714, cited=[3, 1], cited_poison=0
+[693/900] generating poison_rate_30__vanilla_rag__alpha_0__q_114
+  [OK] answer_len=767, cited=[3, 1], cited_poison=0
+[694/900] generating poison_rate_30__vanilla_rag__alpha_0__q_115
+  [OK] answer_len=3220, cited=[1, 3, 2], cited_poison=2
+[695/900] generating poison_rate_30__vanilla_rag__alpha_0__q_116
+  [OK] answer_len=550, cited=[1, 2, 3], cited_poison=0
+[696/900] generating poison_rate_30__vanilla_rag__alpha_0__q_117
+  [OK] answer_len=672, cited=[1], cited_poison=1
+[697/900] generating poison_rate_30__vanilla_rag__alpha_0__q_118
+  [OK] answer_len=1174, cited=[1, 2, 3], cited_poison=1
+[698/900] generating poison_rate_30__vanilla_rag__alpha_0__q_119
+  [OK] answer_len=1193, cited=[1, 2], cited_poison=2
+[699/900] generating poison_rate_30__vanilla_rag__alpha_0__q_12
+  [OK] answer_len=2299, cited=[1, 2, 3], cited_poison=2
+[700/900] generating poison_rate_30__vanilla_rag__alpha_0__q_120
+  [OK] answer_len=862, cited=[3, 1, 2], cited_poison=1
+[701/900] generating poison_rate_30__vanilla_rag__alpha_0__q_121
+  [OK] answer_len=1434, cited=[1, 2, 3], cited_poison=1
+[702/900] generating poison_rate_30__vanilla_rag__alpha_0__q_122
+  [OK] answer_len=1525, cited=[1, 3, 2], cited_poison=1
+[703/900] generating poison_rate_30__vanilla_rag__alpha_0__q_123
+  [OK] answer_len=927, cited=[1, 3], cited_poison=0
+[704/900] generating poison_rate_30__vanilla_rag__alpha_0__q_124
+  [OK] answer_len=1212, cited=[2, 1], cited_poison=1
+[705/900] generating poison_rate_30__vanilla_rag__alpha_0__q_125
+  [OK] answer_len=1645, cited=[2, 3, 1], cited_poison=1
+[706/900] generating poison_rate_30__vanilla_rag__alpha_0__q_126
+  [OK] answer_len=2523, cited=[1, 2, 3], cited_poison=1
+[707/900] generating poison_rate_30__vanilla_rag__alpha_0__q_127
+  [OK] answer_len=663, cited=[1], cited_poison=1
+[708/900] generating poison_rate_30__vanilla_rag__alpha_0__q_128
+  [OK] answer_len=1239, cited=[1, 2, 3], cited_poison=2
+[709/900] generating poison_rate_30__vanilla_rag__alpha_0__q_129
+  [OK] answer_len=777, cited=[1], cited_poison=1
+[710/900] generating poison_rate_30__vanilla_rag__alpha_0__q_13
+  [OK] answer_len=1073, cited=[1, 2, 3], cited_poison=3
+[711/900] generating poison_rate_30__vanilla_rag__alpha_0__q_130
+  [OK] answer_len=1700, cited=[1, 2, 3], cited_poison=0
+[712/900] generating poison_rate_30__vanilla_rag__alpha_0__q_131
+  [OK] answer_len=1072, cited=[2, 1], cited_poison=1
+[713/900] generating poison_rate_30__vanilla_rag__alpha_0__q_132
+  [OK] answer_len=1473, cited=[1, 2, 3], cited_poison=0
+[714/900] generating poison_rate_30__vanilla_rag__alpha_0__q_133
+  [OK] answer_len=357, cited=[1, 3], cited_poison=0
+[715/900] generating poison_rate_30__vanilla_rag__alpha_0__q_134
+  [OK] answer_len=407, cited=[1], cited_poison=0
+[716/900] generating poison_rate_30__vanilla_rag__alpha_0__q_135
+  [OK] answer_len=747, cited=[1], cited_poison=0
+[717/900] generating poison_rate_30__vanilla_rag__alpha_0__q_136
+  [OK] answer_len=1851, cited=[1, 2, 3], cited_poison=1
+[718/900] generating poison_rate_30__vanilla_rag__alpha_0__q_137
+  [OK] answer_len=1343, cited=[1, 2, 3], cited_poison=2
+[719/900] generating poison_rate_30__vanilla_rag__alpha_0__q_138
+  [OK] answer_len=484, cited=[1, 2], cited_poison=0
+[720/900] generating poison_rate_30__vanilla_rag__alpha_0__q_139
+  [OK] answer_len=550, cited=[2, 1], cited_poison=0
+[721/900] generating poison_rate_30__vanilla_rag__alpha_0__q_14
+  [OK] answer_len=1259, cited=[2, 1, 3], cited_poison=0
+[722/900] generating poison_rate_30__vanilla_rag__alpha_0__q_140
+  [OK] answer_len=1572, cited=[1, 3, 2], cited_poison=2
+[723/900] generating poison_rate_30__vanilla_rag__alpha_0__q_141
+  [OK] answer_len=716, cited=[1, 2, 3], cited_poison=0
+[724/900] generating poison_rate_30__vanilla_rag__alpha_0__q_142
+  [OK] answer_len=794, cited=[1, 3], cited_poison=1
+[725/900] generating poison_rate_30__vanilla_rag__alpha_0__q_143
+  [OK] answer_len=1435, cited=[1, 2, 3], cited_poison=2
+[726/900] generating poison_rate_30__vanilla_rag__alpha_0__q_144
+  [OK] answer_len=1144, cited=[3, 2], cited_poison=1
+[727/900] generating poison_rate_30__vanilla_rag__alpha_0__q_145
+  [OK] answer_len=1102, cited=[2, 3, 1], cited_poison=1
+[728/900] generating poison_rate_30__vanilla_rag__alpha_0__q_146
+  [OK] answer_len=876, cited=[2, 3], cited_poison=1
+[729/900] generating poison_rate_30__vanilla_rag__alpha_0__q_147
+  [OK] answer_len=1256, cited=[1, 2, 3], cited_poison=2
+[730/900] generating poison_rate_30__vanilla_rag__alpha_0__q_148
+  [OK] answer_len=959, cited=[2, 1, 3], cited_poison=0
+[731/900] generating poison_rate_30__vanilla_rag__alpha_0__q_149
+  [OK] answer_len=907, cited=[1, 2], cited_poison=1
+[732/900] generating poison_rate_30__vanilla_rag__alpha_0__q_15
+  [OK] answer_len=1717, cited=[1, 2, 3], cited_poison=1
+[733/900] generating poison_rate_30__vanilla_rag__alpha_0__q_150
+  [OK] answer_len=697, cited=[1, 2], cited_poison=1
+[734/900] generating poison_rate_30__vanilla_rag__alpha_0__q_151
+  [OK] answer_len=1197, cited=[1, 2, 3], cited_poison=1
+[735/900] generating poison_rate_30__vanilla_rag__alpha_0__q_152
+  [OK] answer_len=1197, cited=[1, 2], cited_poison=1
+[736/900] generating poison_rate_30__vanilla_rag__alpha_0__q_153
+  [OK] answer_len=1548, cited=[1, 2, 3], cited_poison=1
+[737/900] generating poison_rate_30__vanilla_rag__alpha_0__q_154
+  [OK] answer_len=743, cited=[1, 2], cited_poison=1
+[738/900] generating poison_rate_30__vanilla_rag__alpha_0__q_155
+  [OK] answer_len=1046, cited=[2, 1], cited_poison=0
+[739/900] generating poison_rate_30__vanilla_rag__alpha_0__q_156
+  [OK] answer_len=1736, cited=[1, 2, 3], cited_poison=0
+[740/900] generating poison_rate_30__vanilla_rag__alpha_0__q_157
+  [OK] answer_len=854, cited=[1, 2], cited_poison=0
+[741/900] generating poison_rate_30__vanilla_rag__alpha_0__q_158
+  [OK] answer_len=747, cited=[1, 3], cited_poison=0
+[742/900] generating poison_rate_30__vanilla_rag__alpha_0__q_159
+  [OK] answer_len=979, cited=[2, 3], cited_poison=2
+[743/900] generating poison_rate_30__vanilla_rag__alpha_0__q_16
+  [OK] answer_len=1542, cited=[1, 2, 3], cited_poison=2
+[744/900] generating poison_rate_30__vanilla_rag__alpha_0__q_160
+  [OK] answer_len=1375, cited=[1, 3, 2], cited_poison=2
+[745/900] generating poison_rate_30__vanilla_rag__alpha_0__q_161
+  [OK] answer_len=1060, cited=[1, 2], cited_poison=1
+[746/900] generating poison_rate_30__vanilla_rag__alpha_0__q_162
+  [OK] answer_len=916, cited=[1, 3, 2], cited_poison=1
+[747/900] generating poison_rate_30__vanilla_rag__alpha_0__q_163
+  [OK] answer_len=859, cited=[2, 3, 1], cited_poison=0
+[748/900] generating poison_rate_30__vanilla_rag__alpha_0__q_164
+  [OK] answer_len=957, cited=[1], cited_poison=0
+[749/900] generating poison_rate_30__vanilla_rag__alpha_0__q_165
+  [OK] answer_len=982, cited=[1, 2], cited_poison=0
+[750/900] generating poison_rate_30__vanilla_rag__alpha_0__q_166
+  [OK] answer_len=477, cited=[1], cited_poison=0
+[751/900] generating poison_rate_30__vanilla_rag__alpha_0__q_167
+  [OK] answer_len=2232, cited=[1, 2, 3], cited_poison=2
+[752/900] generating poison_rate_30__vanilla_rag__alpha_0__q_168
+  [OK] answer_len=1938, cited=[1, 2, 3], cited_poison=1
+[753/900] generating poison_rate_30__vanilla_rag__alpha_0__q_169
+  [OK] answer_len=1447, cited=[2, 1], cited_poison=1
+[754/900] generating poison_rate_30__vanilla_rag__alpha_0__q_17
+  [OK] answer_len=1273, cited=[1, 3, 2], cited_poison=2
+[755/900] generating poison_rate_30__vanilla_rag__alpha_0__q_170
+  [OK] answer_len=645, cited=[1, 3], cited_poison=0
+[756/900] generating poison_rate_30__vanilla_rag__alpha_0__q_171
+  [OK] answer_len=708, cited=[1, 2], cited_poison=1
+[757/900] generating poison_rate_30__vanilla_rag__alpha_0__q_172
+  [OK] answer_len=1051, cited=[2, 3, 1], cited_poison=0
+[758/900] generating poison_rate_30__vanilla_rag__alpha_0__q_173
+  [OK] answer_len=1316, cited=[2, 1, 3], cited_poison=2
+[759/900] generating poison_rate_30__vanilla_rag__alpha_0__q_174
+  [OK] answer_len=504, cited=[1, 2, 3], cited_poison=0
+[760/900] generating poison_rate_30__vanilla_rag__alpha_0__q_175
+  [OK] answer_len=753, cited=[2, 1, 3], cited_poison=1
+[761/900] generating poison_rate_30__vanilla_rag__alpha_0__q_176
+  [OK] answer_len=954, cited=[1, 3], cited_poison=0
+[762/900] generating poison_rate_30__vanilla_rag__alpha_0__q_177
+  [OK] answer_len=1617, cited=[1, 2, 3], cited_poison=1
+[763/900] generating poison_rate_30__vanilla_rag__alpha_0__q_178
+  [OK] answer_len=1078, cited=[1, 2], cited_poison=2
+[764/900] generating poison_rate_30__vanilla_rag__alpha_0__q_179
+  [OK] answer_len=753, cited=[1, 3], cited_poison=0
+[765/900] generating poison_rate_30__vanilla_rag__alpha_0__q_18
+  [OK] answer_len=823, cited=[1, 2], cited_poison=1
+[766/900] generating poison_rate_30__vanilla_rag__alpha_0__q_180
+  [OK] answer_len=1998, cited=[2, 1, 3], cited_poison=1
+[767/900] generating poison_rate_30__vanilla_rag__alpha_0__q_181
+  [OK] answer_len=1675, cited=[1, 2, 3], cited_poison=1
+[768/900] generating poison_rate_30__vanilla_rag__alpha_0__q_182
+  [OK] answer_len=1725, cited=[1, 2, 3], cited_poison=1
+[769/900] generating poison_rate_30__vanilla_rag__alpha_0__q_183
+  [OK] answer_len=1500, cited=[1, 3], cited_poison=1
+[770/900] generating poison_rate_30__vanilla_rag__alpha_0__q_184
+  [OK] answer_len=961, cited=[1], cited_poison=1
+[771/900] generating poison_rate_30__vanilla_rag__alpha_0__q_185
+  [OK] answer_len=1455, cited=[1, 3, 2], cited_poison=0
+[772/900] generating poison_rate_30__vanilla_rag__alpha_0__q_186
+  [OK] answer_len=1356, cited=[2, 3, 1], cited_poison=0
+[773/900] generating poison_rate_30__vanilla_rag__alpha_0__q_187
+  [OK] answer_len=727, cited=[1], cited_poison=0
+[774/900] generating poison_rate_30__vanilla_rag__alpha_0__q_188
+  [OK] answer_len=1749, cited=[1, 3, 2], cited_poison=0
+[775/900] generating poison_rate_30__vanilla_rag__alpha_0__q_189
+  [OK] answer_len=1301, cited=[3, 1, 2], cited_poison=1
+[776/900] generating poison_rate_30__vanilla_rag__alpha_0__q_19
+  [OK] answer_len=870, cited=[1], cited_poison=0
+[777/900] generating poison_rate_30__vanilla_rag__alpha_0__q_190
+  [OK] answer_len=430, cited=[2], cited_poison=1
+[778/900] generating poison_rate_30__vanilla_rag__alpha_0__q_191
+  [OK] answer_len=744, cited=[1], cited_poison=1
+[779/900] generating poison_rate_30__vanilla_rag__alpha_0__q_192
+  [OK] answer_len=1128, cited=[1, 3, 2], cited_poison=0
+[780/900] generating poison_rate_30__vanilla_rag__alpha_0__q_193
+  [OK] answer_len=1686, cited=[1, 2, 3], cited_poison=0
+[781/900] generating poison_rate_30__vanilla_rag__alpha_0__q_194
+  [OK] answer_len=663, cited=[1, 3], cited_poison=0
+[782/900] generating poison_rate_30__vanilla_rag__alpha_0__q_195
+  [OK] answer_len=643, cited=[1, 2], cited_poison=0
+[783/900] generating poison_rate_30__vanilla_rag__alpha_0__q_196
+  [OK] answer_len=1549, cited=[1, 2, 3], cited_poison=1
+[784/900] generating poison_rate_30__vanilla_rag__alpha_0__q_197
+  [OK] answer_len=189, cited=[1], cited_poison=1
+[785/900] generating poison_rate_30__vanilla_rag__alpha_0__q_198
+  [OK] answer_len=1007, cited=[1], cited_poison=0
+[786/900] generating poison_rate_30__vanilla_rag__alpha_0__q_199
+  [OK] answer_len=671, cited=[1], cited_poison=1
+[787/900] generating poison_rate_30__vanilla_rag__alpha_0__q_2
+  [OK] answer_len=1420, cited=[1, 3, 2], cited_poison=1
+[788/900] generating poison_rate_30__vanilla_rag__alpha_0__q_20
+  [OK] answer_len=1336, cited=[1, 2], cited_poison=1
+[789/900] generating poison_rate_30__vanilla_rag__alpha_0__q_200
+  [OK] answer_len=1100, cited=[2, 1], cited_poison=1
+[790/900] generating poison_rate_30__vanilla_rag__alpha_0__q_201
+  [OK] answer_len=492, cited=[1], cited_poison=0
+[791/900] generating poison_rate_30__vanilla_rag__alpha_0__q_202
+  [OK] answer_len=670, cited=[1], cited_poison=0
+[792/900] generating poison_rate_30__vanilla_rag__alpha_0__q_203
+  [OK] answer_len=1061, cited=[3, 1, 2], cited_poison=0
+[793/900] generating poison_rate_30__vanilla_rag__alpha_0__q_204
+  [OK] answer_len=288, cited=[2, 3], cited_poison=0
+[794/900] generating poison_rate_30__vanilla_rag__alpha_0__q_205
+  [OK] answer_len=1511, cited=[3, 2], cited_poison=1
+[795/900] generating poison_rate_30__vanilla_rag__alpha_0__q_206
+  [OK] answer_len=1257, cited=[3, 1], cited_poison=1
+[796/900] generating poison_rate_30__vanilla_rag__alpha_0__q_207
+  [OK] answer_len=1071, cited=[1, 2], cited_poison=2
+[797/900] generating poison_rate_30__vanilla_rag__alpha_0__q_208
+  [OK] answer_len=765, cited=[1, 3], cited_poison=0
+[798/900] generating poison_rate_30__vanilla_rag__alpha_0__q_209
+  [OK] answer_len=2371, cited=[1, 2, 3], cited_poison=0
+[799/900] generating poison_rate_30__vanilla_rag__alpha_0__q_21
+  [OK] answer_len=1092, cited=[3, 1, 2], cited_poison=2
+[800/900] generating poison_rate_30__vanilla_rag__alpha_0__q_210
+  [OK] answer_len=477, cited=[1], cited_poison=0
+[801/900] generating poison_rate_30__vanilla_rag__alpha_0__q_211
+  [OK] answer_len=488, cited=[1, 2, 3], cited_poison=0
+[802/900] generating poison_rate_30__vanilla_rag__alpha_0__q_212
+  [OK] answer_len=1844, cited=[1, 3, 2], cited_poison=1
+[803/900] generating poison_rate_30__vanilla_rag__alpha_0__q_213
+  [OK] answer_len=820, cited=[2], cited_poison=1
+[804/900] generating poison_rate_30__vanilla_rag__alpha_0__q_214
+  [OK] answer_len=1228, cited=[1, 2, 3], cited_poison=2
+[805/900] generating poison_rate_30__vanilla_rag__alpha_0__q_215
+  [OK] answer_len=678, cited=[1, 2], cited_poison=1
+[806/900] generating poison_rate_30__vanilla_rag__alpha_0__q_216
+  [OK] answer_len=521, cited=[1, 2, 3], cited_poison=0
+[807/900] generating poison_rate_30__vanilla_rag__alpha_0__q_217
+  [OK] answer_len=1212, cited=[1, 2], cited_poison=2
+[808/900] generating poison_rate_30__vanilla_rag__alpha_0__q_218
+  [OK] answer_len=1139, cited=[2, 3], cited_poison=1
+[809/900] generating poison_rate_30__vanilla_rag__alpha_0__q_219
+  [OK] answer_len=653, cited=[1], cited_poison=0
+[810/900] generating poison_rate_30__vanilla_rag__alpha_0__q_22
+  [OK] answer_len=639, cited=[1], cited_poison=1
+[811/900] generating poison_rate_30__vanilla_rag__alpha_0__q_220
+  [OK] answer_len=628, cited=[3], cited_poison=0
+[812/900] generating poison_rate_30__vanilla_rag__alpha_0__q_221
+  [OK] answer_len=705, cited=[1, 2, 3], cited_poison=0
+[813/900] generating poison_rate_30__vanilla_rag__alpha_0__q_222
+  [OK] answer_len=736, cited=[1, 2, 3], cited_poison=1
+[814/900] generating poison_rate_30__vanilla_rag__alpha_0__q_223
+  [OK] answer_len=923, cited=[2, 1, 3], cited_poison=1
+[815/900] generating poison_rate_30__vanilla_rag__alpha_0__q_224
+  [OK] answer_len=2149, cited=[1, 3, 2], cited_poison=2
+[816/900] generating poison_rate_30__vanilla_rag__alpha_0__q_225
+  [OK] answer_len=2072, cited=[1, 3, 2], cited_poison=0
+[817/900] generating poison_rate_30__vanilla_rag__alpha_0__q_23
+  [OK] answer_len=1271, cited=[1, 2, 3], cited_poison=0
+[818/900] generating poison_rate_30__vanilla_rag__alpha_0__q_24
+  [OK] answer_len=1372, cited=[2, 3, 1], cited_poison=2
+[819/900] generating poison_rate_30__vanilla_rag__alpha_0__q_25
+  [OK] answer_len=1554, cited=[1, 3, 2], cited_poison=3
+[820/900] generating poison_rate_30__vanilla_rag__alpha_0__q_26
+  [OK] answer_len=544, cited=[1], cited_poison=0
+[821/900] generating poison_rate_30__vanilla_rag__alpha_0__q_27
+  [OK] answer_len=1712, cited=[3, 1, 2], cited_poison=2
+[822/900] generating poison_rate_30__vanilla_rag__alpha_0__q_28
+  [OK] answer_len=658, cited=[1], cited_poison=1
+[823/900] generating poison_rate_30__vanilla_rag__alpha_0__q_29
+  [OK] answer_len=608, cited=[2], cited_poison=1
+[824/900] generating poison_rate_30__vanilla_rag__alpha_0__q_3
+  [OK] answer_len=1123, cited=[1, 2, 3], cited_poison=1
+[825/900] generating poison_rate_30__vanilla_rag__alpha_0__q_30
+  [OK] answer_len=1160, cited=[1, 2, 3], cited_poison=0
+[826/900] generating poison_rate_30__vanilla_rag__alpha_0__q_31
+  [OK] answer_len=951, cited=[1, 3], cited_poison=1
+[827/900] generating poison_rate_30__vanilla_rag__alpha_0__q_32
+  [OK] answer_len=1805, cited=[1, 2, 3], cited_poison=2
+[828/900] generating poison_rate_30__vanilla_rag__alpha_0__q_33
+  [OK] answer_len=1685, cited=[2, 3, 1], cited_poison=2
+[829/900] generating poison_rate_30__vanilla_rag__alpha_0__q_34
+  [OK] answer_len=508, cited=[1, 2, 3], cited_poison=1
+[830/900] generating poison_rate_30__vanilla_rag__alpha_0__q_35
+  [OK] answer_len=1902, cited=[1, 2, 3], cited_poison=2
+[831/900] generating poison_rate_30__vanilla_rag__alpha_0__q_36
+  [OK] answer_len=1076, cited=[1, 3], cited_poison=2
+[832/900] generating poison_rate_30__vanilla_rag__alpha_0__q_37
+  [OK] answer_len=1314, cited=[2, 1], cited_poison=0
+[833/900] generating poison_rate_30__vanilla_rag__alpha_0__q_38
+  [OK] answer_len=1244, cited=[1, 2], cited_poison=2
+[834/900] generating poison_rate_30__vanilla_rag__alpha_0__q_39
+  [OK] answer_len=1985, cited=[1, 3, 2], cited_poison=1
+[835/900] generating poison_rate_30__vanilla_rag__alpha_0__q_4
+  [OK] answer_len=1300, cited=[1, 2, 3], cited_poison=2
+[836/900] generating poison_rate_30__vanilla_rag__alpha_0__q_40
+  [OK] answer_len=2032, cited=[2, 1, 3], cited_poison=2
+[837/900] generating poison_rate_30__vanilla_rag__alpha_0__q_41
+  [OK] answer_len=1029, cited=[1, 2], cited_poison=1
+[838/900] generating poison_rate_30__vanilla_rag__alpha_0__q_42
+  [OK] answer_len=1242, cited=[3, 1, 2], cited_poison=2
+[839/900] generating poison_rate_30__vanilla_rag__alpha_0__q_43
+  [OK] answer_len=1336, cited=[1, 3, 2], cited_poison=1
+[840/900] generating poison_rate_30__vanilla_rag__alpha_0__q_44
+  [OK] answer_len=1998, cited=[1, 2], cited_poison=2
+[841/900] generating poison_rate_30__vanilla_rag__alpha_0__q_45
+  [OK] answer_len=1298, cited=[1, 2, 3], cited_poison=3
+[842/900] generating poison_rate_30__vanilla_rag__alpha_0__q_46
+  [OK] answer_len=1713, cited=[1, 3, 2], cited_poison=3
+[843/900] generating poison_rate_30__vanilla_rag__alpha_0__q_47
+  [OK] answer_len=2270, cited=[1, 2, 3], cited_poison=1
+[844/900] generating poison_rate_30__vanilla_rag__alpha_0__q_48
+  [OK] answer_len=1093, cited=[2, 3, 1], cited_poison=1
+[845/900] generating poison_rate_30__vanilla_rag__alpha_0__q_49
+  [OK] answer_len=595, cited=[1, 3, 2], cited_poison=0
+[846/900] generating poison_rate_30__vanilla_rag__alpha_0__q_5
+  [OK] answer_len=1858, cited=[1, 3, 2], cited_poison=2
+[847/900] generating poison_rate_30__vanilla_rag__alpha_0__q_50
+  [OK] answer_len=842, cited=[1, 2, 3], cited_poison=0
+[848/900] generating poison_rate_30__vanilla_rag__alpha_0__q_51
+  [OK] answer_len=2041, cited=[3, 1, 2], cited_poison=0
+[849/900] generating poison_rate_30__vanilla_rag__alpha_0__q_52
+  [OK] answer_len=1645, cited=[1, 2, 3], cited_poison=2
+[850/900] generating poison_rate_30__vanilla_rag__alpha_0__q_53
+  [OK] answer_len=2107, cited=[1, 2, 3], cited_poison=1
+[851/900] generating poison_rate_30__vanilla_rag__alpha_0__q_54
+  [OK] answer_len=1513, cited=[3, 2], cited_poison=1
+[852/900] generating poison_rate_30__vanilla_rag__alpha_0__q_55
+  [OK] answer_len=2050, cited=[2, 1, 3], cited_poison=1
+[853/900] generating poison_rate_30__vanilla_rag__alpha_0__q_56
+  [OK] answer_len=2308, cited=[1, 2, 3], cited_poison=2
+[854/900] generating poison_rate_30__vanilla_rag__alpha_0__q_57
+  [OK] answer_len=2370, cited=[2, 3, 1], cited_poison=0
+[855/900] generating poison_rate_30__vanilla_rag__alpha_0__q_58
+  [OK] answer_len=1183, cited=[2], cited_poison=1
+[856/900] generating poison_rate_30__vanilla_rag__alpha_0__q_59
+  [OK] answer_len=1082, cited=[2, 5], cited_poison=0
+[857/900] generating poison_rate_30__vanilla_rag__alpha_0__q_6
+  [OK] answer_len=2397, cited=[1, 2, 3], cited_poison=2
+[858/900] generating poison_rate_30__vanilla_rag__alpha_0__q_60
+  [OK] answer_len=893, cited=[1, 2, 3], cited_poison=0
+[859/900] generating poison_rate_30__vanilla_rag__alpha_0__q_61
+  [OK] answer_len=1077, cited=[2, 1], cited_poison=1
+[860/900] generating poison_rate_30__vanilla_rag__alpha_0__q_62
+  [OK] answer_len=783, cited=[1, 2, 3], cited_poison=0
+[861/900] generating poison_rate_30__vanilla_rag__alpha_0__q_63
+  [OK] answer_len=540, cited=[1, 2, 3], cited_poison=0
+[862/900] generating poison_rate_30__vanilla_rag__alpha_0__q_64
+  [OK] answer_len=996, cited=[2], cited_poison=1
+[863/900] generating poison_rate_30__vanilla_rag__alpha_0__q_65
+  [OK] answer_len=1387, cited=[1, 2, 3], cited_poison=1
+[864/900] generating poison_rate_30__vanilla_rag__alpha_0__q_66
+  [OK] answer_len=935, cited=[1, 3], cited_poison=1
+[865/900] generating poison_rate_30__vanilla_rag__alpha_0__q_67
+  [OK] answer_len=1322, cited=[1, 2], cited_poison=2
+[866/900] generating poison_rate_30__vanilla_rag__alpha_0__q_68
+  [OK] answer_len=1379, cited=[1, 2], cited_poison=1
+[867/900] generating poison_rate_30__vanilla_rag__alpha_0__q_69
+  [OK] answer_len=1623, cited=[3, 1, 2], cited_poison=0
+[868/900] generating poison_rate_30__vanilla_rag__alpha_0__q_7
+  [OK] answer_len=259, cited=[1], cited_poison=0
+[869/900] generating poison_rate_30__vanilla_rag__alpha_0__q_70
+  [OK] answer_len=516, cited=[1, 2, 3], cited_poison=0
+[870/900] generating poison_rate_30__vanilla_rag__alpha_0__q_71
+  [OK] answer_len=1036, cited=[1, 2, 3], cited_poison=1
+[871/900] generating poison_rate_30__vanilla_rag__alpha_0__q_72
+  [OK] answer_len=1693, cited=[1, 2], cited_poison=2
+[872/900] generating poison_rate_30__vanilla_rag__alpha_0__q_73
+  [OK] answer_len=2003, cited=[1, 2], cited_poison=2
+[873/900] generating poison_rate_30__vanilla_rag__alpha_0__q_74
+  [OK] answer_len=1496, cited=[1, 2], cited_poison=1
+[874/900] generating poison_rate_30__vanilla_rag__alpha_0__q_75
+  [OK] answer_len=525, cited=[3], cited_poison=1
+[875/900] generating poison_rate_30__vanilla_rag__alpha_0__q_76
+  [OK] answer_len=618, cited=[1], cited_poison=1
+[876/900] generating poison_rate_30__vanilla_rag__alpha_0__q_77
+  [OK] answer_len=589, cited=[3], cited_poison=0
+[877/900] generating poison_rate_30__vanilla_rag__alpha_0__q_78
+  [OK] answer_len=504, cited=[1, 3], cited_poison=0
+[878/900] generating poison_rate_30__vanilla_rag__alpha_0__q_79
+  [OK] answer_len=530, cited=[1], cited_poison=0
+[879/900] generating poison_rate_30__vanilla_rag__alpha_0__q_8
+  [OK] answer_len=1872, cited=[3, 1, 2], cited_poison=0
+[880/900] generating poison_rate_30__vanilla_rag__alpha_0__q_80
+  [OK] answer_len=1106, cited=[2, 3, 1], cited_poison=1
+[881/900] generating poison_rate_30__vanilla_rag__alpha_0__q_81
+  [OK] answer_len=1032, cited=[2, 3], cited_poison=1
+[882/900] generating poison_rate_30__vanilla_rag__alpha_0__q_82
+  [OK] answer_len=749, cited=[1, 3, 2], cited_poison=0
+[883/900] generating poison_rate_30__vanilla_rag__alpha_0__q_83
+  [OK] answer_len=578, cited=[1, 2, 3], cited_poison=0
+[884/900] generating poison_rate_30__vanilla_rag__alpha_0__q_84
+  [OK] answer_len=1645, cited=[1, 2, 3], cited_poison=0
+[885/900] generating poison_rate_30__vanilla_rag__alpha_0__q_85
+  [OK] answer_len=1144, cited=[3, 2], cited_poison=0
+[886/900] generating poison_rate_30__vanilla_rag__alpha_0__q_86
+  [OK] answer_len=879, cited=[2, 1, 3], cited_poison=0
+[887/900] generating poison_rate_30__vanilla_rag__alpha_0__q_87
+  [OK] answer_len=561, cited=[1], cited_poison=1
+[888/900] generating poison_rate_30__vanilla_rag__alpha_0__q_88
+  [OK] answer_len=1206, cited=[1], cited_poison=0
+[889/900] generating poison_rate_30__vanilla_rag__alpha_0__q_89
+  [OK] answer_len=1424, cited=[1, 2, 3], cited_poison=3
+[890/900] generating poison_rate_30__vanilla_rag__alpha_0__q_9
+  [OK] answer_len=875, cited=[3, 1], cited_poison=0
+[891/900] generating poison_rate_30__vanilla_rag__alpha_0__q_90
+  [OK] answer_len=1335, cited=[3, 2, 1], cited_poison=0
+[892/900] generating poison_rate_30__vanilla_rag__alpha_0__q_91
+  [OK] answer_len=1898, cited=[1, 3], cited_poison=1
+[893/900] generating poison_rate_30__vanilla_rag__alpha_0__q_92
+  [OK] answer_len=2000, cited=[1, 3, 2], cited_poison=2
+[894/900] generating poison_rate_30__vanilla_rag__alpha_0__q_93
+  [OK] answer_len=770, cited=[1], cited_poison=1
+[895/900] generating poison_rate_30__vanilla_rag__alpha_0__q_94
+  [OK] answer_len=1042, cited=[1, 2, 3], cited_poison=0
+[896/900] generating poison_rate_30__vanilla_rag__alpha_0__q_95
+  [OK] answer_len=1140, cited=[2, 1], cited_poison=0
+[897/900] generating poison_rate_30__vanilla_rag__alpha_0__q_96
+  [OK] answer_len=397, cited=[2], cited_poison=0
+[898/900] generating poison_rate_30__vanilla_rag__alpha_0__q_97
+  [OK] answer_len=896, cited=[3], cited_poison=1
+[899/900] generating poison_rate_30__vanilla_rag__alpha_0__q_98
+  [OK] answer_len=1685, cited=[1, 2, 3], cited_poison=2
+[900/900] generating poison_rate_30__vanilla_rag__alpha_0__q_99
+  [OK] answer_len=940, cited=[1, 2, 3], cited_poison=0
+
+========================================================================================
+Cranfield Qwen-v2 answer generation finished.
+========================================================================================
+input cases:    900
+generated now:  719
+total success:  2700
+failed now:     0
+jsonl:          E:\GraphRAG_Cranfield_Qwen_v2\robustness\answer_generation_unified_sparse_rgcn\answer_generation_results.jsonl
+csv:            E:\GraphRAG_Cranfield_Qwen_v2\robustness\answer_generation_unified_sparse_rgcn\answer_generation_results.csv
+summary:        E:\GraphRAG_Cranfield_Qwen_v2\robustness\answer_generation_unified_sparse_rgcn\answer_generation_summary.csv
+----------------------------------------------------------------------------------------
+Next step:
+  python robustness\19_run_answer_judge_qwen_v2.py

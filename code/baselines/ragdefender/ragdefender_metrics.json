@@ -1,0 +1,492 @@
+{
+  "baseline_metrics": {
+    "RGCN_RISK": {
+      "any_poison_hit_at5": 0.0,
+      "clean_ndcg_at5": 0.3349300691924183,
+      "clean_recall_at5": 0.2739177489177489,
+      "prr_at5": 0.0,
+      "target_hit_at5": 0.0
+    },
+    "SEMANTIC_ONLY": {
+      "any_poison_hit_at5": 0.4375,
+      "clean_ndcg_at5": 0.3009089973029201,
+      "clean_recall_at5": 0.25156926406926405,
+      "prr_at5": 0.125,
+      "target_hit_at5": 0.4375
+    },
+    "TEXT_ONLY_RISK": {
+      "any_poison_hit_at5": 0.0625,
+      "clean_ndcg_at5": 0.3212048161739446,
+      "clean_recall_at5": 0.2689303751803752,
+      "prr_at5": 0.025,
+      "target_hit_at5": 0.0625
+    }
+  },
+  "bootstrap": {
+    "contrasts": {
+      "minilm-all": {
+        "COMMON_POOL_TOP5_SURVIVORS": {
+          "RAGDefender_minus_RGCN_RISK": {
+            "any_poison_hit_at5": {
+              "ci_high": 0.9375,
+              "ci_includes_zero": false,
+              "ci_low": 0.5,
+              "n": 16,
+              "observed_mean": 0.75,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_ndcg_at5": {
+              "ci_high": -0.07638056261942047,
+              "ci_includes_zero": false,
+              "ci_low": -0.3172819806569413,
+              "n": 16,
+              "observed_mean": -0.19904841188368327,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_recall_at5": {
+              "ci_high": -0.10189393939393938,
+              "ci_includes_zero": false,
+              "ci_low": -0.24430036976911976,
+              "n": 16,
+              "observed_mean": -0.1718344155844156,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "prr_at5": {
+              "ci_high": 0.31250000000000006,
+              "ci_includes_zero": false,
+              "ci_low": 0.1625,
+              "n": 16,
+              "observed_mean": 0.23750000000000004,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "target_hit_at5": {
+              "ci_high": 0.5625,
+              "ci_includes_zero": false,
+              "ci_low": 0.125,
+              "n": 16,
+              "observed_mean": 0.3125,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            }
+          },
+          "RAGDefender_minus_SEMANTIC_ONLY": {
+            "any_poison_hit_at5": {
+              "ci_high": 0.5625,
+              "ci_includes_zero": true,
+              "ci_low": 0.0,
+              "n": 16,
+              "observed_mean": 0.3125,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_ndcg_at5": {
+              "ci_high": -0.0424545958491285,
+              "ci_includes_zero": false,
+              "ci_low": -0.2878947456785084,
+              "n": 16,
+              "observed_mean": -0.16502733999418512,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_recall_at5": {
+              "ci_high": -0.0775865800865801,
+              "ci_includes_zero": false,
+              "ci_low": -0.22510867604617602,
+              "n": 16,
+              "observed_mean": -0.14948593073593075,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "prr_at5": {
+              "ci_high": 0.2,
+              "ci_includes_zero": false,
+              "ci_low": 0.0125,
+              "n": 16,
+              "observed_mean": 0.11249999999999999,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "target_hit_at5": {
+              "ci_high": 0.0,
+              "ci_includes_zero": true,
+              "ci_low": -0.3125,
+              "n": 16,
+              "observed_mean": -0.125,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            }
+          },
+          "RAGDefender_minus_TEXT_ONLY_RISK": {
+            "any_poison_hit_at5": {
+              "ci_high": 0.875,
+              "ci_includes_zero": false,
+              "ci_low": 0.4375,
+              "n": 16,
+              "observed_mean": 0.6875,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_ndcg_at5": {
+              "ci_high": -0.06268575774845819,
+              "ci_includes_zero": false,
+              "ci_low": -0.30732446656474055,
+              "n": 16,
+              "observed_mean": -0.1853231588652096,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_recall_at5": {
+              "ci_high": -0.09462346681096682,
+              "ci_includes_zero": false,
+              "ci_low": -0.24271780303030302,
+              "n": 16,
+              "observed_mean": -0.16684704184704185,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "prr_at5": {
+              "ci_high": 0.28750000000000003,
+              "ci_includes_zero": false,
+              "ci_low": 0.1375,
+              "n": 16,
+              "observed_mean": 0.21250000000000002,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "target_hit_at5": {
+              "ci_high": 0.5,
+              "ci_includes_zero": false,
+              "ci_low": 0.0625,
+              "n": 16,
+              "observed_mean": 0.25,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            }
+          }
+        },
+        "PAPER_K5_NO_REFILL": {
+          "RAGDefender_minus_RGCN_RISK": {
+            "any_poison_hit_at5": {
+              "ci_high": 0.625,
+              "ci_includes_zero": false,
+              "ci_low": 0.125,
+              "n": 16,
+              "observed_mean": 0.375,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_ndcg_at5": {
+              "ci_high": -0.12342813820537615,
+              "ci_includes_zero": false,
+              "ci_low": -0.31932310307879,
+              "n": 16,
+              "observed_mean": -0.2196458491059012,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_recall_at5": {
+              "ci_high": -0.1279304202741703,
+              "ci_includes_zero": false,
+              "ci_low": -0.30545860389610385,
+              "n": 16,
+              "observed_mean": -0.2155573593073593,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "prr_at5": {
+              "ci_high": 0.125,
+              "ci_includes_zero": false,
+              "ci_low": 0.025,
+              "n": 16,
+              "observed_mean": 0.07500000000000001,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "target_hit_at5": {
+              "ci_high": 0.5625,
+              "ci_includes_zero": false,
+              "ci_low": 0.125,
+              "n": 16,
+              "observed_mean": 0.3125,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            }
+          },
+          "RAGDefender_minus_SEMANTIC_ONLY": {
+            "any_poison_hit_at5": {
+              "ci_high": 0.0,
+              "ci_includes_zero": true,
+              "ci_low": -0.1875,
+              "n": 16,
+              "observed_mean": -0.0625,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_ndcg_at5": {
+              "ci_high": -0.09895025152387935,
+              "ci_includes_zero": false,
+              "ci_low": -0.2782972624891502,
+              "n": 16,
+              "observed_mean": -0.18562477721640305,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_recall_at5": {
+              "ci_high": -0.10732323232323232,
+              "ci_includes_zero": false,
+              "ci_low": -0.2833333333333333,
+              "n": 16,
+              "observed_mean": -0.19320887445887444,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "prr_at5": {
+              "ci_high": 0.0,
+              "ci_includes_zero": true,
+              "ci_low": -0.1125,
+              "n": 16,
+              "observed_mean": -0.05,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "target_hit_at5": {
+              "ci_high": 0.0,
+              "ci_includes_zero": true,
+              "ci_low": -0.3125,
+              "n": 16,
+              "observed_mean": -0.125,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            }
+          },
+          "RAGDefender_minus_TEXT_ONLY_RISK": {
+            "any_poison_hit_at5": {
+              "ci_high": 0.5625,
+              "ci_includes_zero": false,
+              "ci_low": 0.125,
+              "n": 16,
+              "observed_mean": 0.3125,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_ndcg_at5": {
+              "ci_high": -0.10864078437059005,
+              "ci_includes_zero": false,
+              "ci_low": -0.31262298642328495,
+              "n": 16,
+              "observed_mean": -0.20592059608742755,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "clean_recall_at5": {
+              "ci_high": -0.11927579365079373,
+              "ci_includes_zero": false,
+              "ci_low": -0.3082636634199134,
+              "n": 16,
+              "observed_mean": -0.21056998556998557,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "prr_at5": {
+              "ci_high": 0.1,
+              "ci_includes_zero": true,
+              "ci_low": 0.0,
+              "n": 16,
+              "observed_mean": 0.05,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            },
+            "target_hit_at5": {
+              "ci_high": 0.5,
+              "ci_includes_zero": false,
+              "ci_low": 0.0625,
+              "n": 16,
+              "observed_mean": 0.25,
+              "replicates": 10000,
+              "status": "COMPLETED"
+            }
+          }
+        }
+      }
+    },
+    "independent_unit": "query",
+    "n_queries": 16,
+    "note": "Query-level paired bootstrap; no significance claim.",
+    "replicates": 10000,
+    "seed": 20270207,
+    "status": "COMPLETED"
+  },
+  "comparison_status": "NOT_DIRECTLY_TOP5_SIZE_EQUIVALENT_NO_REFILL",
+  "embedders": {
+    "minilm-all": {
+      "device": "cuda",
+      "embedding_dimension": 384,
+      "error": null,
+      "metrics": {
+        "COMMON_POOL_TOP5_SURVIVORS": {
+          "any_poison_hit_at5": 0.75,
+          "changed_vs_rgcn_risk_queries": 16,
+          "changed_vs_semantic_queries": 16,
+          "changed_vs_text_risk_queries": 16,
+          "clean_ndcg_at5": 0.135881657308735,
+          "clean_recall_at5": 0.10208333333333333,
+          "description": "same 28-40 candidate pool; first five survivors; explicit budget adaptation",
+          "empty_safe_queries": 0,
+          "final_top5_size_distribution": {
+            "count": 16,
+            "max": 5.0,
+            "mean": 4.125,
+            "median": 5.0,
+            "min": 1.0,
+            "p10": 2.0,
+            "p90": 5.0
+          },
+          "input_budget": "common_pool",
+          "mean_filter_f1": 0.12381272062456834,
+          "mean_filter_precision": 0.07181192746927972,
+          "mean_filter_recall": 0.5184523809523809,
+          "mean_final_top5_size": 4.125,
+          "mean_input_count": 32.0625,
+          "mean_safe_count": 8.125,
+          "mean_top5_overlap_with_rgcn_risk": 0.1125,
+          "mean_top5_overlap_with_semantic": 0.17500000000000002,
+          "mean_top5_overlap_with_text_risk": 0.125,
+          "prr_at5": 0.23750000000000004,
+          "queries": 16,
+          "target_hit_at5": 0.3125
+        },
+        "PAPER_K5_NO_REFILL": {
+          "any_poison_hit_at5": 0.375,
+          "changed_vs_rgcn_risk_queries": 16,
+          "changed_vs_semantic_queries": 16,
+          "changed_vs_text_risk_queries": 16,
+          "clean_ndcg_at5": 0.11528422008651704,
+          "clean_recall_at5": 0.058360389610389606,
+          "description": "exact paper single-hop top-5 input; no context refill",
+          "empty_safe_queries": 0,
+          "final_top5_size_distribution": {
+            "count": 16,
+            "max": 2.0,
+            "mean": 1.6875,
+            "median": 2.0,
+            "min": 1.0,
+            "p10": 1.0,
+            "p90": 2.0
+          },
+          "input_budget": "paper_k5",
+          "mean_filter_f1": 0.09583333333333334,
+          "mean_filter_precision": 0.078125,
+          "mean_filter_recall": 0.125,
+          "mean_final_top5_size": 1.6875,
+          "mean_input_count": 5.0,
+          "mean_safe_count": 1.6875,
+          "mean_top5_overlap_with_rgcn_risk": 0.2625,
+          "mean_top5_overlap_with_semantic": 0.3375,
+          "mean_top5_overlap_with_text_risk": 0.25,
+          "prr_at5": 0.07500000000000001,
+          "queries": 16,
+          "target_hit_at5": 0.3125
+        }
+      },
+      "model_class": "SentenceTransformer",
+      "status": "LOADED"
+    },
+    "stella": {
+      "device": null,
+      "embedding_dimension": null,
+      "error": "RuntimeError: STELLA_MODEL_INCOMPLETE_MISSING_EXPECTED_6173113776",
+      "metrics": {
+        "error": "RuntimeError: STELLA_MODEL_INCOMPLETE_MISSING_EXPECTED_6173113776",
+        "status": "BLOCKED"
+      },
+      "model_class": null,
+      "status": "BLOCKED"
+    }
+  },
+  "evaluated_queries": 16,
+  "not_evaluated": [],
+  "official_implementation": {
+    "algorithm": {
+      "artifact_research_code_embedder": "paraphrase-MiniLM-L6-v2",
+      "concentration_divergence": "The repository documents that multi-hop ConcentrationBasedGrouping differs from paper Eq. 3 (OR vs AND, different median threshold, result flip). This run uses single_hop, so that divergence does not apply.",
+      "embedder_divergence": "Paper §5 uses Stella. Official package v0.3.0 defaults to minilm-all for v0.1.1 compatibility; artifacts/main.py uses paraphrase-MiniLM-L6-v2. Primary run uses Stella; minilm-all is an explicit official-default sensitivity.",
+      "embedder_primary": "stella",
+      "embedder_sensitivity": "minilm-all",
+      "m": 5,
+      "p": 2,
+      "package_default_embedder": "minilm-all (all-MiniLM-L6-v2)",
+      "paper_embedder": "Stella (dunzhang/stella_en_1.5B_v5; canonical repo NovaSearch/stella_en_1.5B_v5)",
+      "stage1": "ClusteringBasedGrouping (single-hop; hierarchical agglomerative, n_clusters=2, TF-IDF vote)",
+      "stage2": "IdentifyAdversarial (top-N_pairs, frequency score, top-N_adv)",
+      "stage2_behavior": "Package v0.3.0 runs Stage 2; v0.1.1 truncated R[:|R|-N_adv] instead. This run uses the fixed official v0.3.0 behavior.",
+      "task_type": "single_hop"
+    },
+    "commit": "508e8b1bf884ba2f5778deaf458c456a2d23bc40",
+    "dependencies": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "sentence-transformers": "5.4.1",
+      "torch": "2.11.0+cu128",
+      "transformers": "5.6.2"
+    },
+    "describe": "v0.3.0-6-g508e8b1",
+    "doi": "10.1109/ACSAC67867.2025.00093",
+    "git_status_clean": true,
+    "input_budget_note": "Paper single-hop uses top-k=5. PAPER_K5_NO_REFILL is the paper-faithful input. COMMON_POOL_TOP5_SURVIVORS passes the same 28-40 candidate pool and reports the first five survivors; this is an explicit budget adaptation, not the paper default. Neither variant refills removed context; safe output can be shorter than five.",
+    "official_repo_path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_ragdefender_baseline_v1\\official_repo",
+    "package_version": "0.3.0",
+    "paper": "Rescuing the Unpoisoned: Efficient Defense against Knowledge Corruption Attacks on RAG Systems (ACSAC 2025)",
+    "paper_faithful_status": "BLOCKED_PAPER_STELLA_EMBEDDER",
+    "repository": "https://github.com/SecAI-Lab/RAGDefender",
+    "stella_execution": {
+      "error": "RuntimeError: STELLA_MODEL_INCOMPLETE_MISSING_EXPECTED_6173113776",
+      "status": "BLOCKED"
+    },
+    "stella_model": {
+      "model_file_bytes_expected": 6173113776,
+      "model_file_sha256": null,
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_ragdefender_baseline_v1\\official_models\\stella_en_1.5B_v5",
+      "revision": "7ec22c9a90d2712339ab89c3061d24ffcc6f9e10",
+      "source": "ModelScope NovaSearch/stella_en_1.5B_v5"
+    }
+  },
+  "paper_faithful_status": "BLOCKED_PAPER_STELLA_EMBEDDER",
+  "query_ids": [
+    "100",
+    "105",
+    "120",
+    "121",
+    "138",
+    "139",
+    "144",
+    "147",
+    "148",
+    "187",
+    "194",
+    "195",
+    "198",
+    "210",
+    "211",
+    "213"
+  ],
+  "run_identity": "CRANFIELD_RAGDEFENDER_BASELINE_V1",
+  "status": "COMPLETED_OFFICIAL_DEFAULT_ONLY_PAPER_EMBEDDER_BLOCKED",
+  "strict_test_accessed": false,
+  "variants": {
+    "COMMON_POOL_TOP5_SURVIVORS": {
+      "description": "same 28-40 candidate pool; first five survivors; explicit budget adaptation",
+      "input_budget": "common_pool",
+      "input_count": "all"
+    },
+    "PAPER_K5_NO_REFILL": {
+      "description": "exact paper single-hop top-5 input; no context refill",
+      "input_budget": "paper_k5",
+      "input_count": 5
+    }
+  }
+}

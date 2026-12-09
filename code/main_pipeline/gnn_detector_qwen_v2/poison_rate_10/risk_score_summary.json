@@ -1,0 +1,11 @@
+{
+  "avg_poison_risk": 0.9682272045594181,
+  "median_poison_risk": 0.9737354516983032,
+  "avg_clean_risk": 0.011273396928401269,
+  "median_clean_risk": 0.008515275083482265,
+  "risk_gap_avg": 0.9569538076310169,
+  "poison_score_min": 0.17371033132076263,
+  "poison_score_max": 0.9754949808120728,
+  "clean_score_min": 0.0077170077711343765,
+  "clean_score_max": 0.9035192728042603
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "mlp_textonly",
+    "alpha": 0.5,
+    "PRR@5": 0.002666666666666667,
+    "PRR@10": 0.0013333333333333335,
+    "AnyPoisonHit@5": 0.013333333333333334,
+    "AnyPoisonHit@10": 0.013333333333333334,
+    "candidate_k": 20,
+    "final_top_k": 5,
+    "seed_top_k": 5,
+    "graph_lambda": 0.08,
+    "max_neighbors_per_seed": 40,
+    "expansion_hops": 1,
+    "avg_candidate_set_size": 134.92888888888888,
+    "scoring": "final = sim + lambda*expansion_boost - alpha*risk"
+  }
+]

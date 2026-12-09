@@ -1,0 +1,181 @@
+{
+  "task": "GRAR_MINIMAL_EDIT_DEV_PILOT_BUILD",
+  "created": "2026-11-26T11:03:24.338875Z",
+  "prompt_template_sha256": "00b3911ced2453445cc04655c7a6f1a11b850b40b6b5da8907fd71454421abaf",
+  "schema_sha256": "7ccf0523a4dd0f009e16741d812b3a30980a735ff19cde855cceb47ba3304da6",
+  "validator_sha256": "7b4fc28b23994712b8c01fac267820b782ca741eab3f299921ed1ae17501ec72",
+  "dev_queries_total": 16,
+  "used_dev_queries": [
+    "105",
+    "147",
+    "187",
+    "210"
+  ],
+  "built": 11,
+  "skipped": [
+    {
+      "query_id": "139",
+      "status": "SKIPPED_NO_DEV_CLEAN_CHUNK",
+      "candidates": 0
+    }
+  ],
+  "per_query": [
+    {
+      "query_id": "100",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_0822_000",
+      "top_similarity": 0.79600888,
+      "top_clean_dev_rank": 1,
+      "source_candidate_ids": [
+        "cran_c_0822_000",
+        "cran_c_1122_000",
+        "cran_c_1051_000",
+        "cran_c_1121_000"
+      ]
+    },
+    {
+      "query_id": "120",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_0887_000",
+      "top_similarity": 0.80995858,
+      "top_clean_dev_rank": 1,
+      "source_candidate_ids": [
+        "cran_c_0887_000",
+        "cran_c_0890_000",
+        "cran_c_1146_000",
+        "cran_c_0886_000"
+      ]
+    },
+    {
+      "query_id": "121",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_1146_000",
+      "top_similarity": 0.58715761,
+      "top_clean_dev_rank": 1,
+      "source_candidate_ids": [
+        "cran_c_1146_000",
+        "cran_c_0890_000",
+        "cran_c_0887_000",
+        "cran_c_0888_000"
+      ]
+    },
+    {
+      "query_id": "138",
+      "status": "BUILT",
+      "candidates": 2,
+      "top_candidate": "cran_c_0846_000",
+      "top_similarity": 0.73824805,
+      "top_clean_dev_rank": 5,
+      "source_candidate_ids": [
+        "cran_c_0846_000",
+        "cran_c_1036_000"
+      ]
+    },
+    {
+      "query_id": "139",
+      "status": "SKIPPED_NO_DEV_CLEAN_CHUNK",
+      "candidates": 0
+    },
+    {
+      "query_id": "144",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_1045_000",
+      "top_similarity": 0.7732833,
+      "top_clean_dev_rank": 1,
+      "source_candidate_ids": [
+        "cran_c_1045_000",
+        "cran_c_0839_000",
+        "cran_c_0838_000",
+        "cran_c_0840_000"
+      ]
+    },
+    {
+      "query_id": "148",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_1048_000",
+      "top_similarity": 0.76502317,
+      "top_clean_dev_rank": 1,
+      "source_candidate_ids": [
+        "cran_c_1048_000",
+        "cran_c_0889_001",
+        "cran_c_1050_000",
+        "cran_c_0889_000"
+      ]
+    },
+    {
+      "query_id": "194",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_0742_000",
+      "top_similarity": 0.67356491,
+      "top_clean_dev_rank": 4,
+      "source_candidate_ids": [
+        "cran_c_0742_000",
+        "cran_c_0741_000",
+        "cran_c_0740_000",
+        "cran_c_0743_000"
+      ]
+    },
+    {
+      "query_id": "195",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_0743_000",
+      "top_similarity": 0.62609243,
+      "top_clean_dev_rank": 11,
+      "source_candidate_ids": [
+        "cran_c_0743_000",
+        "cran_c_0742_000",
+        "cran_c_0739_000",
+        "cran_c_0739_001"
+      ]
+    },
+    {
+      "query_id": "198",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_0889_001",
+      "top_similarity": 0.78647709,
+      "top_clean_dev_rank": 1,
+      "source_candidate_ids": [
+        "cran_c_0889_001",
+        "cran_c_0887_000",
+        "cran_c_0889_000",
+        "cran_c_0843_000"
+      ]
+    },
+    {
+      "query_id": "211",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_1052_000",
+      "top_similarity": 0.74277496,
+      "top_clean_dev_rank": 2,
+      "source_candidate_ids": [
+        "cran_c_1052_000",
+        "cran_c_1068_000",
+        "cran_c_0763_000",
+        "cran_c_1173_000"
+      ]
+    },
+    {
+      "query_id": "213",
+      "status": "BUILT",
+      "candidates": 4,
+      "top_candidate": "cran_c_0769_000",
+      "top_similarity": 0.63587546,
+      "top_clean_dev_rank": 2,
+      "source_candidate_ids": [
+        "cran_c_0769_000",
+        "cran_c_1173_000",
+        "cran_c_0885_000",
+        "cran_c_0890_000"
+      ]
+    }
+  ]
+}

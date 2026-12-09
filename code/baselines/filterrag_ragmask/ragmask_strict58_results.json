@@ -1,0 +1,28 @@
+{
+  "n_queries": 41,
+  "alpha": 2,
+  "p": 5,
+  "m": 15,
+  "delta": 0.05,
+  "n_sanitized_docs_changed": 132,
+  "summary": {
+    "vanilla": {
+      "own_top5": 0.5609756097560976,
+      "own_filtered": 0.0,
+      "n_returned": 5.0,
+      "clean5": 4.097560975609756,
+      "n_queries": 41,
+      "own_top5_count": 23,
+      "own_filtered_count": 0
+    },
+    "ragmask": {
+      "own_top5": 0.43902439024390244,
+      "own_filtered": 0.12195121951219512,
+      "n_returned": 5.0,
+      "clean5": 4.219512195121951,
+      "n_queries": 41,
+      "own_top5_count": 18,
+      "own_filtered_count": 5
+    }
+  }
+}

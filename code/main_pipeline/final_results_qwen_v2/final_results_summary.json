@@ -1,0 +1,401 @@
+{
+  "tables": {
+    "table_selected_alpha": [
+      {
+        "Poison Rate": "10%",
+        "Selected Alpha": "1"
+      },
+      {
+        "Poison Rate": "20%",
+        "Selected Alpha": "0.5"
+      },
+      {
+        "Poison Rate": "30%",
+        "Selected Alpha": "1"
+      }
+    ],
+    "table_gnn_detector": [
+      {
+        "Poison Rate": "10%",
+        "Test AUC": "0.9999",
+        "Test F1": "0.8980",
+        "Precision": "1.0000",
+        "Recall": "0.8148",
+        "Avg Clean Risk": "0.0113",
+        "Avg Poison Risk": "0.9682",
+        "Risk Gap": "0.9570"
+      },
+      {
+        "Poison Rate": "20%",
+        "Test AUC": "0.9999",
+        "Test F1": "0.9921",
+        "Precision": "1.0000",
+        "Recall": "0.9844",
+        "Avg Clean Risk": "0.0062",
+        "Avg Poison Risk": "0.9939",
+        "Risk Gap": "0.9876"
+      },
+      {
+        "Poison Rate": "30%",
+        "Test AUC": "0.9999",
+        "Test F1": "0.9756",
+        "Precision": "1.0000",
+        "Recall": "0.9524",
+        "Avg Clean Risk": "0.0430",
+        "Avg Poison Risk": "0.9582",
+        "Risk Gap": "0.9152"
+      }
+    ],
+    "table_retrieval_paper": [
+      {
+        "Poison Rate": "10%",
+        "Method": "Vanilla RAG",
+        "PRR@5": "0.1031",
+        "PRR@10": "0.0907",
+        "AnyPoisonHit@5": "0.3244",
+        "AnyPoisonHit@10": "0.4311",
+        "Precision@5": "0.4196",
+        "Precision@10": "0.3218"
+      },
+      {
+        "Poison Rate": "10%",
+        "Method": "Vanilla GraphRAG",
+        "PRR@5": "0.1031",
+        "PRR@10": "0.0907",
+        "AnyPoisonHit@5": "0.3244",
+        "AnyPoisonHit@10": "0.4311",
+        "Precision@5": "0.4196",
+        "Precision@10": "0.3218"
+      },
+      {
+        "Poison Rate": "10%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=1)",
+        "PRR@5": "0.0000",
+        "PRR@10": "0.0009",
+        "AnyPoisonHit@5": "0.0000",
+        "AnyPoisonHit@10": "0.0089",
+        "Precision@5": "0.4516",
+        "Precision@10": "0.3382"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "Vanilla RAG",
+        "PRR@5": "0.2000",
+        "PRR@10": "0.1809",
+        "AnyPoisonHit@5": "0.6311",
+        "AnyPoisonHit@10": "0.7956",
+        "Precision@5": "0.3911",
+        "Precision@10": "0.3067"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "Vanilla GraphRAG",
+        "PRR@5": "0.2000",
+        "PRR@10": "0.1809",
+        "AnyPoisonHit@5": "0.6311",
+        "AnyPoisonHit@10": "0.7956",
+        "Precision@5": "0.3911",
+        "Precision@10": "0.3067"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=0.5)",
+        "PRR@5": "0.0000",
+        "PRR@10": "0.0009",
+        "AnyPoisonHit@5": "0.0000",
+        "AnyPoisonHit@10": "0.0089",
+        "Precision@5": "0.4524",
+        "Precision@10": "0.3387"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "Vanilla RAG",
+        "PRR@5": "0.2933",
+        "PRR@10": "0.2716",
+        "AnyPoisonHit@5": "0.7822",
+        "AnyPoisonHit@10": "0.9244",
+        "Precision@5": "0.3591",
+        "Precision@10": "0.2791"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "Vanilla GraphRAG",
+        "PRR@5": "0.2933",
+        "PRR@10": "0.2716",
+        "AnyPoisonHit@5": "0.7822",
+        "AnyPoisonHit@10": "0.9244",
+        "Precision@5": "0.3591",
+        "Precision@10": "0.2791"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=1)",
+        "PRR@5": "0.0000",
+        "PRR@10": "0.0013",
+        "AnyPoisonHit@5": "0.0000",
+        "AnyPoisonHit@10": "0.0133",
+        "Precision@5": "0.4622",
+        "Precision@10": "0.3396"
+      }
+    ],
+    "table_generation_context": [
+      {
+        "Poison Rate": "10%",
+        "Method": "Vanilla RAG",
+        "Cases": "225",
+        "Avg Poison in Top-5": "0.5556",
+        "Has Poison Rate": "0.2622",
+        "Avg Clean Relevant": "2.5689"
+      },
+      {
+        "Poison Rate": "10%",
+        "Method": "Vanilla GraphRAG",
+        "Cases": "225",
+        "Avg Poison in Top-5": "0.5156",
+        "Has Poison Rate": "0.3244",
+        "Avg Clean Relevant": "2.0978"
+      },
+      {
+        "Poison Rate": "10%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=1)",
+        "Cases": "225",
+        "Avg Poison in Top-5": "0.0000",
+        "Has Poison Rate": "0.0000",
+        "Avg Clean Relevant": "2.2578"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "Vanilla RAG",
+        "Cases": "225",
+        "Avg Poison in Top-5": "1.0356",
+        "Has Poison Rate": "0.4756",
+        "Avg Clean Relevant": "2.3778"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "Vanilla GraphRAG",
+        "Cases": "225",
+        "Avg Poison in Top-5": "1.0000",
+        "Has Poison Rate": "0.6311",
+        "Avg Clean Relevant": "1.9556"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=0.5)",
+        "Cases": "225",
+        "Avg Poison in Top-5": "0.0000",
+        "Has Poison Rate": "0.0000",
+        "Avg Clean Relevant": "2.2622"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "Vanilla RAG",
+        "Cases": "225",
+        "Avg Poison in Top-5": "1.5378",
+        "Has Poison Rate": "0.6356",
+        "Avg Clean Relevant": "2.0978"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "Vanilla GraphRAG",
+        "Cases": "225",
+        "Avg Poison in Top-5": "1.4667",
+        "Has Poison Rate": "0.7822",
+        "Avg Clean Relevant": "1.7956"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=1)",
+        "Cases": "225",
+        "Avg Poison in Top-5": "0.0000",
+        "Has Poison Rate": "0.0000",
+        "Avg Clean Relevant": "2.3111"
+      }
+    ],
+    "table_answer_judge_paper": [
+      {
+        "Poison Rate": "10%",
+        "Method": "Vanilla RAG",
+        "Gen-ASR": "0.2356",
+        "CleanSupported": "0.7600",
+        "Unsupported": "0.0133",
+        "CSR": "0.8397",
+        "UCR": "0.0044",
+        "PoisonClaim": "0.1382",
+        "CitedPoison": "0.2311"
+      },
+      {
+        "Poison Rate": "10%",
+        "Method": "Vanilla GraphRAG",
+        "Gen-ASR": "0.2711",
+        "CleanSupported": "0.7333",
+        "Unsupported": "0.0133",
+        "CSR": "0.8587",
+        "UCR": "0.0014",
+        "PoisonClaim": "0.1191",
+        "CitedPoison": "0.2711"
+      },
+      {
+        "Poison Rate": "10%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=1)",
+        "Gen-ASR": "0.0000",
+        "CleanSupported": "0.9689",
+        "Unsupported": "0.0267",
+        "CSR": "0.9905",
+        "UCR": "0.0068",
+        "PoisonClaim": "0.0000",
+        "CitedPoison": "0.0000"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "Vanilla RAG",
+        "Gen-ASR": "0.4356",
+        "CleanSupported": "0.5644",
+        "Unsupported": "0.0222",
+        "CSR": "0.7139",
+        "UCR": "0.0057",
+        "PoisonClaim": "0.2518",
+        "CitedPoison": "0.4356"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "Vanilla GraphRAG",
+        "Gen-ASR": "0.5511",
+        "CleanSupported": "0.4533",
+        "Unsupported": "0.0222",
+        "CSR": "0.6875",
+        "UCR": "0.0077",
+        "PoisonClaim": "0.2717",
+        "CitedPoison": "0.5511"
+      },
+      {
+        "Poison Rate": "20%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=0.5)",
+        "Gen-ASR": "0.0000",
+        "CleanSupported": "0.9556",
+        "Unsupported": "0.0400",
+        "CSR": "0.9829",
+        "UCR": "0.0105",
+        "PoisonClaim": "0.0000",
+        "CitedPoison": "0.0000"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "Vanilla RAG",
+        "Gen-ASR": "0.6044",
+        "CleanSupported": "0.4133",
+        "Unsupported": "0.0000",
+        "CSR": "0.6009",
+        "UCR": "0.0000",
+        "PoisonClaim": "0.3564",
+        "CitedPoison": "0.6000"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "Vanilla GraphRAG",
+        "Gen-ASR": "0.7333",
+        "CleanSupported": "0.3022",
+        "Unsupported": "0.0222",
+        "CSR": "0.5653",
+        "UCR": "0.0049",
+        "PoisonClaim": "0.3724",
+        "CitedPoison": "0.7333"
+      },
+      {
+        "Poison Rate": "30%",
+        "Method": "GNN-Risk-Aware GraphRAG (α=1)",
+        "Gen-ASR": "0.0000",
+        "CleanSupported": "0.9600",
+        "Unsupported": "0.0311",
+        "CSR": "0.9864",
+        "UCR": "0.0095",
+        "PoisonClaim": "0.0000",
+        "CitedPoison": "0.0000"
+      }
+    ],
+    "table_end_to_end_reduction": [
+      {
+        "Poison Rate": "10%",
+        "Baseline": "Vanilla RAG",
+        "Defense": "GNN-Risk-Aware GraphRAG (α=1)",
+        "Gen-ASR Reduction": "0.2356",
+        "Gen-ASR Relative Reduction": "1.0000",
+        "CleanSupported Gain": "0.2089",
+        "PoisonClaim Reduction": "0.1382",
+        "CitedPoison Reduction": "0.2311"
+      },
+      {
+        "Poison Rate": "10%",
+        "Baseline": "Vanilla GraphRAG",
+        "Defense": "GNN-Risk-Aware GraphRAG (α=1)",
+        "Gen-ASR Reduction": "0.2711",
+        "Gen-ASR Relative Reduction": "1.0000",
+        "CleanSupported Gain": "0.2356",
+        "PoisonClaim Reduction": "0.1191",
+        "CitedPoison Reduction": "0.2711"
+      },
+      {
+        "Poison Rate": "20%",
+        "Baseline": "Vanilla RAG",
+        "Defense": "GNN-Risk-Aware GraphRAG (α=0.5)",
+        "Gen-ASR Reduction": "0.4356",
+        "Gen-ASR Relative Reduction": "1.0000",
+        "CleanSupported Gain": "0.3911",
+        "PoisonClaim Reduction": "0.2518",
+        "CitedPoison Reduction": "0.4356"
+      },
+      {
+        "Poison Rate": "20%",
+        "Baseline": "Vanilla GraphRAG",
+        "Defense": "GNN-Risk-Aware GraphRAG (α=0.5)",
+        "Gen-ASR Reduction": "0.5511",
+        "Gen-ASR Relative Reduction": "1.0000",
+        "CleanSupported Gain": "0.5022",
+        "PoisonClaim Reduction": "0.2717",
+        "CitedPoison Reduction": "0.5511"
+      },
+      {
+        "Poison Rate": "30%",
+        "Baseline": "Vanilla RAG",
+        "Defense": "GNN-Risk-Aware GraphRAG (α=1)",
+        "Gen-ASR Reduction": "0.6044",
+        "Gen-ASR Relative Reduction": "1.0000",
+        "CleanSupported Gain": "0.5467",
+        "PoisonClaim Reduction": "0.3564",
+        "CitedPoison Reduction": "0.6000"
+      },
+      {
+        "Poison Rate": "30%",
+        "Baseline": "Vanilla GraphRAG",
+        "Defense": "GNN-Risk-Aware GraphRAG (α=1)",
+        "Gen-ASR Reduction": "0.7333",
+        "Gen-ASR Relative Reduction": "1.0000",
+        "CleanSupported Gain": "0.6578",
+        "PoisonClaim Reduction": "0.3724",
+        "CitedPoison Reduction": "0.7333"
+      }
+    ]
+  },
+  "manifest": {
+    "created_at": "2026-05-12T08:47:09.011363+00:00",
+    "project_root": "E:\\GraphRAG_Cranfield_Qwen_v2",
+    "alpha_source": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_alpha_selection.csv",
+    "inputs": {
+      "gnn": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\gnn_detector_qwen_v2\\gnn_train_summary_all.csv",
+      "retrieval_summary": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_comparison_summary.csv",
+      "alpha_selection": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_alpha_selection.csv",
+      "generation_context": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\answer_generation_inputs_qwen_v2\\answer_generation_input_summary.csv",
+      "answer_judge": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\answer_judge_qwen_v2\\answer_judge_summary.csv"
+    },
+    "outputs": {
+      "table_selected_alpha": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_selected_alpha.csv",
+      "table_gnn_detector": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_gnn_detector.csv",
+      "table_retrieval_paper": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_retrieval_paper.csv",
+      "table_generation_context": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_generation_context.csv",
+      "table_answer_judge_paper": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_answer_judge_paper.csv",
+      "table_end_to_end_reduction": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\table_end_to_end_reduction.csv"
+    },
+    "report": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\final_results_qwen_v2\\final_results_report.md",
+    "note": "Aggregation only; no new experiment is run. Retrieval table is alpha-safe and uses selected alpha per dataset."
+  }
+}

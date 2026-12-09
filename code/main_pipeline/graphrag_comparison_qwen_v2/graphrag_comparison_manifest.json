@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-05-11T14:05:07.009110+00:00",
+  "step": "16_compare_graphrag_results_qwen_v2",
+  "inputs": {
+    "step06_retrieval_summary": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\retrieval_matrix_qwen_v2\\retrieval_summary.csv",
+    "step12_gnn_rag_summary": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\gnn_risk_aware_retrieval_qwen_v2\\retrieval_summary.csv",
+    "step14_vanilla_graphrag_summary": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\vanilla_graphrag_qwen_v2\\vanilla_graphrag_summary.csv",
+    "step15_gnn_graphrag_summary": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\gnn_risk_aware_graphrag_qwen_v2\\gnn_graphrag_summary.csv"
+  },
+  "outputs": {
+    "comparison_summary_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_comparison_summary.csv",
+    "reduction_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_reduction_vs_vanilla_graphrag.csv",
+    "alpha_selection_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_alpha_selection.csv",
+    "paper_table_csv": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\graphrag_comparison_qwen_v2\\graphrag_paper_table_retrieval.csv"
+  },
+  "important_note": "Final deployable retrieval method is gnn_risk_aware_graphrag. Oracle, if included, is diagnostic only."
+}

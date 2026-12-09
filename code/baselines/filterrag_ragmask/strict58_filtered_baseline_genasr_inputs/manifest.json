@@ -1,0 +1,8 @@
+{
+  "n_cases": 123,
+  "by_method": {
+    "filterrag_eps05": 41,
+    "ragmask_m15_d005": 41,
+    "ragmask_m10_d001": 41
+  }
+}

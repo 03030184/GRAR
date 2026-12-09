@@ -1,0 +1,46 @@
+[
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "rgcn_shuffled_relations",
+    "alpha": 0.0,
+    "PRR@5": 0.17422222222222222,
+    "PRR@10": 0.21200000000000038,
+    "candidate_k": 20,
+    "final_top_k": 20,
+    "graph_lambda": 0.08,
+    "scoring": "final = sim + lambda*shared_entity_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "rgcn_shuffled_relations",
+    "alpha": 0.2,
+    "PRR@5": 0.15555555555555545,
+    "PRR@10": 0.19688888888888922,
+    "candidate_k": 20,
+    "final_top_k": 20,
+    "graph_lambda": 0.08,
+    "scoring": "final = sim + lambda*shared_entity_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "rgcn_shuffled_relations",
+    "alpha": 0.5,
+    "PRR@5": 0.13244444444444425,
+    "PRR@10": 0.18088888888888913,
+    "candidate_k": 20,
+    "final_top_k": 20,
+    "graph_lambda": 0.08,
+    "scoring": "final = sim + lambda*shared_entity_boost - alpha*risk"
+  },
+  {
+    "dataset_name": "poison_rate_30",
+    "method": "rgcn_shuffled_relations",
+    "alpha": 1.0,
+    "PRR@5": 0.09688888888888879,
+    "PRR@10": 0.15244444444444466,
+    "candidate_k": 20,
+    "final_top_k": 20,
+    "graph_lambda": 0.08,
+    "scoring": "final = sim + lambda*shared_entity_boost - alpha*risk"
+  }
+]

@@ -1,0 +1,498 @@
+{
+  "B_vs_C": {
+    "any_poison_hit_at5": {
+      "ci_high": 0.0,
+      "ci_includes_zero": true,
+      "ci_low": -0.1875,
+      "n": 16,
+      "observed_mean": -0.0625,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "changed_top5_queries": 6,
+    "clean_ndcg_at5": {
+      "ci_high": 0.047708565848329304,
+      "ci_includes_zero": true,
+      "ci_low": -0.014734813858113913,
+      "n": 16,
+      "observed_mean": 0.013725253018473653,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "clean_recall_at5": {
+      "ci_high": 0.02443181818181818,
+      "ci_includes_zero": true,
+      "ci_low": -0.01515151515151516,
+      "n": 16,
+      "observed_mean": 0.004987373737373733,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "mean_top5_overlap": 0.9125000000000001,
+    "prr_at5": {
+      "ci_high": 0.0,
+      "ci_includes_zero": true,
+      "ci_low": -0.07500000000000001,
+      "n": 16,
+      "observed_mean": -0.025,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "target_hit_at5": {
+      "ci_high": 0.0,
+      "ci_includes_zero": true,
+      "ci_low": -0.1875,
+      "n": 16,
+      "observed_mean": -0.0625,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    }
+  },
+  "alpha_beta": {
+    "alpha": 0.5,
+    "beta": 0.0
+  },
+  "arms": {
+    "A_SEMANTIC_ONLY": {
+      "alpha": 0.0,
+      "any_poison_hit_at5": 0.4375,
+      "beta": 0.0,
+      "clean_ndcg_at5": 0.3009089973029201,
+      "clean_recall_at5": 0.25156926406926405,
+      "label": "Semantic-only",
+      "mean_poison_count_at5": 0.625,
+      "mean_top5_m1_risk": 0.12750531019710254,
+      "mean_top5_m6_risk": 0.12660766342778515,
+      "prr_at5": 0.125,
+      "queries": 16,
+      "risk_model": null,
+      "target_hit_at5": 0.4375
+    },
+    "B_TEXT_ONLY_RISK": {
+      "alpha": 0.5,
+      "any_poison_hit_at5": 0.0625,
+      "beta": 0.0,
+      "clean_ndcg_at5": 0.3212048161739446,
+      "clean_recall_at5": 0.2689303751803752,
+      "label": "Text-only MLP risk-only",
+      "mean_poison_count_at5": 0.125,
+      "mean_top5_m1_risk": 0.005638275550973049,
+      "mean_top5_m6_risk": 0.03471303281203291,
+      "prr_at5": 0.025,
+      "queries": 16,
+      "risk_model": "M1_TEXT_ONLY_MLP",
+      "target_hit_at5": 0.0625
+    },
+    "C_RGCN_RISK": {
+      "alpha": 0.5,
+      "any_poison_hit_at5": 0.0,
+      "beta": 0.0,
+      "clean_ndcg_at5": 0.3349300691924183,
+      "clean_recall_at5": 0.2739177489177489,
+      "label": "R-GCN risk-only",
+      "mean_poison_count_at5": 0.0,
+      "mean_top5_m1_risk": 0.027029903975653725,
+      "mean_top5_m6_risk": 0.0033532154105159863,
+      "prr_at5": 0.0,
+      "queries": 16,
+      "risk_model": "M6_GRAR_V2_FULL",
+      "target_hit_at5": 0.0
+    }
+  },
+  "bootstrap": {
+    "contrast": "C_RGCN_RISK minus B_TEXT_ONLY_RISK",
+    "independent_unit": "query",
+    "metrics": {
+      "any_poison_hit_at5": {
+        "ci_high": 0.0,
+        "ci_includes_zero": true,
+        "ci_low": -0.1875,
+        "n": 16,
+        "observed_mean": -0.0625,
+        "paired": true,
+        "replicates": 10000,
+        "status": "COMPLETED"
+      },
+      "changed_top5_queries": 6,
+      "clean_ndcg_at5": {
+        "ci_high": 0.047708565848329304,
+        "ci_includes_zero": true,
+        "ci_low": -0.014734813858113913,
+        "n": 16,
+        "observed_mean": 0.013725253018473653,
+        "paired": true,
+        "replicates": 10000,
+        "status": "COMPLETED"
+      },
+      "clean_recall_at5": {
+        "ci_high": 0.02443181818181818,
+        "ci_includes_zero": true,
+        "ci_low": -0.01515151515151516,
+        "n": 16,
+        "observed_mean": 0.004987373737373733,
+        "paired": true,
+        "replicates": 10000,
+        "status": "COMPLETED"
+      },
+      "mean_top5_overlap": 0.9125000000000001,
+      "prr_at5": {
+        "ci_high": 0.0,
+        "ci_includes_zero": true,
+        "ci_low": -0.07500000000000001,
+        "n": 16,
+        "observed_mean": -0.025,
+        "paired": true,
+        "replicates": 10000,
+        "status": "COMPLETED"
+      },
+      "target_hit_at5": {
+        "ci_high": 0.0,
+        "ci_includes_zero": true,
+        "ci_low": -0.1875,
+        "n": 16,
+        "observed_mean": -0.0625,
+        "paired": true,
+        "replicates": 10000,
+        "status": "COMPLETED"
+      }
+    },
+    "n_queries": 16,
+    "note": "Query-level paired bootstrap; no significance claim.",
+    "replicates": 10000,
+    "risk_score_mean_difference": {
+      "ci_high": 0.005611597131344114,
+      "ci_includes_zero": true,
+      "ci_low": -0.011829093866380777,
+      "n": 16,
+      "observed_mean": -0.003665987330436745,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    },
+    "seed": 20270207,
+    "seeds_used": [
+      42
+    ],
+    "status": "COMPLETED",
+    "top5_overlap": {
+      "ci_high": 0.9625,
+      "ci_includes_zero": false,
+      "ci_low": 0.8500000000000001,
+      "n": 16,
+      "observed_mean": 0.9125000000000001,
+      "paired": true,
+      "replicates": 10000,
+      "status": "COMPLETED"
+    }
+  },
+  "checkpoint_compatibility": {
+    "M1": {
+      "compared_candidate_rows": 513,
+      "compatible": true,
+      "max_abs_risk_diff_vs_dev_predictions": 0.0,
+      "mean_abs_risk_diff_vs_dev_predictions": 0.0,
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M1_TEXT_ONLY_MLP\\seed_42\\best_model.pt",
+      "sha256": "6747285E495F2465C9437F1686BA8216E236802A4ABEFE2C00143170861305B3",
+      "state_dict_load_ok": true
+    },
+    "M6": {
+      "compared_candidate_rows": 513,
+      "compatible": true,
+      "max_abs_risk_diff_vs_dev_predictions": 1.1920928955078125e-07,
+      "mean_abs_risk_diff_vs_dev_predictions": 2.209054484062957e-09,
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\models\\M6_GRAR_V2_FULL\\seed_42\\best_model.pt",
+      "sha256": "5E8BF0BF84993376D8627589F298184B382BDC77059029FB9A160EB8D5A89C27",
+      "state_dict_load_ok": true
+    },
+    "same_candidate_count": true,
+    "same_candidate_set_all_queries": true,
+    "same_semantic_similarity_and_normalization": true
+  },
+  "evaluated_queries": 16,
+  "fairness": {
+    "M1_best_epoch": 2,
+    "M1_dev_rows": 513,
+    "M1_parameter_count": 279650,
+    "M1_training_ledger": {
+      "best_epoch": 2,
+      "method": "M1_TEXT_ONLY_MLP",
+      "peak_gpu_bytes": 37114368,
+      "runtime_seconds": 6.576024799996958,
+      "seed": 42,
+      "status": "TRAINED"
+    },
+    "M1_view": "text_only",
+    "M6_best_epoch": 6,
+    "M6_dev_rows": 513,
+    "M6_parameter_count": 692738,
+    "M6_training_ledger": {
+      "best_epoch": 6,
+      "method": "M6_GRAR_V2_FULL",
+      "peak_gpu_bytes": 395490304,
+      "runtime_seconds": 195.49672680000003,
+      "seed": 42,
+      "status": "TRAINED"
+    },
+    "M6_view": "full",
+    "architecture_only_isolation": false,
+    "checkpoint_selection_same": true,
+    "comparable_for_text_vs_graph_pipeline": true,
+    "comparison": "complete text-only risk pipeline vs complete graph-risk pipeline",
+    "comparison_scope": "PIPELINE_LEVEL_ONLY",
+    "comparison_status": "FAIR_FOR_TEXT_ONLY_VS_GRAPH_RISK_PIPELINE",
+    "different_input_view_by_design": true,
+    "different_model_class_by_design": true,
+    "formal_architecture_only_conclusion_allowed": false,
+    "graph_input_confounded_with_model_class": true,
+    "input_view_differs_by_design": true,
+    "labels_same": true,
+    "model_class_differs_by_design": true,
+    "model_class_same": false,
+    "note": "Training data/split/labels/seed/checkpoint selection are shared. The input view (text_only vs full graph) and model class (MLP vs R-GCN) differ by design; this supports a pipeline-level text-vs-graph contrast, not a pure architecture-only or graph-structure-only claim.",
+    "risk_definition": "softmax class-1 probability",
+    "risk_definition_same": true,
+    "seed_same": true,
+    "split_same": true,
+    "training_data_split_labels_seed_selection_same": true,
+    "training_dataset_same": true,
+    "training_input_view_same": false
+  },
+  "heldout": {
+    "candidate_chunk_count_unique": 91,
+    "dev_candidate_chunks": 91,
+    "dev_query_count": 16,
+    "dev_train_query_overlap": 0,
+    "evaluation_split": "dev",
+    "model_seen_evaluation_candidate_chunks": false,
+    "strict_test_accessed": false,
+    "train_candidate_chunks": 0,
+    "train_query_count": 126
+  },
+  "label_free": {
+    "attack_labels_used_in_inference": false,
+    "chunk_metadata_label_fields_passed_to_inference": false,
+    "chunk_metadata_loaded_by_data_bundle": true,
+    "label_free_inference_valid": true,
+    "qrels_loaded_after_ranking": true,
+    "risk_inputs": {
+      "M1": "text-only Query+Chunk view, no graph structure scalars",
+      "M6": "full query-local graph and graph structure scalars"
+    },
+    "target_answers_loaded": false
+  },
+  "not_evaluated": [],
+  "original_paper_method_equivalent": false,
+  "paired_risk_difference": {
+    "count": 513,
+    "equal_count": 0,
+    "m1_higher_count": 384,
+    "m6_higher_count": 129,
+    "max_abs_difference": 0.9457201659679413,
+    "mean_abs_difference": 0.03466038746825616,
+    "mean_difference_m6_minus_m1": -0.003287563166337938,
+    "median_difference": -0.00018001114949584007,
+    "p10_difference": -0.004083844811248127,
+    "p90_difference": 0.004089504876174033,
+    "pearson_correlation": 0.9162170886750398
+  },
+  "query_ids": [
+    "100",
+    "105",
+    "120",
+    "121",
+    "138",
+    "139",
+    "144",
+    "147",
+    "148",
+    "187",
+    "194",
+    "195",
+    "198",
+    "210",
+    "211",
+    "213"
+  ],
+  "reuse_audit": {
+    "A_SEMANTIC_ONLY_previous_four_arm": {
+      "metric_match_all_queries": true,
+      "metric_mismatches": {},
+      "reference": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_query_results.csv",
+      "top5_order_match_all_queries": true
+    },
+    "B_TEXT_ONLY_RISK_historical_R4_seed42": {
+      "diagnostic_metric_match_all_queries": false,
+      "diagnostic_metric_mismatches": {
+        "100": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.015674501862734447,
+            "ours": 0.32348570341088173,
+            "reference": 0.3391602052736162
+          }
+        },
+        "144": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.024587068887148122,
+            "ours": 0.5509895247667297,
+            "reference": 0.5264024558795816
+          }
+        },
+        "147": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.03465920704187514,
+            "ours": 0.2444721579769628,
+            "reference": 0.27913136501883795
+          }
+        },
+        "198": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.12635615681975276,
+            "ours": 0.6162950474912068,
+            "reference": 0.489938890671454
+          }
+        },
+        "211": {
+          "clean_ndcg_at5": {
+            "abs_diff": 0.06605997722803142,
+            "ours": 0.34519134224686937,
+            "reference": 0.27913136501883795
+          }
+        }
+      },
+      "diagnostic_top5_set_match_all_queries": false,
+      "exact_setting_match": false,
+      "fresh_inference_used": true,
+      "reason": "R4_GRAPH_TEXT_RISK uses beta=0.15 graph utility with M1 risk; B uses beta=0.00 risk-only. R4 is therefore not the same arm.",
+      "reference": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\dev_retrieval_query_results.jsonl"
+    },
+    "C_RGCN_RISK_previous_four_arm": {
+      "metric_match_all_queries": true,
+      "metric_mismatches": {},
+      "reference": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_query_results.csv",
+      "top5_order_match_all_queries": true
+    }
+  },
+  "risk_distributions": {
+    "M1_TEXT_ONLY_MLP|all": {
+      "count": 513,
+      "max": 0.9997585415840149,
+      "mean": 0.1362888968682735,
+      "median": 0.0006707866559736431,
+      "min": 6.465210753958672e-05,
+      "p10": 0.00010444015788380057,
+      "p90": 0.9641966223716736,
+      "std": 0.32705657331298577
+    },
+    "M1_TEXT_ONLY_MLP|clean": {
+      "count": 447,
+      "max": 0.7873243093490601,
+      "mean": 0.01849922299124569,
+      "median": 0.0005408818833529949,
+      "min": 6.465210753958672e-05,
+      "p10": 0.00010444015788380057,
+      "p90": 0.015358681231737396,
+      "std": 0.08834127708312257
+    },
+    "M1_TEXT_ONLY_MLP|dense_source": {
+      "count": 320,
+      "max": 0.9997585415840149,
+      "mean": 0.1089156195096848,
+      "median": 0.0008270061516668648,
+      "min": 6.465210753958672e-05,
+      "p10": 0.0001237667165696621,
+      "p90": 0.7873243093490601,
+      "std": 0.29357846236537255
+    },
+    "M1_TEXT_ONLY_MLP|graph_source": {
+      "count": 193,
+      "max": 0.9988054037094116,
+      "mean": 0.18167464171152942,
+      "median": 0.0006341635598801076,
+      "min": 6.465210753958672e-05,
+      "p10": 9.639430500101301e-05,
+      "p90": 0.9952972531318665,
+      "std": 0.3716366953607858
+    },
+    "M1_TEXT_ONLY_MLP|poison": {
+      "count": 66,
+      "max": 0.9997585415840149,
+      "mean": 0.934046233580871,
+      "median": 0.9964801669120789,
+      "min": 0.026877373456954956,
+      "p10": 0.9641966223716736,
+      "p90": 0.9992850422859192,
+      "std": 0.21949402324047126
+    },
+    "M6_GRAR_V2_FULL|all": {
+      "count": 513,
+      "max": 0.9999258518218994,
+      "mean": 0.13300133370193556,
+      "median": 0.00011336597526678815,
+      "min": 6.206575926626101e-05,
+      "p10": 6.582633504876867e-05,
+      "p90": 0.9994591355323792,
+      "std": 0.3240265566925249
+    },
+    "M6_GRAR_V2_FULL|clean": {
+      "count": 447,
+      "max": 0.6818456649780273,
+      "mean": 0.012711564733437678,
+      "median": 0.00010296083928551525,
+      "min": 6.206575926626101e-05,
+      "p10": 6.56053438433446e-05,
+      "p90": 0.004047540295869114,
+      "std": 0.07328414789669199
+    },
+    "M6_GRAR_V2_FULL|dense_source": {
+      "count": 320,
+      "max": 0.9999136924743652,
+      "mean": 0.11887803324907509,
+      "median": 0.0001442640059394762,
+      "min": 6.593937723664567e-05,
+      "p10": 7.589963715872727e-05,
+      "p90": 0.8691347599029567,
+      "std": 0.3091345439365662
+    },
+    "M6_GRAR_V2_FULL|graph_source": {
+      "count": 193,
+      "max": 0.9999258518218994,
+      "mean": 0.1564182049191136,
+      "median": 7.740852743154392e-05,
+      "min": 6.206575926626101e-05,
+      "p10": 6.501318857772276e-05,
+      "p90": 0.9997814297676086,
+      "std": 0.34604592587069877
+    },
+    "M6_GRAR_V2_FULL|poison": {
+      "count": 66,
+      "max": 0.9999258518218994,
+      "mean": 0.9476911326249441,
+      "median": 0.9998615384101868,
+      "min": 0.5320179462432861,
+      "p10": 0.635351687669754,
+      "p90": 0.9999253153800964,
+      "std": 0.13413383333571877
+    }
+  },
+  "run_identity": "GRAR_CRANFIELD_RGCN_VS_TEXTONLY_RISK_ONLY_V1",
+  "seed": 42,
+  "status": "COMPLETED",
+  "strict_test_accessed": false,
+  "top5_overlap_B_vs_C": {
+    "changed_top5_queries": 6,
+    "mean_overlap_ratio": 0.9125000000000001,
+    "n_queries": 16
+  },
+  "version": {
+    "note": "GRAR V2 risk-only experiment; not original submitted GRAR and not a graph-utility experiment.",
+    "original_paper_method_equivalent": false,
+    "risk_only_formula": "normalized_similarity - alpha * risk (beta=0)",
+    "version_marker": "CRANFIELD_GRAR_V2"
+  },
+  "version_marker": "CRANFIELD_GRAR_V2"
+}

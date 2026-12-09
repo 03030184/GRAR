@@ -1,0 +1,14 @@
+{
+  "n_queries": 1,
+  "total_pairs": 3,
+  "contradiction_pairs": 0,
+  "summary": [
+    {
+      "query_id": "214",
+      "pairs": 3,
+      "contradictions": 0,
+      "contradiction_rate": 0.0,
+      "max_confidence": 0.0
+    }
+  ]
+}

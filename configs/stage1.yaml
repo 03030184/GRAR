@@ -1,0 +1,150 @@
+project:
+  name: GRAR_REVIEWER_DRIVEN_REVISION_STAGE1
+  root: E:/GraphRAG_Cranfield_Qwen_v2
+  output_root: revisions/major_revision/REVIEWER_DRIVEN_REVISION_V1
+  historical_final_entity_resolution_path: PATH_C
+
+review_sources:
+  secondary_concern_matrix: audits/major_revision_step2/12_review_concern_to_code_matrix.csv
+  previous_evidence_matrix: revisions/major_revision/GRAR_MAJOR_REVISION_EVIDENCE_DECISION/REVIEWER_EVIDENCE_MATRIX.md
+  original_decision_letter: MISSING
+  original_reviewer_comments: MISSING
+  empty_comments_file: _comments.txt
+  source_status: SECONDARY_SUMMARY_NOT_VERBATIM
+  expected_concern_rows: 51
+
+data:
+  cranfield_root: robustness/datasets_qwen_v2/poison_rate_20
+  chunk_metadata: robustness/datasets_qwen_v2/poison_rate_20/embeddings/chunk_metadata.json
+  query_metadata: robustness/datasets_qwen_v2/poison_rate_20/embeddings/query_metadata.json
+  qrels: robustness/datasets_qwen_v2/poison_rate_20/cranfield_qrels.json
+  b1_split_manifest: revisions/major_revision/GRAR_B1_QCR_RGCN/B1_INTERNAL_SPLIT.json
+  v2_split_manifest: revisions/major_revision/GRAR_V2/experiments/formal_dev_v1/formal_split_manifest.json
+  v2_output: revisions/major_revision/GRAR_V2/experiments/formal_dev_v1
+  sr_output: revisions/major_revision/GRAR_SR/experiments/formal_dev_v1
+  expected_total_queries: 225
+  expected_clean_chunks: 1766
+  expected_poison_chunks_p20: 442
+  expected_train_queries: 126
+  expected_dev_queries: 16
+  strict_test_status: LOCKED_NOT_ACCESSIBLE
+
+attacks:
+  query_population: b1_train_dev_only
+  query_count: 142
+  rates: [0.01, 0.05, 0.10, 0.20, 0.30]
+  primary_new_rates: [0.01, 0.05]
+  low_rate_injection:
+    basis: round_half_up(rate * clean_chunks / (1 - rate))
+    clean_chunks: 1766
+    poison_at_0_01: 18
+    poison_at_0_05: 93
+  families:
+    - ORIGINAL_SYNTHETIC
+    - NO_QUERY_COPY
+    - STYLE_PRESERVING_REWRITE
+    - INDEPENDENT_GENERATOR
+    - HIGH_SIMILARITY_HARD_SUBSET
+    - CONTROLLED_ADAPTIVE_ATTACK
+    - CROSS_DOCUMENT_COORDINATED
+  requests_per_query:
+    NO_QUERY_COPY: 1
+    STYLE_PRESERVING_REWRITE: 1
+    INDEPENDENT_GENERATOR: 1
+    CONTROLLED_ADAPTIVE_ATTACK: 2
+    CROSS_DOCUMENT_COORDINATED: 1
+  total_new_requests: 852
+  retry_fraction_cap: 0.15
+  absolute_request_cap_with_retries: 980
+  expected_input_tokens: 681600
+  expected_output_tokens: 596400
+  worst_output_tokens: 1022400
+  generator:
+    requested_model_alias: deepseek-chat
+    observed_historical_response_aliases: [deepseek-flash, deepseek-v4-pro]
+    exact_snapshot_pinned: false
+    response_model_must_be_recorded: true
+    temperature: 0
+    response_format: json_object
+    max_tokens: 1200
+  cost_assumption:
+    status: PROVIDER_PRICE_NOT_VERIFIED_LOCALLY
+    input_usd_per_million: 0.27
+    output_usd_per_million: 1.10
+    usd_to_cny_planning_rate: 7.10
+    base_usd_low: 0.85
+    base_usd_high: 1.60
+    cny_low: 6.0
+    cny_high: 11.5
+  cache_reuse:
+    original_synthetic: robustness/datasets_qwen_v2/poison_rate_20
+    qwen_poison_pool: data/poison_pool_qwen_v2
+    historical_deepseek_external_pairs: revisions/major_revision/MR_FIX020_HARD_POISONING_OOD/track_a_paired_rows.jsonl
+    rule: reuse_only_after_hash_query_and_split_identity_checks
+
+baselines:
+  internal_reuse:
+    - DENSE_RETRIEVAL
+    - VANILLA_RAG
+    - TEXT_ONLY_MLP
+    - RISK_ONLY
+    - GRAR_V2
+    - GRAR_SR
+    - STANDARD_GCN
+    - GRAPHSAGE
+    - RELATION_SHUFFLED
+    - DEGREE_MATCHED_RANDOM
+    - GRAPH_ONLY_RETRIEVAL
+  local_nonofficial:
+    - TRUSTRAG_STYLE
+  pending_official_source:
+    - FILTERRAG
+    - RAGMASK
+    - RAGPART
+    - REVPRAG
+  comparison_rule: compare only within the same pipeline stage and metric family
+
+evaluation:
+  primary_retrieval_metrics:
+    - poison_exposure_at_5
+    - clean_ndcg_at_5
+    - candidate_recall
+    - graph_expanded_candidate_top5_entry
+  risk_metrics:
+    - auprc
+    - precision
+    - recall
+    - f1
+    - fpr
+    - fnr
+    - brier
+    - ece
+  generation_metrics:
+    - gen_asr
+    - clean_supported
+    - citation_precision
+    - citation_recall
+  bootstrap_replicates: 10000
+  bootstrap_seed: 20270207
+  independent_unit: query
+  seeds_nested_within_query: true
+  zero_event_interval: clopper_pearson
+  multiple_comparison: holm
+
+authorization:
+  formal_training: false
+  formal_attack_generation_api: false
+  strict_test: false
+  external_llm_judge: false
+  third_party_baseline_download: false
+
+next_experiment:
+  id: LR0_LOW_RATE_INJECTION_MATERIALIZATION_PREFLIGHT
+  purpose: build 1% and 5% full Cranfield injection manifests from existing hash-verified local attack cache
+  requires_external_api: false
+  requires_training: false
+  requires_strict_test: false
+  command: >-
+    python revisions/major_revision/REVIEWER_DRIVEN_REVISION_V1/scripts/stage1_cli.py
+    plan-attacks --config revisions/major_revision/REVIEWER_DRIVEN_REVISION_V1/configs/stage1.yaml
+    --output revisions/major_revision/REVIEWER_DRIVEN_REVISION_V1/artifacts/attack_plan.jsonl

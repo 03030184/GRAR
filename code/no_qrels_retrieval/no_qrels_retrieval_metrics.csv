@@ -1,0 +1,12 @@
+﻿poison_rate,method,PRR@5,TargetPRR@5,AnyPoisonHit@5,TargetHit@5,Top5Overlap,n_queries
+poison_rate_10,noqrels_grar,0.000000,0.000000,0.000000,0.000000,,225
+poison_rate_10,original_grar,0.000000,0.000000,0.000000,0.000000,,225
+poison_rate_10,top5_overlap_noqrels_vs_original,,,,,0.942222,225
+poison_rate_20,noqrels_grar,0.000889,0.000889,0.004444,0.004444,,225
+poison_rate_20,original_grar,0.000000,0.000000,0.000000,0.000000,,225
+poison_rate_20,top5_overlap_noqrels_vs_original,,,,,0.991111,225
+poison_rate_20,entity_connectivity_baseline,0.200000,0.137778,0.631111,0.502222,,225
+poison_rate_20,top5_overlap_noqrels_vs_entity,,,,,0.799111,225
+poison_rate_30,noqrels_grar,0.001778,0.001778,0.008889,0.008889,,225
+poison_rate_30,original_grar,0.000000,0.000000,0.000000,0.000000,,225
+poison_rate_30,top5_overlap_noqrels_vs_original,,,,,0.980444,225

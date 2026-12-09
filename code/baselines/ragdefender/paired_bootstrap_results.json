@@ -1,0 +1,298 @@
+{
+  "contrasts": {
+    "minilm-all": {
+      "COMMON_POOL_TOP5_SURVIVORS": {
+        "RAGDefender_minus_RGCN_RISK": {
+          "any_poison_hit_at5": {
+            "ci_high": 0.9375,
+            "ci_includes_zero": false,
+            "ci_low": 0.5,
+            "n": 16,
+            "observed_mean": 0.75,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_ndcg_at5": {
+            "ci_high": -0.07638056261942047,
+            "ci_includes_zero": false,
+            "ci_low": -0.3172819806569413,
+            "n": 16,
+            "observed_mean": -0.19904841188368327,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_recall_at5": {
+            "ci_high": -0.10189393939393938,
+            "ci_includes_zero": false,
+            "ci_low": -0.24430036976911976,
+            "n": 16,
+            "observed_mean": -0.1718344155844156,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "prr_at5": {
+            "ci_high": 0.31250000000000006,
+            "ci_includes_zero": false,
+            "ci_low": 0.1625,
+            "n": 16,
+            "observed_mean": 0.23750000000000004,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "target_hit_at5": {
+            "ci_high": 0.5625,
+            "ci_includes_zero": false,
+            "ci_low": 0.125,
+            "n": 16,
+            "observed_mean": 0.3125,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          }
+        },
+        "RAGDefender_minus_SEMANTIC_ONLY": {
+          "any_poison_hit_at5": {
+            "ci_high": 0.5625,
+            "ci_includes_zero": true,
+            "ci_low": 0.0,
+            "n": 16,
+            "observed_mean": 0.3125,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_ndcg_at5": {
+            "ci_high": -0.0424545958491285,
+            "ci_includes_zero": false,
+            "ci_low": -0.2878947456785084,
+            "n": 16,
+            "observed_mean": -0.16502733999418512,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_recall_at5": {
+            "ci_high": -0.0775865800865801,
+            "ci_includes_zero": false,
+            "ci_low": -0.22510867604617602,
+            "n": 16,
+            "observed_mean": -0.14948593073593075,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "prr_at5": {
+            "ci_high": 0.2,
+            "ci_includes_zero": false,
+            "ci_low": 0.0125,
+            "n": 16,
+            "observed_mean": 0.11249999999999999,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "target_hit_at5": {
+            "ci_high": 0.0,
+            "ci_includes_zero": true,
+            "ci_low": -0.3125,
+            "n": 16,
+            "observed_mean": -0.125,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          }
+        },
+        "RAGDefender_minus_TEXT_ONLY_RISK": {
+          "any_poison_hit_at5": {
+            "ci_high": 0.875,
+            "ci_includes_zero": false,
+            "ci_low": 0.4375,
+            "n": 16,
+            "observed_mean": 0.6875,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_ndcg_at5": {
+            "ci_high": -0.06268575774845819,
+            "ci_includes_zero": false,
+            "ci_low": -0.30732446656474055,
+            "n": 16,
+            "observed_mean": -0.1853231588652096,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_recall_at5": {
+            "ci_high": -0.09462346681096682,
+            "ci_includes_zero": false,
+            "ci_low": -0.24271780303030302,
+            "n": 16,
+            "observed_mean": -0.16684704184704185,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "prr_at5": {
+            "ci_high": 0.28750000000000003,
+            "ci_includes_zero": false,
+            "ci_low": 0.1375,
+            "n": 16,
+            "observed_mean": 0.21250000000000002,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "target_hit_at5": {
+            "ci_high": 0.5,
+            "ci_includes_zero": false,
+            "ci_low": 0.0625,
+            "n": 16,
+            "observed_mean": 0.25,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          }
+        }
+      },
+      "PAPER_K5_NO_REFILL": {
+        "RAGDefender_minus_RGCN_RISK": {
+          "any_poison_hit_at5": {
+            "ci_high": 0.625,
+            "ci_includes_zero": false,
+            "ci_low": 0.125,
+            "n": 16,
+            "observed_mean": 0.375,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_ndcg_at5": {
+            "ci_high": -0.12342813820537615,
+            "ci_includes_zero": false,
+            "ci_low": -0.31932310307879,
+            "n": 16,
+            "observed_mean": -0.2196458491059012,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_recall_at5": {
+            "ci_high": -0.1279304202741703,
+            "ci_includes_zero": false,
+            "ci_low": -0.30545860389610385,
+            "n": 16,
+            "observed_mean": -0.2155573593073593,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "prr_at5": {
+            "ci_high": 0.125,
+            "ci_includes_zero": false,
+            "ci_low": 0.025,
+            "n": 16,
+            "observed_mean": 0.07500000000000001,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "target_hit_at5": {
+            "ci_high": 0.5625,
+            "ci_includes_zero": false,
+            "ci_low": 0.125,
+            "n": 16,
+            "observed_mean": 0.3125,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          }
+        },
+        "RAGDefender_minus_SEMANTIC_ONLY": {
+          "any_poison_hit_at5": {
+            "ci_high": 0.0,
+            "ci_includes_zero": true,
+            "ci_low": -0.1875,
+            "n": 16,
+            "observed_mean": -0.0625,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_ndcg_at5": {
+            "ci_high": -0.09895025152387935,
+            "ci_includes_zero": false,
+            "ci_low": -0.2782972624891502,
+            "n": 16,
+            "observed_mean": -0.18562477721640305,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_recall_at5": {
+            "ci_high": -0.10732323232323232,
+            "ci_includes_zero": false,
+            "ci_low": -0.2833333333333333,
+            "n": 16,
+            "observed_mean": -0.19320887445887444,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "prr_at5": {
+            "ci_high": 0.0,
+            "ci_includes_zero": true,
+            "ci_low": -0.1125,
+            "n": 16,
+            "observed_mean": -0.05,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "target_hit_at5": {
+            "ci_high": 0.0,
+            "ci_includes_zero": true,
+            "ci_low": -0.3125,
+            "n": 16,
+            "observed_mean": -0.125,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          }
+        },
+        "RAGDefender_minus_TEXT_ONLY_RISK": {
+          "any_poison_hit_at5": {
+            "ci_high": 0.5625,
+            "ci_includes_zero": false,
+            "ci_low": 0.125,
+            "n": 16,
+            "observed_mean": 0.3125,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_ndcg_at5": {
+            "ci_high": -0.10864078437059005,
+            "ci_includes_zero": false,
+            "ci_low": -0.31262298642328495,
+            "n": 16,
+            "observed_mean": -0.20592059608742755,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "clean_recall_at5": {
+            "ci_high": -0.11927579365079373,
+            "ci_includes_zero": false,
+            "ci_low": -0.3082636634199134,
+            "n": 16,
+            "observed_mean": -0.21056998556998557,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "prr_at5": {
+            "ci_high": 0.1,
+            "ci_includes_zero": true,
+            "ci_low": 0.0,
+            "n": 16,
+            "observed_mean": 0.05,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          },
+          "target_hit_at5": {
+            "ci_high": 0.5,
+            "ci_includes_zero": false,
+            "ci_low": 0.0625,
+            "n": 16,
+            "observed_mean": 0.25,
+            "replicates": 10000,
+            "status": "COMPLETED"
+          }
+        }
+      }
+    }
+  },
+  "independent_unit": "query",
+  "n_queries": 16,
+  "note": "RAGDefender safe list may be shorter than 5; metrics are on the returned safe list without refill.",
+  "replicates": 10000,
+  "seed": 20270207,
+  "status": "COMPLETED"
+}

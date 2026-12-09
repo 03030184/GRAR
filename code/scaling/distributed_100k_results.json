@@ -1,0 +1,20 @@
+{
+  "corpus_chunks": 100000,
+  "single_process": {
+    "queries": 300,
+    "p50_ms": 28.84,
+    "p95_ms": 35.08,
+    "rss_sum_gb": 0.66,
+    "total_wall_s": 9.57,
+    "qps": 31.4
+  },
+  "two_process": {
+    "queries": 300,
+    "p50_ms": 34.26,
+    "p95_ms": 41.4,
+    "rss_sum_gb": 1.33,
+    "total_wall_s": 8.17,
+    "qps": 36.7
+  },
+  "speedup_wall": 1.17
+}

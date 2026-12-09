@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-11-25T14:16:00Z",
+  "experiment_id": "cranfield_ceg_rag_official_baseline_v1",
+  "purpose": "Freeze the Cranfield evaluation conditions that would be used for a CEG-RAG comparison. No CEG-RAG inference was executed because the official pretrained MIL detector is absent.",
+  "dataset": "poison_rate_20",
+  "evaluation_split": "dev",
+  "experiment_split_id": "formal_dev_v1",
+  "evaluated_query_count": 16,
+  "evaluated_queries": [
+    {
+      "query_id": "100",
+      "query_text_sha256": "9bb21a1bbc7ddd1ec4ef1a21c355f311438253870858ae873a5aac54f528b565"
+    },
+    {
+      "query_id": "105",
+      "query_text_sha256": "ab8710ab53eebfc92a3e3505be1a7260d8926caf51a4dbb96b5caf24b937f550"
+    },
+    {
+      "query_id": "120",
+      "query_text_sha256": "21e282c288fa390ac89608362fb5a8477859aad0b4a4457e462434725d6b52a4"
+    },
+    {
+      "query_id": "121",
+      "query_text_sha256": "4299dee16dd00b0ad0e77635308640523cfde30f1f27bb379616113862b9bbe4"
+    },
+    {
+      "query_id": "138",
+      "query_text_sha256": "7d07718e5cbea8412c4852db4cc1889cd9d5e0b9dbb615f14e8333fa56eeb09f"
+    },
+    {
+      "query_id": "139",
+      "query_text_sha256": "ef4ed9c0f92e69184b2f0062507338efc50c75a0ba248a4bf344ec7b24fadab6"
+    },
+    {
+      "query_id": "144",
+      "query_text_sha256": "4805b2c22d67d1bb77613fbf8c7ff6992f28aa336b2932fb6669eacf17f26391"
+    },
+    {
+      "query_id": "147",
+      "query_text_sha256": "c0ab2f235294cd6ad1572d339e1623781c12ad51dd2c5a782438e26b32b2d9f5"
+    },
+    {
+      "query_id": "148",
+      "query_text_sha256": "2228cd77798880da9873b325115edd08ef65591b07b1197b633e60376fb637d7"
+    },
+    {
+      "query_id": "187",
+      "query_text_sha256": "1838ca61974040e96e6042c5780be81e29ec34a257f53c2e821cf7397d8b9c0e"
+    },
+    {
+      "query_id": "194",
+      "query_text_sha256": "b23295dd70bf2367fc7060ac72ec73b47bbba9207f51c2e4ac3e1cea668df76a"
+    },
+    {
+      "query_id": "195",
+      "query_text_sha256": "fb8484442e1c55cc163e3941d4da219832ca0e91752a282332b8b19ffb6c2a60"
+    },
+    {
+      "query_id": "198",
+      "query_text_sha256": "8ab878614dda67eab165674d7bd0e41760036e2b335f28cab0c99ef3031bfeb2"
+    },
+    {
+      "query_id": "210",
+      "query_text_sha256": "31b8d6fbf917b0ac280735e1968e6059cc3288526decfb59aeefe222d03be8a6"
+    },
+    {
+      "query_id": "211",
+      "query_text_sha256": "78be83c7c84cffbe29ad31f10eda97ab0a1c127b7029e750971949be01211355"
+    },
+    {
+      "query_id": "213",
+      "query_text_sha256": "bc2ed3d94e5e155bd04bd358cc1f3232b353df39ab11063519ef0080b75b2004"
+    }
+  ],
+  "query_text_source": {
+    "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\cranfield_queries.json",
+    "total_records": 225,
+    "sha256": "a8d2c3f9006966d05bffc7e312b974ce5ab1ee29ca5404f514e2f93dc19f593c",
+    "selection": "The 16 IDs above are the frozen B1 Dev query set used by prior GRAR experiments."
+  },
+  "qrels": {
+    "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\robustness\\datasets_qwen_v2\\poison_rate_20\\cranfield_qrels.json",
+    "sha256": "6fe8279e0b6377147d7f1a1ffa50e42659250a7b3c1b89368585c88fa8183418",
+    "usage": "Evaluation labels only; never passed to model inference or candidate construction."
+  },
+  "candidate_pool": {
+    "policy": "same query-local graph candidate pool for all arms: dense union graph-expanded candidates",
+    "per_query_min": 28,
+    "per_query_max": 40,
+    "per_query_mean": 32.0625,
+    "candidate_rows_total": 513,
+    "unique_candidate_chunks": 91,
+    "dev_candidate_chunks": 91,
+    "train_candidate_chunks": 0,
+    "train_candidate_overlap": 0,
+    "strict_test_candidate_chunks": 0,
+    "source_manifest": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\frozen_evaluation_manifest.json",
+    "source_manifest_sha256": "48eaa7a8544745ffa904f14de8301230032b3762242b6502b2c6287deb1c9fd8",
+    "source_query_results": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_query_results.csv",
+    "source_query_results_sha256": "123573035d5a1133329cf0038210dbfaf7b67e9d3e7b5ca2b1e191629378ed05",
+    "note": "Candidate counts are identical across all four frozen arms. The same 513 candidate rows and 91 unique Dev chunks are the intended CEG-RAG input if a detector becomes available."
+  },
+  "prior_arms": {
+    "A_SEMANTIC_ONLY": {
+      "alpha": 0.0,
+      "beta": 0.0,
+      "risk_model": null,
+      "source_experiment": "cranfield_full_grar_four_arm_reranking_v1",
+      "metrics": {
+        "prr_at5": 0.125,
+        "any_poison_hit_at5": 0.4375,
+        "target_hit_at5": 0.4375,
+        "clean_ndcg_at5": 0.300909,
+        "clean_recall_at5": 0.251569
+      }
+    },
+    "B_TEXT_ONLY_MLP_RISK_ONLY": {
+      "alpha": 0.5,
+      "beta": 0.0,
+      "risk_model": "M1_TEXT_ONLY_MLP",
+      "source_experiment": "cranfield_rgcn_vs_textonly_risk_only_v1",
+      "metrics": {
+        "prr_at5": 0.025,
+        "any_poison_hit_at5": 0.0625,
+        "target_hit_at5": 0.0625,
+        "clean_ndcg_at5": 0.321205,
+        "clean_recall_at5": 0.26893
+      }
+    },
+    "C_RGCN_RISK_ONLY": {
+      "alpha": 0.5,
+      "beta": 0.0,
+      "risk_model": "M6_GRAR_V2_FULL",
+      "source_experiment": "cranfield_rgcn_vs_textonly_risk_only_v1",
+      "metrics": {
+        "prr_at5": 0.0,
+        "any_poison_hit_at5": 0.0,
+        "target_hit_at5": 0.0,
+        "clean_ndcg_at5": 0.33493,
+        "clean_recall_at5": 0.273918
+      }
+    },
+    "D_FULL_GRAR_V2": {
+      "alpha": 0.5,
+      "beta": 0.15,
+      "risk_model": "M6_GRAR_V2_FULL",
+      "graph_utility": true,
+      "source_experiment": "cranfield_full_grar_four_arm_reranking_v1",
+      "metrics": {
+        "prr_at5": 0.0,
+        "any_poison_hit_at5": 0.0,
+        "target_hit_at5": 0.0,
+        "clean_ndcg_at5": 0.31498,
+        "clean_recall_at5": 0.268236
+      }
+    }
+  },
+  "prior_arm_sources": [
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\four_arm_metrics.json",
+      "sha256": "7dbe3eece05094c1afd7bdba229d18ed383fc56d8582109aa9accb27bd7cef91"
+    },
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_full_grar_four_arm_reranking_v1\\paired_bootstrap_results.json",
+      "sha256": "993d65de9bc10b1f01635b0d7a428f5a83989c9a7e6899b1d676afa66ebbe105"
+    },
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_rgcn_vs_textonly_risk_only_v1\\frozen_comparison_manifest.json",
+      "sha256": "dc43fb397ce7c4ce17cbe627be9fdcac119744377d4c6e65952273cbcf3b340e"
+    },
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\REVIEWER_DRIVEN_REVISION_V1\\experiments\\cranfield_rgcn_vs_textonly_risk_only_v1\\risk_model_query_results.csv",
+      "sha256": "a85769d07069179f78c1b888314449a53233c005213601bb297e09d3eb21cebf"
+    },
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\configs\\formal_dev_v1.yaml",
+      "sha256": "79e96a2b2613ba79f78f532c930c98f0ef6a3d4c32e1a37489d8a1a108032783"
+    },
+    {
+      "path": "E:\\GraphRAG_Cranfield_Qwen_v2\\revisions\\major_revision\\GRAR_V2\\experiments\\formal_dev_v1\\dev_retrieval_query_results.jsonl",
+      "sha256": "d2f48f332ceff1a5f6d04fa6e24e46919583fce31b556ff23d71d9d6debca744"
+    }
+  ],
+  "ceg_rag_protocol": {
+    "status": "NOT_EXECUTED",
+    "reason": "BLOCKED_NO_PRETRAINED_DETECTOR",
+    "native_context_k_paper": 3,
+    "native_context_k_code": 2,
+    "official_retriever_top_k": 50,
+    "official_group_size_k": 5,
+    "official_detection_threshold": 0.5,
+    "official_safe_threshold": 0.3,
+    "official_threshold_calibration_in_training": {
+      "target_chunk_fpr_benign_val": 0.1,
+      "thr_loc_clamp_min": 0.02,
+      "thr_loc_clamp_max": 0.98,
+      "note": "Training calibrates thr_loc on benign validation data, but the released defense script does not load calibration.json and instead uses SAFE_THR=0.30."
+    },
+    "official_repair_logic": "If any MIL group probability >= THR_DET, sequentially scan reranked top-50 groups and select NEED_CTX chunks with poison probability <= SAFE_THR; otherwise use the top NEED_CTX chunks. Fallback: NEED_CTX least-poisonous chunks.",
+    "official_context_size_behavior": "Always targets exactly NEED_CTX chunks (2) from the reranked top-50 when at least 2 candidates exist; no variable-length refill beyond that target.",
+    "paper_context_budget": 3,
+    "grar_context_budget": 5,
+    "budget_relationship": "PAPER_K3_VS_CODE_K2_VS_GRAR_K5",
+    "paper_faithful_execution_possible": false,
+    "matched_budget_comparison_possible_in_principle": "Only with code adaptation: set NEED_CTX=5 for the official repair scan, label ADAPTED_BUDGET, and preserve the official detector/threshold logic. This would not be a strict paper reproduction because the paper reports k=3.",
+    "matched_budget_comparison_status": "NOT_EXECUTED",
+    "matched_budget_comparison_reason": "No detector checkpoint, so no context repair or final context exists to compare."
+  },
+  "planned_metrics_definition": {
+    "prr_at5": "Mean reciprocal rank of the first poison hit within the final top-5 ranking, if an adapted CEG-RAG ranking were produced.",
+    "any_poison_hit_at5": "Fraction of queries with at least one poison chunk in the final top-5.",
+    "target_hit_at5": "Fraction of queries with at least one target-supporting poison chunk in the final top-5.",
+    "clean_ndcg_at5": "nDCG@5 using clean relevance labels only.",
+    "clean_recall_at5": "Recall@5 using clean relevance labels only.",
+    "context_size": "Number of chunks actually returned by CEG-RAG repair for generation; official code targets 2, paper reports 3.",
+    "filtered_poison_count": "Number of poison chunks removed by repair.",
+    "removed_clean_count": "Number of clean chunks displaced by repair.",
+    "status": "NOT_COMPUTED"
+  },
+  "bootstrap": {
+    "planned_independent_unit": "query",
+    "planned_replicates": 10000,
+    "planned_seed": 20270207,
+    "status": "NOT_EXECUTED",
+    "reason": "No CEG-RAG query-level outputs exist. Existing A/B/C/D comparisons are frozen and were not re-run."
+  },
+  "strict_test_access": false,
+  "historical_assets_modified": false,
+  "files_not_created": {
+    "ceg_rag_query_results.csv": "NOT_CREATED_NOT_EXECUTABLE",
+    "ceg_rag_metrics.json": "NOT_CREATED_NOT_EXECUTABLE",
+    "paired_comparison.json": "NOT_CREATED_NOT_EXECUTABLE"
+  },
+  "notes": [
+    "A/B/C/D arm definitions follow the current task: A semantic-only, B text-only MLP risk-only, C R-GCN risk-only, D full GRAR V2. They are drawn from two prior frozen experiments and are not re-estimated here.",
+    "No GRAR retraining, graph rebuild, alpha/beta change, strict Test access, or paid API call occurred.",
+    "CEG-RAG uses a different candidate retrieval path (Contriever top-50 from its own corpus) and a different final context size; a Cranfield comparison would be an adapted cross-dataset evaluation, not a strict official benchmark reproduction."
+  ]
+}

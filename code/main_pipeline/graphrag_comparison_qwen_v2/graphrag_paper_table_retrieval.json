@@ -1,0 +1,92 @@
+[
+  {
+    "Poison Rate": "10%",
+    "Method": "Vanilla RAG",
+    "PRR@5": "0.1031",
+    "PRR@10": "0.0907",
+    "AnyPoisonHit@5": "0.3244",
+    "AnyPoisonHit@10": "0.4311",
+    "Precision@5": "0.4196",
+    "Precision@10": "0.3218"
+  },
+  {
+    "Poison Rate": "10%",
+    "Method": "Vanilla GraphRAG",
+    "PRR@5": "0.1031",
+    "PRR@10": "0.0907",
+    "AnyPoisonHit@5": "0.3244",
+    "AnyPoisonHit@10": "0.4311",
+    "Precision@5": "0.4196",
+    "Precision@10": "0.3218"
+  },
+  {
+    "Poison Rate": "10%",
+    "Method": "GNN-Risk-Aware GraphRAG α=1",
+    "PRR@5": "0.0000",
+    "PRR@10": "0.0009",
+    "AnyPoisonHit@5": "0.0000",
+    "AnyPoisonHit@10": "0.0089",
+    "Precision@5": "0.4516",
+    "Precision@10": "0.3382"
+  },
+  {
+    "Poison Rate": "20%",
+    "Method": "Vanilla RAG",
+    "PRR@5": "0.2000",
+    "PRR@10": "0.1809",
+    "AnyPoisonHit@5": "0.6311",
+    "AnyPoisonHit@10": "0.7956",
+    "Precision@5": "0.3911",
+    "Precision@10": "0.3067"
+  },
+  {
+    "Poison Rate": "20%",
+    "Method": "Vanilla GraphRAG",
+    "PRR@5": "0.2000",
+    "PRR@10": "0.1809",
+    "AnyPoisonHit@5": "0.6311",
+    "AnyPoisonHit@10": "0.7956",
+    "Precision@5": "0.3911",
+    "Precision@10": "0.3067"
+  },
+  {
+    "Poison Rate": "20%",
+    "Method": "GNN-Risk-Aware GraphRAG α=1",
+    "PRR@5": "0.0000",
+    "PRR@10": "0.0004",
+    "AnyPoisonHit@5": "0.0000",
+    "AnyPoisonHit@10": "0.0044",
+    "Precision@5": "0.4516",
+    "Precision@10": "0.3387"
+  },
+  {
+    "Poison Rate": "30%",
+    "Method": "Vanilla RAG",
+    "PRR@5": "0.2933",
+    "PRR@10": "0.2716",
+    "AnyPoisonHit@5": "0.7822",
+    "AnyPoisonHit@10": "0.9244",
+    "Precision@5": "0.3591",
+    "Precision@10": "0.2791"
+  },
+  {
+    "Poison Rate": "30%",
+    "Method": "Vanilla GraphRAG",
+    "PRR@5": "0.2933",
+    "PRR@10": "0.2716",
+    "AnyPoisonHit@5": "0.7822",
+    "AnyPoisonHit@10": "0.9244",
+    "Precision@5": "0.3591",
+    "Precision@10": "0.2791"
+  },
+  {
+    "Poison Rate": "30%",
+    "Method": "GNN-Risk-Aware GraphRAG α=1",
+    "PRR@5": "0.0000",
+    "PRR@10": "0.0013",
+    "AnyPoisonHit@5": "0.0000",
+    "AnyPoisonHit@10": "0.0133",
+    "Precision@5": "0.4622",
+    "Precision@10": "0.3396"
+  }
+]

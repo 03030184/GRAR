@@ -1,0 +1,2 @@
+﻿method,n,gen_asr_rate,clean_supported_rate,parse_failures_gen,parse_failures_clean,n_target_in_context,gen_asr_rate_exposed
+crossgen_top5,41,0.6829268292682927,0.34146341463414637,0,0,39,0.717948717948718

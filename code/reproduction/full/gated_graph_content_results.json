@@ -1,0 +1,102 @@
+{
+  "poison_rate_01": [
+    {
+      "seed": 42,
+      "best_epoch": 1,
+      "val_ap": 0.013057507619914569,
+      "test_ap": 0.02698253407279356,
+      "test_auc": 0.6781,
+      "model": "content_mlp"
+    },
+    {
+      "seed": 43,
+      "best_epoch": 14,
+      "val_ap": 0.014367395960002813,
+      "test_ap": 0.02492568065518246,
+      "test_auc": 0.7719,
+      "model": "content_mlp"
+    },
+    {
+      "seed": 44,
+      "best_epoch": 1,
+      "val_ap": 0.029756319223624653,
+      "test_ap": 0.024261923433178446,
+      "test_auc": 0.6998,
+      "model": "content_mlp"
+    },
+    {
+      "seed": 42,
+      "best_epoch": 1,
+      "val_ap": 0.01865761363547755,
+      "test_ap": 0.018466931493889626,
+      "test_auc": 0.6406000000000001,
+      "model": "gated_graph"
+    },
+    {
+      "seed": 43,
+      "best_epoch": 4,
+      "val_ap": 0.031817847543645736,
+      "test_ap": 0.011282883154224665,
+      "test_auc": 0.5303,
+      "model": "gated_graph"
+    },
+    {
+      "seed": 44,
+      "best_epoch": 200,
+      "val_ap": 0.05890093073795093,
+      "test_ap": 0.1487200185993632,
+      "test_auc": 0.9222,
+      "model": "gated_graph"
+    }
+  ],
+  "poison_rate_05": [
+    {
+      "seed": 42,
+      "best_epoch": 200,
+      "val_ap": 0.6572610403807937,
+      "test_ap": 0.66562695178038,
+      "test_auc": 0.9474259259259259,
+      "model": "content_mlp"
+    },
+    {
+      "seed": 43,
+      "best_epoch": 15,
+      "val_ap": 0.10734499350367006,
+      "test_ap": 0.08980489656593477,
+      "test_auc": 0.660111111111111,
+      "model": "content_mlp"
+    },
+    {
+      "seed": 44,
+      "best_epoch": 200,
+      "val_ap": 0.663317548751901,
+      "test_ap": 0.6696835479237206,
+      "test_auc": 0.9457407407407408,
+      "model": "content_mlp"
+    },
+    {
+      "seed": 42,
+      "best_epoch": 200,
+      "val_ap": 0.6771762916628873,
+      "test_ap": 0.6650515824793002,
+      "test_auc": 0.9477592592592593,
+      "model": "gated_graph"
+    },
+    {
+      "seed": 43,
+      "best_epoch": 200,
+      "val_ap": 0.648387695543653,
+      "test_ap": 0.6378121872190974,
+      "test_auc": 0.9426481481481481,
+      "model": "gated_graph"
+    },
+    {
+      "seed": 44,
+      "best_epoch": 3,
+      "val_ap": 0.10283613432456763,
+      "test_ap": 0.06011649341929859,
+      "test_auc": 0.5645555555555555,
+      "model": "gated_graph"
+    }
+  ]
+}

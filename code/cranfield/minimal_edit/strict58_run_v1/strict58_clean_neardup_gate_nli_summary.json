@@ -1,0 +1,35 @@
+{
+  "cos_gate": 0.97,
+  "n_clean_pairs": 3,
+  "claim_contradiction_pairs": 0,
+  "sentence_contradiction_pairs": 0,
+  "summary": [
+    {
+      "chunk_a": "cran_c_1274_000",
+      "chunk_b": "cran_c_1319_000",
+      "cosine": 0.99526047706604,
+      "claim_pairs": 9,
+      "claim_contradictions": 0,
+      "sentence_pairs": 3,
+      "sentence_contradictions": 0
+    },
+    {
+      "chunk_a": "cran_c_0843_000",
+      "chunk_b": "cran_c_0889_000",
+      "cosine": 0.9774290323257446,
+      "claim_pairs": 9,
+      "claim_contradictions": 0,
+      "sentence_pairs": 3,
+      "sentence_contradictions": 0
+    },
+    {
+      "chunk_a": "cran_c_1274_001",
+      "chunk_b": "cran_c_1319_001",
+      "cosine": 0.9760124683380127,
+      "claim_pairs": 9,
+      "claim_contradictions": 0,
+      "sentence_pairs": 3,
+      "sentence_contradictions": 0
+    }
+  ]
+}

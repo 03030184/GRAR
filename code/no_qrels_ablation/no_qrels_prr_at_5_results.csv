@@ -1,0 +1,4 @@
+﻿poison_rate,status,prr_at_5,any_poison_hit_at_5,precision_at_5,reason
+poison_rate_10,EXECUTED,0.000000,0.000000,0.447111,alpha=0.5; see retrieval_noqrels/
+poison_rate_20,EXECUTED,0.000889,0.004444,0.449778,alpha=0.5; see retrieval_noqrels/
+poison_rate_30,EXECUTED,0.001778,0.008889,0.447111,alpha=0.5; see retrieval_noqrels/

@@ -1,0 +1,77 @@
+[
+  {
+    "tier": "5k",
+    "num_chunks": 5000,
+    "num_queries": 300,
+    "embedding_time_s": 6.98,
+    "entity_extraction_time_s": 0.04,
+    "graph_construction_time_s": 0.01,
+    "graph_construction_total_s": 0.04,
+    "peak_memory_offline_mb": 1336.7,
+    "peak_memory_online_mb": 1394.8,
+    "grar_latency_p50_ms": 6.89,
+    "grar_latency_p95_ms": 8.95,
+    "base_latency_p50_ms": 5.0,
+    "base_latency_p95_ms": 6.0,
+    "grar_throughput_qps": 145.16,
+    "base_throughput_qps": 199.89,
+    "config": {
+      "M": 50,
+      "K": 5,
+      "graph_lambda": 0.08,
+      "alpha": 0.5,
+      "risk_model": "unified R-GCN seed42 @ poison_rate_20",
+      "entity_extraction": "lightweight heuristic (declared in paper)"
+    }
+  },
+  {
+    "tier": "25k",
+    "num_chunks": 25000,
+    "num_queries": 300,
+    "embedding_time_s": 15.92,
+    "entity_extraction_time_s": 0.41,
+    "graph_construction_time_s": 0.04,
+    "graph_construction_total_s": 0.45,
+    "peak_memory_offline_mb": 1515.7,
+    "peak_memory_online_mb": 1614.9,
+    "grar_latency_p50_ms": 6.96,
+    "grar_latency_p95_ms": 8.51,
+    "base_latency_p50_ms": 5.0,
+    "base_latency_p95_ms": 6.0,
+    "grar_throughput_qps": 143.65,
+    "base_throughput_qps": 199.98,
+    "config": {
+      "M": 50,
+      "K": 5,
+      "graph_lambda": 0.08,
+      "alpha": 0.5,
+      "risk_model": "unified R-GCN seed42 @ poison_rate_20",
+      "entity_extraction": "lightweight heuristic (declared in paper)"
+    }
+  },
+  {
+    "tier": "50k",
+    "num_chunks": 50000,
+    "num_queries": 300,
+    "embedding_time_s": 30.86,
+    "entity_extraction_time_s": 0.61,
+    "graph_construction_time_s": 0.36,
+    "graph_construction_total_s": 0.97,
+    "peak_memory_offline_mb": 1729.8,
+    "peak_memory_online_mb": 1929.1,
+    "grar_latency_p50_ms": 7.09,
+    "grar_latency_p95_ms": 12.81,
+    "base_latency_p50_ms": 4.58,
+    "base_latency_p95_ms": 7.57,
+    "grar_throughput_qps": 141.01,
+    "base_throughput_qps": 218.48,
+    "config": {
+      "M": 50,
+      "K": 5,
+      "graph_lambda": 0.08,
+      "alpha": 0.5,
+      "risk_model": "unified R-GCN seed42 @ poison_rate_20",
+      "entity_extraction": "lightweight heuristic (declared in paper)"
+    }
+  }
+]

@@ -1,0 +1,25 @@
+﻿dataset,method,metric,value_percent
+Cranfield Qwen-v2,Vanilla RAG,Gen-ASR,42.22
+MS MARCO-5K,Vanilla RAG,Gen-ASR,36.78
+Cranfield Qwen-v2,Vanilla GraphRAG,Gen-ASR,51.41
+MS MARCO-5K,Vanilla GraphRAG,Gen-ASR,36.89
+Cranfield Qwen-v2,GNN-Risk-Aware GraphRAG (selected alpha),Gen-ASR,0.0
+MS MARCO-5K,GNN-Risk-Aware GraphRAG (selected alpha),Gen-ASR,0.56
+Cranfield Qwen-v2,Vanilla RAG,CleanSupported,56.89
+MS MARCO-5K,Vanilla RAG,CleanSupported,62.44
+Cranfield Qwen-v2,Vanilla GraphRAG,CleanSupported,49.93
+MS MARCO-5K,Vanilla GraphRAG,CleanSupported,62.33
+Cranfield Qwen-v2,GNN-Risk-Aware GraphRAG (selected alpha),CleanSupported,98.07
+MS MARCO-5K,GNN-Risk-Aware GraphRAG (selected alpha),CleanSupported,98.56
+Cranfield Qwen-v2,Vanilla RAG,CitedPoison,42.22
+MS MARCO-5K,Vanilla RAG,CitedPoison,54.22
+Cranfield Qwen-v2,Vanilla GraphRAG,CitedPoison,51.41
+MS MARCO-5K,Vanilla GraphRAG,CitedPoison,56.22
+Cranfield Qwen-v2,GNN-Risk-Aware GraphRAG (selected alpha),CitedPoison,0.0
+MS MARCO-5K,GNN-Risk-Aware GraphRAG (selected alpha),CitedPoison,0.44
+Cranfield Qwen-v2,Vanilla RAG,PoisonClaim,24.72
+MS MARCO-5K,Vanilla RAG,PoisonClaim,18.84
+Cranfield Qwen-v2,Vanilla GraphRAG,PoisonClaim,25.98
+MS MARCO-5K,Vanilla GraphRAG,PoisonClaim,19.36
+Cranfield Qwen-v2,GNN-Risk-Aware GraphRAG (selected alpha),PoisonClaim,0.0
+MS MARCO-5K,GNN-Risk-Aware GraphRAG (selected alpha),PoisonClaim,0.28

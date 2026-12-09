@@ -1,0 +1,13 @@
+﻿Poison Rate,Method,Avg Poison in Top-5,Has Poison Rate,Avg Clean Relevant
+10%,GNN-Risk-Aware GraphRAG,0.0000,0.0000,2.2533
+10%,GNN-Risk-Aware RAG,0.0000,0.0000,2.2533
+10%,Vanilla GraphRAG,0.5156,0.3244,2.0978
+10%,Vanilla RAG,0.5556,0.2622,2.5689
+20%,GNN-Risk-Aware GraphRAG,0.0000,0.0000,2.2533
+20%,GNN-Risk-Aware RAG,0.0000,0.0000,2.2533
+20%,Vanilla GraphRAG,1.0000,0.6311,1.9556
+20%,Vanilla RAG,1.0356,0.4756,2.3778
+30%,GNN-Risk-Aware GraphRAG,0.0000,0.0000,2.2578
+30%,GNN-Risk-Aware RAG,0.0000,0.0000,2.2533
+30%,Vanilla GraphRAG,1.4667,0.7822,1.7956
+30%,Vanilla RAG,1.5378,0.6356,2.0978

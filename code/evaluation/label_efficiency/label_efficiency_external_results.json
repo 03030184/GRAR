@@ -1,0 +1,116 @@
+[
+  {
+    "fraction": 0.01,
+    "n_pos": 24,
+    "n_neg": 13,
+    "supervised": {
+      "ap": 0.8878,
+      "auc": 0.8251,
+      "precision": 0.7638,
+      "recall": 0.8996,
+      "f1": 0.8252
+    },
+    "pseudo": {
+      "ap": 0.8828,
+      "auc": 0.8129,
+      "precision": 0.764,
+      "recall": 0.9021,
+      "f1": 0.8267
+    }
+  },
+  {
+    "fraction": 0.05,
+    "n_pos": 120,
+    "n_neg": 66,
+    "supervised": {
+      "ap": 0.9702,
+      "auc": 0.9503,
+      "precision": 0.8875,
+      "recall": 0.9325,
+      "f1": 0.9092
+    },
+    "pseudo": {
+      "ap": 0.9859,
+      "auc": 0.9775,
+      "precision": 0.9589,
+      "recall": 0.9159,
+      "f1": 0.9369
+    }
+  },
+  {
+    "fraction": 0.1,
+    "n_pos": 240,
+    "n_neg": 132,
+    "supervised": {
+      "ap": 0.9809,
+      "auc": 0.9677,
+      "precision": 0.9237,
+      "recall": 0.9429,
+      "f1": 0.9332
+    },
+    "pseudo": {
+      "ap": 0.9914,
+      "auc": 0.9856,
+      "precision": 0.9655,
+      "recall": 0.9342,
+      "f1": 0.9496
+    }
+  },
+  {
+    "fraction": 0.25,
+    "n_pos": 600,
+    "n_neg": 329,
+    "supervised": {
+      "ap": 0.9903,
+      "auc": 0.9839,
+      "precision": 0.9591,
+      "recall": 0.9483,
+      "f1": 0.9537
+    },
+    "pseudo": {
+      "ap": 0.9932,
+      "auc": 0.9882,
+      "precision": 0.9702,
+      "recall": 0.9371,
+      "f1": 0.9534
+    }
+  },
+  {
+    "fraction": 0.5,
+    "n_pos": 1200,
+    "n_neg": 658,
+    "supervised": {
+      "ap": 0.9927,
+      "auc": 0.9881,
+      "precision": 0.9678,
+      "recall": 0.9517,
+      "f1": 0.9597
+    },
+    "pseudo": {
+      "ap": 0.9936,
+      "auc": 0.9889,
+      "precision": 0.9725,
+      "recall": 0.9438,
+      "f1": 0.9579
+    }
+  },
+  {
+    "fraction": 1.0,
+    "n_pos": 2400,
+    "n_neg": 1315,
+    "supervised": {
+      "ap": 0.9942,
+      "auc": 0.9901,
+      "precision": 0.9744,
+      "recall": 0.9512,
+      "f1": 0.9627
+    },
+    "pseudo": {
+      "ap": 0.9936,
+      "auc": 0.9894,
+      "precision": 0.9763,
+      "recall": 0.9438,
+      "f1": 0.9597
+    }
+  }
+]

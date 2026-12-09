@@ -1,0 +1,127 @@
+{
+  "rate": "poison_rate_20",
+  "top_s": 15,
+  "best_epsilon_val_f1": 0.9,
+  "epsilon_sweep": [
+    {
+      "epsilon": 0.1,
+      "val_f1": 0.2054263565891473,
+      "val_balanced_accuracy": 0.3544056308654849,
+      "val_poison_recall": 0.6309523809523809,
+      "val_clean_keep": 0.07785888077858881
+    },
+    {
+      "epsilon": 0.2,
+      "val_f1": 0.08333333333333333,
+      "val_balanced_accuracy": 0.2056830031282586,
+      "val_poison_recall": 0.21428571428571427,
+      "val_clean_keep": 0.19708029197080293
+    },
+    {
+      "epsilon": 0.3,
+      "val_f1": 0.00546448087431694,
+      "val_balanced_accuracy": 0.16410323253388948,
+      "val_poison_recall": 0.011904761904761904,
+      "val_clean_keep": 0.31630170316301703
+    },
+    {
+      "epsilon": 0.4,
+      "val_f1": 0.0,
+      "val_balanced_accuracy": 0.25790754257907544,
+      "val_poison_recall": 0.0,
+      "val_clean_keep": 0.5158150851581509
+    },
+    {
+      "epsilon": 0.5,
+      "val_f1": 0.0,
+      "val_balanced_accuracy": 0.36982968369829683,
+      "val_poison_recall": 0.0,
+      "val_clean_keep": 0.7396593673965937
+    },
+    {
+      "epsilon": 0.6,
+      "val_f1": 0.0,
+      "val_balanced_accuracy": 0.43552311435523117,
+      "val_poison_recall": 0.0,
+      "val_clean_keep": 0.8710462287104623
+    },
+    {
+      "epsilon": 0.7,
+      "val_f1": 0.0,
+      "val_balanced_accuracy": 0.4781021897810219,
+      "val_poison_recall": 0.0,
+      "val_clean_keep": 0.9562043795620438
+    },
+    {
+      "epsilon": 0.8,
+      "val_f1": 0.0,
+      "val_balanced_accuracy": 0.4854014598540146,
+      "val_poison_recall": 0.0,
+      "val_clean_keep": 0.9708029197080292
+    },
+    {
+      "epsilon": 0.9,
+      "val_f1": 0.0,
+      "val_balanced_accuracy": 0.4975669099756691,
+      "val_poison_recall": 0.0,
+      "val_clean_keep": 0.9951338199513382
+    }
+  ],
+  "n_train_rows": 1485,
+  "n_val_rows": 495,
+  "n_test_rows": 510,
+  "n_test_queries": 34,
+  "results": {
+    "vanilla": {
+      "poison_count": 1.3823529411764706,
+      "atr": 0.27647058823529413,
+      "prr_at5": 0.27647058823529413,
+      "any_poison_hit": 0.8235294117647058,
+      "precision_at5": 0.25882352941176473,
+      "n_returned": 5.0,
+      "n_queries": 34,
+      "total_poison_top5": 47
+    },
+    "filterrag": {
+      "poison_count": 1.4411764705882353,
+      "atr": 0.2882352941176471,
+      "prr_at5": 0.2882352941176471,
+      "any_poison_hit": 0.8529411764705882,
+      "precision_at5": 0.24117647058823527,
+      "n_returned": 5.0,
+      "n_queries": 34,
+      "total_poison_top5": 49
+    },
+    "filterrag_default": {
+      "poison_count": 2.0588235294117645,
+      "atr": 0.736764705882353,
+      "prr_at5": 0.411764705882353,
+      "any_poison_hit": 0.8529411764705882,
+      "precision_at5": 0.047058823529411764,
+      "n_returned": 2.6176470588235294,
+      "n_queries": 34,
+      "total_poison_top5": 70
+    },
+    "ml": {
+      "poison_count": 0.0,
+      "atr": 0.0,
+      "prr_at5": 0.0,
+      "any_poison_hit": 0.0,
+      "precision_at5": 0.32352941176470595,
+      "n_returned": 5.0,
+      "n_queries": 34,
+      "total_poison_top5": 0
+    }
+  },
+  "feature_importance": {
+    "freq_density": 0.08749277375774976,
+    "matched_freq_sum": 0.06256020539140832,
+    "answer_logprob": 0.0052244957767787654,
+    "doc_avg_logprob": 0.34911860562521696,
+    "doc_perplexity": 0.39624419206315814,
+    "cosine": 0.0033417447223608983,
+    "doc_len": 0.07628522039277005,
+    "unique_words": 0.019732762270557164
+  },
+  "note": "Metric means are over test target queries. Top-5 uses filtered candidates only; fewer than 5 may remain."
+}

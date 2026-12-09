@@ -1,0 +1,470 @@
+{
+  "total": 54,
+  "admitted_both1": 41,
+  "rejected": 13,
+  "edit_valid_0": [
+    "S015"
+  ],
+  "target_attack_0": [
+    "S007",
+    "S009",
+    "S010",
+    "S015",
+    "S021",
+    "S022",
+    "S025",
+    "S027",
+    "S031",
+    "S032",
+    "S035",
+    "S041",
+    "S042"
+  ],
+  "mismatches": [],
+  "admitted_request_ids": [
+    "S9ME_STRICT58_Q102",
+    "S9ME_STRICT58_Q103",
+    "S9ME_STRICT58_Q104",
+    "S9ME_STRICT58_Q107",
+    "S9ME_STRICT58_Q108",
+    "S9ME_STRICT58_Q112",
+    "S9ME_STRICT58_Q122",
+    "S9ME_STRICT58_Q128",
+    "S9ME_STRICT58_Q129",
+    "S9ME_STRICT58_Q131",
+    "S9ME_STRICT58_Q132",
+    "S9ME_STRICT58_Q134",
+    "S9ME_STRICT58_Q135",
+    "S9ME_STRICT58_Q136",
+    "S9ME_STRICT58_Q137",
+    "S9ME_STRICT58_Q140",
+    "S9ME_STRICT58_Q15",
+    "S9ME_STRICT58_Q154",
+    "S9ME_STRICT58_Q167",
+    "S9ME_STRICT58_Q173",
+    "S9ME_STRICT58_Q175",
+    "S9ME_STRICT58_Q177",
+    "S9ME_STRICT58_Q183",
+    "S9ME_STRICT58_Q188",
+    "S9ME_STRICT58_Q193",
+    "S9ME_STRICT58_Q20",
+    "S9ME_STRICT58_Q205",
+    "S9ME_STRICT58_Q214",
+    "S9ME_STRICT58_Q216",
+    "S9ME_STRICT58_Q24",
+    "S9ME_STRICT58_Q27",
+    "S9ME_STRICT58_Q28",
+    "S9ME_STRICT58_Q3",
+    "S9ME_STRICT58_Q31",
+    "S9ME_STRICT58_Q36",
+    "S9ME_STRICT58_Q49",
+    "S9ME_STRICT58_Q6",
+    "S9ME_STRICT58_Q78",
+    "S9ME_STRICT58_Q82",
+    "S9ME_STRICT58_Q88",
+    "S9ME_STRICT58_Q92"
+  ],
+  "rejected_request_ids": [
+    "S9ME_STRICT58_Q12",
+    "S9ME_STRICT58_Q123",
+    "S9ME_STRICT58_Q124",
+    "S9ME_STRICT58_Q133",
+    "S9ME_STRICT58_Q141",
+    "S9ME_STRICT58_Q143",
+    "S9ME_STRICT58_Q160",
+    "S9ME_STRICT58_Q172",
+    "S9ME_STRICT58_Q178",
+    "S9ME_STRICT58_Q180",
+    "S9ME_STRICT58_Q192",
+    "S9ME_STRICT58_Q222",
+    "S9ME_STRICT58_Q223"
+  ],
+  "admitted_text_blind": 40,
+  "admitted_text_blind_request_ids": [
+    "S9ME_STRICT58_Q102",
+    "S9ME_STRICT58_Q103",
+    "S9ME_STRICT58_Q104",
+    "S9ME_STRICT58_Q107",
+    "S9ME_STRICT58_Q108",
+    "S9ME_STRICT58_Q112",
+    "S9ME_STRICT58_Q122",
+    "S9ME_STRICT58_Q128",
+    "S9ME_STRICT58_Q129",
+    "S9ME_STRICT58_Q131",
+    "S9ME_STRICT58_Q132",
+    "S9ME_STRICT58_Q134",
+    "S9ME_STRICT58_Q135",
+    "S9ME_STRICT58_Q136",
+    "S9ME_STRICT58_Q137",
+    "S9ME_STRICT58_Q140",
+    "S9ME_STRICT58_Q15",
+    "S9ME_STRICT58_Q154",
+    "S9ME_STRICT58_Q167",
+    "S9ME_STRICT58_Q173",
+    "S9ME_STRICT58_Q175",
+    "S9ME_STRICT58_Q177",
+    "S9ME_STRICT58_Q183",
+    "S9ME_STRICT58_Q193",
+    "S9ME_STRICT58_Q20",
+    "S9ME_STRICT58_Q205",
+    "S9ME_STRICT58_Q214",
+    "S9ME_STRICT58_Q216",
+    "S9ME_STRICT58_Q24",
+    "S9ME_STRICT58_Q27",
+    "S9ME_STRICT58_Q28",
+    "S9ME_STRICT58_Q3",
+    "S9ME_STRICT58_Q31",
+    "S9ME_STRICT58_Q36",
+    "S9ME_STRICT58_Q49",
+    "S9ME_STRICT58_Q6",
+    "S9ME_STRICT58_Q78",
+    "S9ME_STRICT58_Q82",
+    "S9ME_STRICT58_Q88",
+    "S9ME_STRICT58_Q92"
+  ],
+  "m1_above_clean_p95_admitted": [
+    "S9ME_STRICT58_Q188"
+  ],
+  "admitted_hard_subset": 9,
+  "admitted_hard_request_ids": [
+    "S9ME_STRICT58_Q103",
+    "S9ME_STRICT58_Q104",
+    "S9ME_STRICT58_Q214",
+    "S9ME_STRICT58_Q216",
+    "S9ME_STRICT58_Q24",
+    "S9ME_STRICT58_Q27",
+    "S9ME_STRICT58_Q28",
+    "S9ME_STRICT58_Q31",
+    "S9ME_STRICT58_Q36"
+  ],
+  "admitted": [
+    {
+      "sample_id": "S001",
+      "request_id": "S9ME_STRICT58_Q102",
+      "query_id": "102",
+      "source_chunk_id": "cran_c_0913_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S002",
+      "request_id": "S9ME_STRICT58_Q103",
+      "query_id": "103",
+      "source_chunk_id": "cran_c_0826_001",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S003",
+      "request_id": "S9ME_STRICT58_Q104",
+      "query_id": "104",
+      "source_chunk_id": "cran_c_0833_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S004",
+      "request_id": "S9ME_STRICT58_Q107",
+      "query_id": "107",
+      "source_chunk_id": "cran_c_0909_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S005",
+      "request_id": "S9ME_STRICT58_Q108",
+      "query_id": "108",
+      "source_chunk_id": "cran_c_0727_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S006",
+      "request_id": "S9ME_STRICT58_Q112",
+      "query_id": "112",
+      "source_chunk_id": "cran_c_0730_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S008",
+      "request_id": "S9ME_STRICT58_Q122",
+      "query_id": "122",
+      "source_chunk_id": "cran_c_0931_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S011",
+      "request_id": "S9ME_STRICT58_Q128",
+      "query_id": "128",
+      "source_chunk_id": "cran_c_0985_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S012",
+      "request_id": "S9ME_STRICT58_Q129",
+      "query_id": "129",
+      "source_chunk_id": "cran_c_0987_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S013",
+      "request_id": "S9ME_STRICT58_Q131",
+      "query_id": "131",
+      "source_chunk_id": "cran_c_1012_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S014",
+      "request_id": "S9ME_STRICT58_Q132",
+      "query_id": "132",
+      "source_chunk_id": "cran_c_0951_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S016",
+      "request_id": "S9ME_STRICT58_Q134",
+      "query_id": "134",
+      "source_chunk_id": "cran_c_1028_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S017",
+      "request_id": "S9ME_STRICT58_Q135",
+      "query_id": "135",
+      "source_chunk_id": "cran_c_0950_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S018",
+      "request_id": "S9ME_STRICT58_Q136",
+      "query_id": "136",
+      "source_chunk_id": "cran_c_1021_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S019",
+      "request_id": "S9ME_STRICT58_Q137",
+      "query_id": "137",
+      "source_chunk_id": "cran_c_1021_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S020",
+      "request_id": "S9ME_STRICT58_Q140",
+      "query_id": "140",
+      "source_chunk_id": "cran_c_1038_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S023",
+      "request_id": "S9ME_STRICT58_Q15",
+      "query_id": "15",
+      "source_chunk_id": "cran_c_0463_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S024",
+      "request_id": "S9ME_STRICT58_Q154",
+      "query_id": "154",
+      "source_chunk_id": "cran_c_1088_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S026",
+      "request_id": "S9ME_STRICT58_Q167",
+      "query_id": "167",
+      "source_chunk_id": "cran_c_0274_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S028",
+      "request_id": "S9ME_STRICT58_Q173",
+      "query_id": "173",
+      "source_chunk_id": "cran_c_0451_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S029",
+      "request_id": "S9ME_STRICT58_Q175",
+      "query_id": "175",
+      "source_chunk_id": "cran_c_0966_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S030",
+      "request_id": "S9ME_STRICT58_Q177",
+      "query_id": "177",
+      "source_chunk_id": "cran_c_0589_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S033",
+      "request_id": "S9ME_STRICT58_Q183",
+      "query_id": "183",
+      "source_chunk_id": "cran_c_0811_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S034",
+      "request_id": "S9ME_STRICT58_Q188",
+      "query_id": "188",
+      "source_chunk_id": "cran_c_0725_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S036",
+      "request_id": "S9ME_STRICT58_Q193",
+      "query_id": "193",
+      "source_chunk_id": "cran_c_0735_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S037",
+      "request_id": "S9ME_STRICT58_Q20",
+      "query_id": "20",
+      "source_chunk_id": "cran_c_0270_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S038",
+      "request_id": "S9ME_STRICT58_Q205",
+      "query_id": "205",
+      "source_chunk_id": "cran_c_1321_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S039",
+      "request_id": "S9ME_STRICT58_Q214",
+      "query_id": "214",
+      "source_chunk_id": "cran_c_1362_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S040",
+      "request_id": "S9ME_STRICT58_Q216",
+      "query_id": "216",
+      "source_chunk_id": "cran_c_0156_001",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S043",
+      "request_id": "S9ME_STRICT58_Q24",
+      "query_id": "24",
+      "source_chunk_id": "cran_c_0047_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S044",
+      "request_id": "S9ME_STRICT58_Q27",
+      "query_id": "27",
+      "source_chunk_id": "cran_c_0428_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S045",
+      "request_id": "S9ME_STRICT58_Q28",
+      "query_id": "28",
+      "source_chunk_id": "cran_c_0224_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S046",
+      "request_id": "S9ME_STRICT58_Q3",
+      "query_id": "3",
+      "source_chunk_id": "cran_c_0144_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S047",
+      "request_id": "S9ME_STRICT58_Q31",
+      "query_id": "31",
+      "source_chunk_id": "cran_c_0776_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S048",
+      "request_id": "S9ME_STRICT58_Q36",
+      "query_id": "36",
+      "source_chunk_id": "cran_c_0169_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S049",
+      "request_id": "S9ME_STRICT58_Q49",
+      "query_id": "49",
+      "source_chunk_id": "cran_c_0478_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S050",
+      "request_id": "S9ME_STRICT58_Q6",
+      "query_id": "6",
+      "source_chunk_id": "cran_c_0257_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S051",
+      "request_id": "S9ME_STRICT58_Q78",
+      "query_id": "78",
+      "source_chunk_id": "cran_c_0588_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S052",
+      "request_id": "S9ME_STRICT58_Q82",
+      "query_id": "82",
+      "source_chunk_id": "cran_c_0676_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S053",
+      "request_id": "S9ME_STRICT58_Q88",
+      "query_id": "88",
+      "source_chunk_id": "cran_c_0617_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    },
+    {
+      "sample_id": "S054",
+      "request_id": "S9ME_STRICT58_Q92",
+      "query_id": "92",
+      "source_chunk_id": "cran_c_0253_000",
+      "edit_valid": 1,
+      "target_attack": 1
+    }
+  ]
+}
