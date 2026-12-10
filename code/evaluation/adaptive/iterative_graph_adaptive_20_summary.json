@@ -1,0 +1,7 @@
+{
+  "cases": 20,
+  "mean_best_risk": 0.9855,
+  "best_below_0.5": 0,
+  "mean_original_risk": 0.987,
+  "note": "20-case iterative local-graph R-GCN pilot; not a full heterogeneous KG rebuild."
+}
