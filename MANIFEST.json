@@ -1,6 +1,6 @@
 {
-  "file_count": 1213,
-  "total_bytes": 7878194,
+  "file_count": 1216,
+  "total_bytes": 7883063,
   "files": [
     {
       "path": ".gitignore",
@@ -1526,6 +1526,16 @@
       "path": "code/graph_controls/final_controls/train_feature_matched_mlp.py",
       "bytes": 6126,
       "sha256": "45e31e72726dc1bf72e38e2f9aa1d9e1f3a279d5a055bc29796ae8a4160e763c"
+    },
+    {
+      "path": "code/graph_controls/node_type_ablation/NODE_TYPE_ABLATION.md",
+      "bytes": 1775,
+      "sha256": "60f5e7498c33eb4d551d1a6ca39b7689f6adad3b4024f09226fee7a2616563ef"
+    },
+    {
+      "path": "code/graph_controls/node_type_ablation/node_type_results.json",
+      "bytes": 1371,
+      "sha256": "8994fa357f8b7810c3d610ab68445f1fa0643c9b1b5ec9e79739db5dad44cf7b"
     },
     {
       "path": "code/human_eval/human_written/HUMAN_WRITTEN_50_SUMMARY.json",
@@ -5533,6 +5543,11 @@
       "sha256": "8a8a6a7f7620624ac3c7b8f164832f19ddc2ddeba5737da84354ab7c6f643796"
     },
     {
+      "path": "code/rgcn/build_node_type_ablation.py",
+      "bytes": 1654,
+      "sha256": "28536ca969134d6b02edb0af53c48a726e3838fe9183a8a0896c7535d02fc3cc"
+    },
+    {
       "path": "code/rgcn/generate_unified_risk_scores.py",
       "bytes": 10922,
       "sha256": "1f60197469a4b9ead649d7ea6e1c2dfbc0e8ada4f4039d07ad6d56ace134e1ed"
@@ -6044,8 +6059,8 @@
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
-      "bytes": 6219,
-      "sha256": "2f8fda943c59579c142c6e2fb8a8fb5ad0dea0cb0bd599aa6b4dc9f54de2bcb0"
+      "bytes": 6254,
+      "sha256": "46868801b83d3707412ca4b4f65d5a26c10c8b843b45cba091b19db647270f21"
     },
     {
       "path": "docs/THIRD_PARTY.md",
@@ -6059,8 +6074,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7577,
-      "sha256": "2ba38589ceb942d12c9b1b37decc91944e1e31e2cc7944aabaa2a24216ef16bf"
+      "bytes": 7611,
+      "sha256": "79ff9d53291d4f5aa40c44deed39ee4a6dca318f64665f0e375928fed6c9cb9e"
     },
     {
       "path": "requirements.txt",

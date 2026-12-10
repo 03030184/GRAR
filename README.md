@@ -31,7 +31,7 @@ together.
 | `code/main_pipeline/` | Cranfield poison construction, embeddings, KG build, PyG conversion, R-GCN/MLP training, retrieval, GraphRAG, answer generation, LLM judge, leakage checks, plotting |
 | `code/rgcn/` | Unified sparse R-GCN training/risk-score generation and text-only MLP baseline |
 | `code/reranking/` | GRAR re-ranking and four-arm retrieval re-ranking experiments |
-| `code/graph_controls/` | Relation/endpoint ablations, connectivity control, GCN/GraphSAGE controls |
+| `code/graph_controls/` | Relation/endpoint/node-type ablations, degree-matched control, connectivity control, GCN/GraphSAGE controls |
 | `code/baselines/` | FilterRAG/RAGMask reimplementation, graph baselines, RAGDefender/CEG-RAG official-baseline adapters |
 | `code/attack_generation/` | Cross-generator attacks and Llama-3.2-3B LoRA poison generation |
 | `code/evaluation/` | Calibration, adaptive-attack pilot, label-efficiency, unsupervised/OOD analyses |
