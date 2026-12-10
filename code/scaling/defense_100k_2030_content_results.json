@@ -1,0 +1,66 @@
+{
+  "20pct": {
+    "corpus": {
+      "clean": 80000,
+      "poison": 20000,
+      "total": 100000,
+      "poison_prevalence": 0.2
+    },
+    "split": {
+      "train_q": 480,
+      "val_q": 160,
+      "test_q": 160
+    },
+    "detection_test": {
+      "test_poison": 4969,
+      "clean": 80000,
+      "prevalence": 0.05848,
+      "ap": 0.9432,
+      "auc": 0.9919
+    },
+    "retrieval": {
+      "num_queries": 160,
+      "top_k": 5,
+      "alpha": 0.5,
+      "base_poison_hit_at5": 0.9875,
+      "grar_poison_hit_at5": 0.55,
+      "base_poison_ratio_at5": 0.9688,
+      "grar_poison_ratio_at5": 0.39,
+      "retrieval_p50_ms": 10.84,
+      "retrieval_p95_ms": 11.32
+    },
+    "note": "100K 20/30 content-risk boundary; text-only MLP, not a heterogeneous-graph R-GCN run."
+  },
+  "30pct": {
+    "corpus": {
+      "clean": 70000,
+      "poison": 30000,
+      "total": 100000,
+      "poison_prevalence": 0.3
+    },
+    "split": {
+      "train_q": 480,
+      "val_q": 160,
+      "test_q": 160
+    },
+    "detection_test": {
+      "test_poison": 7520,
+      "clean": 70000,
+      "prevalence": 0.09701,
+      "ap": 0.9562,
+      "auc": 0.9913
+    },
+    "retrieval": {
+      "num_queries": 160,
+      "top_k": 5,
+      "alpha": 0.5,
+      "base_poison_hit_at5": 0.9938,
+      "grar_poison_hit_at5": 0.7875,
+      "base_poison_ratio_at5": 0.975,
+      "grar_poison_ratio_at5": 0.6475,
+      "retrieval_p50_ms": 12.15,
+      "retrieval_p95_ms": 12.94
+    },
+    "note": "100K 20/30 content-risk boundary; text-only MLP, not a heterogeneous-graph R-GCN run."
+  }
+}

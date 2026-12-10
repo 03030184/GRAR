@@ -1,6 +1,6 @@
 {
-  "file_count": 1222,
-  "total_bytes": 7893208,
+  "file_count": 1225,
+  "total_bytes": 7904468,
   "files": [
     {
       "path": ".gitignore",
@@ -5928,6 +5928,11 @@
       "sha256": "d08fc061e5dd4d0594f82c00df12995ce61456f0552fcc7dd468c4b1754a7083"
     },
     {
+      "path": "code/scaling/defense_100k_2030_content_results.json",
+      "bytes": 1622,
+      "sha256": "2868d8a1fcd242b95062738398539726d4a48ebd4cae9788817349dd8413e8f7"
+    },
+    {
       "path": "code/scaling/defense_1m_10pct_results.json",
       "bytes": 766,
       "sha256": "5cb9a0f84f5f8f8db91523bfd5734c7652cfe9cf368b43218afa8dc92f0fc70a"
@@ -5978,6 +5983,11 @@
       "sha256": "7b1012e3f45c4841500e819f669b2a2332ae3a5f02afa189add660af674bd5b5"
     },
     {
+      "path": "code/scaling/run_100k_2030_content.py",
+      "bytes": 8057,
+      "sha256": "b26131a4dc4e854e1a0d48d87f1624b1674b1f3f41908d41d4c3878580ec1393"
+    },
+    {
       "path": "code/scaling/run_1m_10pct_defense.py",
       "bytes": 9003,
       "sha256": "612ec9ab3c2d108b99a16d582e8efdb0c52b1a3e4c9a304e107bb04b0b60672f"
@@ -6006,6 +6016,11 @@
       "path": "code/scaling/run_distributed_100k.py",
       "bytes": 5895,
       "sha256": "d97827b8a5572e58024d71c50b85de6833c824ecb21e87aeb64330a58e7ffefe"
+    },
+    {
+      "path": "code/scaling/SCALING_100K_2030_CONTENT.md",
+      "bytes": 1581,
+      "sha256": "e28b2fd2114513a0a42a0d14221cd2ce62f14d16c68c4b52eab8bde7e79692c5"
     },
     {
       "path": "code/scaling/SCALING_1M.md",
