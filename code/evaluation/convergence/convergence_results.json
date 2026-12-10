@@ -1,0 +1,13 @@
+{
+  "dataset": "poison_rate_20",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "best_epochs": [
+    80,
+    80,
+    80
+  ]
+}

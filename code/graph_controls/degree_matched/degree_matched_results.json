@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "rate": 10,
+      "variant": "full_graph",
+      "n_seeds": 3,
+      "auc_mean": 0.9997,
+      "auc_std": 0.0,
+      "ap_mean": 0.9973,
+      "ap_std": 0.0002,
+      "f1_mean": 0.9683,
+      "f1_std": 0.0112
+    },
+    {
+      "rate": 10,
+      "variant": "degree_matched_random",
+      "n_seeds": 3,
+      "auc_mean": 0.9989,
+      "auc_std": 0.0001,
+      "ap_mean": 0.9917,
+      "ap_std": 0.001,
+      "f1_mean": 0.9474,
+      "f1_std": 0.0054
+    },
+    {
+      "rate": 20,
+      "variant": "full_graph",
+      "n_seeds": 3,
+      "auc_mean": 0.9999,
+      "auc_std": 0.0,
+      "ap_mean": 0.9995,
+      "ap_std": 0.0002,
+      "f1_mean": 0.9885,
+      "f1_std": 0.0
+    },
+    {
+      "rate": 20,
+      "variant": "degree_matched_random",
+      "n_seeds": 3,
+      "auc_mean": 0.9995,
+      "auc_std": 0.0001,
+      "ap_mean": 0.9978,
+      "ap_std": 0.0004,
+      "f1_mean": 0.9774,
+      "f1_std": 0.0046
+    },
+    {
+      "rate": 30,
+      "variant": "full_graph",
+      "n_seeds": 3,
+      "auc_mean": 0.9999,
+      "auc_std": 0.0,
+      "ap_mean": 0.9997,
+      "ap_std": 0.0,
+      "f1_mean": 0.9912,
+      "f1_std": 0.0016
+    },
+    {
+      "rate": 30,
+      "variant": "degree_matched_random",
+      "n_seeds": 3,
+      "auc_mean": 0.9997,
+      "auc_std": 0.0,
+      "ap_mean": 0.9992,
+      "ap_std": 0.0001,
+      "f1_mean": 0.9817,
+      "f1_std": 0.0053
+    }
+  ]
+}

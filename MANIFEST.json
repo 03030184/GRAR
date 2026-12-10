@@ -1,6 +1,6 @@
 {
-  "file_count": 1199,
-  "total_bytes": 7463517,
+  "file_count": 1213,
+  "total_bytes": 7878194,
   "files": [
     {
       "path": ".gitignore",
@@ -1148,6 +1148,51 @@
       "sha256": "fd30cd31fadc55aed9297bfcb6e375f679d14213995bc070bee47102365a7cef"
     },
     {
+      "path": "code/evaluation/calibration_ood/fig_ood_calibration.pdf",
+      "bytes": 21084,
+      "sha256": "4eca7772a213db2b6ba34a7a7112b3765cc493b403f4848e9092a2d57a696c5a"
+    },
+    {
+      "path": "code/evaluation/calibration_ood/fig_ood_calibration.png",
+      "bytes": 209650,
+      "sha256": "877f33240648f3cc947490c4d3937aaa5f5bf47b75266f7d4f16732e101795ca"
+    },
+    {
+      "path": "code/evaluation/calibration_ood/OOD_CALIBRATION.md",
+      "bytes": 1888,
+      "sha256": "75e69ac1f29930ba9d5025437034bdc916a0dbbeaca65217e78ef8e7e77c55ef"
+    },
+    {
+      "path": "code/evaluation/calibration_ood/ood_calibration_results.json",
+      "bytes": 6769,
+      "sha256": "87bd6e41ac98644d2d87c2738a23dc7fad3c64311d035635cb28951032bc7b6d"
+    },
+    {
+      "path": "code/evaluation/calibration_ood/run_ood_calibration.py",
+      "bytes": 5887,
+      "sha256": "29d9c90214273e8f8e69a54bf7d51467d40372a5d1c0ff6f41cff1c8f2eb9e09"
+    },
+    {
+      "path": "code/evaluation/convergence/CONVERGENCE.md",
+      "bytes": 764,
+      "sha256": "ba2296ba07b0d407bb52b83b12d9df2300c7eaff80a77b462b76d404f08e60db"
+    },
+    {
+      "path": "code/evaluation/convergence/convergence_results.json",
+      "bytes": 133,
+      "sha256": "70302c36d65237c4f6eea4b01924d68e4fa342be1a550e58219858987b9d735b"
+    },
+    {
+      "path": "code/evaluation/convergence/fig_convergence.pdf",
+      "bytes": 17989,
+      "sha256": "0bcf5497bf4f2343ab9511c0ee2dd59f881bed7012713a2ae0c0d9911d6d40b6"
+    },
+    {
+      "path": "code/evaluation/convergence/fig_convergence.png",
+      "bytes": 140482,
+      "sha256": "6b7ede5eda37b2bb8018042290dfdc338d62f5adef4a939af3ce0f3e0efe5735"
+    },
+    {
       "path": "code/evaluation/label_efficiency/LABEL_EFFICIENCY.md",
       "bytes": 2963,
       "sha256": "c3c357de5921de91396cc9121ad92e159ca5bbbfd2fa923009e0d21b9c34beac"
@@ -1171,6 +1216,16 @@
       "path": "code/evaluation/label_efficiency/run_label_efficiency_external.py",
       "bytes": 5804,
       "sha256": "f4ee2950739286dd16cc0904ed213d01502c98f839d2dd9cd0e760a5a1d18b0f"
+    },
+    {
+      "path": "code/evaluation/seed_extension/SEED_EXTENSION.md",
+      "bytes": 1162,
+      "sha256": "d720702ea0b681ab5bb7a52307046330c17db4b83f3f2ddd464c6fd88917aef4"
+    },
+    {
+      "path": "code/evaluation/seed_extension/seed_extension_results.json",
+      "bytes": 1031,
+      "sha256": "252b4565cb930d29141208acece405f373ceff3b33fc47618c519168c3dcc9b5"
     },
     {
       "path": "code/evaluation/unsupervised_ood/run_unsupervised.py",
@@ -1426,6 +1481,16 @@
       "path": "code/graph_controls/cranfield_contribution/sha256_manifest.json",
       "bytes": 444,
       "sha256": "3b03baf1d724ae73f37ff0a0a739d54a1eeaec2b8a068aa4551c3e217bc13cfb"
+    },
+    {
+      "path": "code/graph_controls/degree_matched/DEGREE_MATCHED_CONTROL.md",
+      "bytes": 2279,
+      "sha256": "56af47fdd15f53978f1612aa497fa0344b8203895a947ead176eadf681f41283"
+    },
+    {
+      "path": "code/graph_controls/degree_matched/degree_matched_results.json",
+      "bytes": 1481,
+      "sha256": "5b8fc8663953da254ed74a79db4137a6775d8a2470d860e08367ce245756dc5d"
     },
     {
       "path": "code/graph_controls/final_controls/build_relation_ablations.py",
@@ -5463,6 +5528,11 @@
       "sha256": "aaccc06d2b11e2dd062f024031783a0586afd92ddc20b6c976fa43eac102e55c"
     },
     {
+      "path": "code/rgcn/build_degree_matched_graph.py",
+      "bytes": 3124,
+      "sha256": "8a8a6a7f7620624ac3c7b8f164832f19ddc2ddeba5737da84354ab7c6f643796"
+    },
+    {
       "path": "code/rgcn/generate_unified_risk_scores.py",
       "bytes": 10922,
       "sha256": "1f60197469a4b9ead649d7ea6e1c2dfbc0e8ada4f4039d07ad6d56ace134e1ed"
@@ -5784,8 +5854,8 @@
     },
     {
       "path": "code/rgcn/train_sparse_rgcn_cranfield.py",
-      "bytes": 23263,
-      "sha256": "1ae98478d7686f2e8d7833ba6601119d5e2ee6f4626220d45e3b5838137b86b5"
+      "bytes": 23941,
+      "sha256": "a16714c61e63e00d4398b19cc834ed76a19ca149df423fa1cb5e66d0bdfd1b79"
     },
     {
       "path": "code/rgcn/train_text_mlp_baseline.py",
@@ -5974,8 +6044,8 @@
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
-      "bytes": 5943,
-      "sha256": "0326530559b1410850ffa0dba69e0dea0230dd78b329614aef413c0d0eb03af2"
+      "bytes": 6219,
+      "sha256": "2f8fda943c59579c142c6e2fb8a8fb5ad0dea0cb0bd599aa6b4dc9f54de2bcb0"
     },
     {
       "path": "docs/THIRD_PARTY.md",

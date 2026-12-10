@@ -270,6 +270,7 @@ def train_seed(dataset_name, seed, x_np, labels, chunk_indices, adjs, rel_names,
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
 
     best_state, best_val_loss, best_epoch, patience = None, float("inf"), 0, 0
+    history = []
     for epoch in range(1, args.epochs + 1):
         model.train()
         opt.zero_grad()
@@ -283,6 +284,7 @@ def train_seed(dataset_name, seed, x_np, labels, chunk_indices, adjs, rel_names,
         with torch.no_grad():
             val_logits = model(x, adjs)
             val_loss = F.binary_cross_entropy_with_logits(val_logits[val_t], y[val_t], pos_weight=pos_weight).item()
+        history.append({"epoch": epoch, "train_loss": float(loss.item()), "val_loss": float(val_loss)})
         if val_loss < best_val_loss:
             best_val_loss = val_loss
             best_epoch = epoch
@@ -323,7 +325,7 @@ def train_seed(dataset_name, seed, x_np, labels, chunk_indices, adjs, rel_names,
         "split_metrics": split_metrics,
     }, model_dir / f"rgcn_seed_{seed}.pt")
 
-    return probs, {"dataset_name": dataset_name, "seed": seed, "best_epoch": best_epoch, "best_val_loss": best_val_loss, "threshold": threshold, "split_metrics": split_metrics}
+    return probs, {"dataset_name": dataset_name, "seed": seed, "best_epoch": best_epoch, "best_val_loss": best_val_loss, "threshold": threshold, "split_metrics": split_metrics, "history": history}
 
 
 def run_dataset(dataset_name, args, device):

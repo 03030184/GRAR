@@ -67,7 +67,11 @@ manuscript.
 - `process_cranfield_for_sparse_rgcn.py` — graph/feature preparation.
 
 `code/graph_controls/` contains relation-shuffled, endpoint-randomized,
-text-only, feature-only, GCN, GraphSAGE, and degree-matched controls.
+text-only, feature-only, GCN, GraphSAGE, and degree-matched random-graph controls.
+The degree-matched builder is `code/rgcn/build_degree_matched_graph.py`; results are
+in `code/graph_controls/degree_matched/`. Seed-extension and convergence summaries
+are under `code/evaluation/`; OOD calibration is under
+`code/evaluation/calibration_ood/`.
 
 ## Cross-dataset pilots
 
