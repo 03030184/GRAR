@@ -1,0 +1,108 @@
+{
+  "rows": [
+    {
+      "split_seed": 20260511,
+      "rate": 10,
+      "n_seeds": 3,
+      "auc_mean": 0.9997,
+      "ap_mean": 0.9973,
+      "f1_mean": 0.9683
+    },
+    {
+      "split_seed": 20260511,
+      "rate": 20,
+      "n_seeds": 3,
+      "auc_mean": 0.9999,
+      "ap_mean": 0.9995,
+      "f1_mean": 0.9885
+    },
+    {
+      "split_seed": 20260511,
+      "rate": 30,
+      "n_seeds": 3,
+      "auc_mean": 0.9999,
+      "ap_mean": 0.9997,
+      "f1_mean": 0.9912
+    },
+    {
+      "split_seed": 20260512,
+      "rate": 10,
+      "n_seeds": 3,
+      "auc_mean": 0.9992,
+      "ap_mean": 0.9943,
+      "f1_mean": 0.963
+    },
+    {
+      "split_seed": 20260512,
+      "rate": 20,
+      "n_seeds": 3,
+      "auc_mean": 0.9998,
+      "ap_mean": 0.9993,
+      "f1_mean": 0.9674
+    },
+    {
+      "split_seed": 20260512,
+      "rate": 30,
+      "n_seeds": 3,
+      "auc_mean": 0.9999,
+      "ap_mean": 0.9997,
+      "f1_mean": 0.9872
+    },
+    {
+      "split_seed": 20260513,
+      "rate": 10,
+      "n_seeds": 3,
+      "auc_mean": 0.9997,
+      "ap_mean": 0.9978,
+      "f1_mean": 0.9653
+    },
+    {
+      "split_seed": 20260513,
+      "rate": 20,
+      "n_seeds": 3,
+      "auc_mean": 0.9997,
+      "ap_mean": 0.9987,
+      "f1_mean": 0.9806
+    },
+    {
+      "split_seed": 20260513,
+      "rate": 30,
+      "n_seeds": 3,
+      "auc_mean": 1.0,
+      "ap_mean": 0.9999,
+      "f1_mean": 0.9931
+    }
+  ],
+  "summary": [
+    {
+      "rate": 10,
+      "splits": 3,
+      "auc_mean": 0.9995,
+      "auc_std": 0.0003,
+      "ap_mean": 0.9965,
+      "ap_std": 0.0019,
+      "f1_mean": 0.9655,
+      "f1_std": 0.0027
+    },
+    {
+      "rate": 20,
+      "splits": 3,
+      "auc_mean": 0.9998,
+      "auc_std": 0.0001,
+      "ap_mean": 0.9992,
+      "ap_std": 0.0004,
+      "f1_mean": 0.9788,
+      "f1_std": 0.0107
+    },
+    {
+      "rate": 30,
+      "splits": 3,
+      "auc_mean": 0.9999,
+      "auc_std": 0.0001,
+      "ap_mean": 0.9998,
+      "ap_std": 0.0001,
+      "f1_mean": 0.9905,
+      "f1_std": 0.003
+    }
+  ]
+}

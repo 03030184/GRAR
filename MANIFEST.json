@@ -1,6 +1,6 @@
 {
-  "file_count": 1216,
-  "total_bytes": 7883063,
+  "file_count": 1218,
+  "total_bytes": 7887281,
   "files": [
     {
       "path": ".gitignore",
@@ -1226,6 +1226,16 @@
       "path": "code/evaluation/seed_extension/seed_extension_results.json",
       "bytes": 1031,
       "sha256": "252b4565cb930d29141208acece405f373ceff3b33fc47618c519168c3dcc9b5"
+    },
+    {
+      "path": "code/evaluation/split_variability/SPLIT_VARIABILITY.md",
+      "bytes": 1403,
+      "sha256": "7202e98cbfd11700fe1b5188f1163e24ffa9aa225cb063ee79ffada06690a0a6"
+    },
+    {
+      "path": "code/evaluation/split_variability/split_variability_results.json",
+      "bytes": 2137,
+      "sha256": "473731089cec991b931d5527de5ed9e8a10ae12bc6efd3f83a643d85beb6928e"
     },
     {
       "path": "code/evaluation/unsupervised_ood/run_unsupervised.py",
@@ -5864,8 +5874,8 @@
     },
     {
       "path": "code/rgcn/process_cranfield_for_sparse_rgcn.py",
-      "bytes": 16173,
-      "sha256": "d1bdc782367f418f69ef3fd90d76d0a06e481050d6df359b7ac2d8a31af3c963"
+      "bytes": 16745,
+      "sha256": "a7c38b291066aad3bbd31354418ed5a3a804629f9a411e6ad9d56b208acdd69f"
     },
     {
       "path": "code/rgcn/train_sparse_rgcn_cranfield.py",
@@ -6059,8 +6069,8 @@
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
-      "bytes": 6254,
-      "sha256": "46868801b83d3707412ca4b4f65d5a26c10c8b843b45cba091b19db647270f21"
+      "bytes": 6360,
+      "sha256": "f5ea90d7882f5394173794cd63b5f31947ea1fa1cc1564d12e68b1e082d289cf"
     },
     {
       "path": "docs/THIRD_PARTY.md",

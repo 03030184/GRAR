@@ -71,7 +71,8 @@ text-only, feature-only, GCN, GraphSAGE, degree-matched random-graph, and seven-
 The degree-matched builder is `code/rgcn/build_degree_matched_graph.py`; results are
 in `code/graph_controls/degree_matched/`. Seed-extension and convergence summaries
 are under `code/evaluation/`; OOD calibration is under
-`code/evaluation/calibration_ood/`.
+`code/evaluation/calibration_ood/`. Seed/split variability is in
+`code/evaluation/seed_extension/` and `code/evaluation/split_variability/`.
 
 ## Cross-dataset pilots
 

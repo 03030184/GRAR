@@ -150,7 +150,7 @@ def grouped_split(chunk_labels: np.ndarray, groups: List[str], seed: int,
 
 
 def process_one_dataset(dataset_name: str, seed: int = 20260511,
-                        shuffle_relations: bool = False):
+                        shuffle_relations: bool = False, out_suffix: str = ""):
     set_seed(seed)
     kg_dir = KG_ROOT / dataset_name
     ds_emb_dir = DATASET_ROOT / dataset_name / "embeddings"
@@ -166,7 +166,7 @@ def process_one_dataset(dataset_name: str, seed: int = 20260511,
         raise FileNotFoundError("Missing files:\n" + "\n".join(missing))
 
     suffix = "_shuffled" if shuffle_relations else ""
-    out_dir = PROCESSED_ROOT / (dataset_name + suffix)
+    out_dir = PROCESSED_ROOT / (dataset_name + suffix + out_suffix)
     out_dir.mkdir(parents=True, exist_ok=True)
 
     # --- Load data ---
@@ -377,6 +377,7 @@ def main():
     parser.add_argument("--seed", type=int, default=20260511)
     parser.add_argument("--shuffle_relations", action="store_true",
                         help="shuffled-relations ablation: permute relation types across edges")
+    parser.add_argument("--out_suffix", default="", help="suffix for processed output dir")
     args = parser.parse_args()
 
     PROCESSED_ROOT.mkdir(parents=True, exist_ok=True)
@@ -398,7 +399,7 @@ def main():
         print(f"\n{'=' * 80}")
         print(f"Processing {ds} ...")
         print("-" * 80)
-        s = process_one_dataset(ds, seed=args.seed, shuffle_relations=args.shuffle_relations)
+        s = process_one_dataset(ds, seed=args.seed, shuffle_relations=args.shuffle_relations, out_suffix=args.out_suffix)
         all_summaries.append(s)
 
     save_json(all_summaries, PROCESSED_ROOT / "all_summaries.json")
