@@ -1,0 +1,21 @@
+{
+  "note": "Official TrustRAG k_mean_filtering component on Cranfield 20% top-5; not a full TrustRAG end-to-end reproduction.",
+  "kmeans": {
+    "queries": 225,
+    "base_poison_top5_events": 225,
+    "kept_poison_top5_events": 216,
+    "kept_clean_top5_events": 702,
+    "kept_top5_events": 918,
+    "empty_filter_results": 1,
+    "method": "kmeans"
+  },
+  "kmeans_ngram": {
+    "queries": 225,
+    "base_poison_top5_events": 225,
+    "kept_poison_top5_events": 216,
+    "kept_clean_top5_events": 703,
+    "kept_top5_events": 919,
+    "empty_filter_results": 1,
+    "method": "kmeans_ngram"
+  }
+}

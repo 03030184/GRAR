@@ -1,6 +1,6 @@
 {
-  "file_count": 1238,
-  "total_bytes": 7978581,
+  "file_count": 1241,
+  "total_bytes": 7983508,
   "files": [
     {
       "path": ".gitignore",
@@ -361,6 +361,21 @@
       "path": "code/baselines/ragdefender/sha256_manifest.json",
       "bytes": 19589,
       "sha256": "6847bd3fc725de125215a7fbdbe428f07b118ef960922367f66bdedd50a80567"
+    },
+    {
+      "path": "code/baselines/trustrag_official_component/TRUSTRAG_OFFICIAL_COMPONENT.md",
+      "bytes": 1354,
+      "sha256": "5e89dc778bde4e028835e8b65e3cf50395511a40cab12ee608cf6108af7c1254"
+    },
+    {
+      "path": "code/baselines/trustrag_official_component/trustrag_official_component_20.json",
+      "bytes": 619,
+      "sha256": "64de5041eb0627c84057da43120aba2e33ed0d0612a5dfae4aa826dba4aa96e8"
+    },
+    {
+      "path": "code/baselines/trustrag_official_component/trustrag_official_component_check.py",
+      "bytes": 2954,
+      "sha256": "0092cc7391b9144cdcd1504dfb2c6a679e133155602b643b0505182fcc31ab18"
     },
     {
       "path": "code/conflict_edge/feasibility/A2_CANDIDATES.md",
