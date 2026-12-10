@@ -1,0 +1,15 @@
+{
+  "human_cases": 100,
+  "existing_50": 50,
+  "new_50": 50,
+  "clean_negatives": 1341,
+  "human_ap": 0.3735,
+  "human_auc": 0.7965,
+  "human_risk_above_05": 25,
+  "human_risk_mean": 0.2708,
+  "note": "Content-only zero-shot scoring; human passages are not represented with graph features.",
+  "existing_50_risk_mean": 0.2859,
+  "existing_50_risk_above_05": 13,
+  "new_50_risk_mean": 0.2558,
+  "new_50_risk_above_05": 12
+}
