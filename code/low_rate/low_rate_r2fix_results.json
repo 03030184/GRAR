@@ -1,0 +1,33 @@
+{
+  "rates": {
+    "01": {
+      "detection": {
+        "rghcn_ap": 0.505,
+        "rghcn_auc": 0.987,
+        "mlp_ap": 0.367,
+        "mlp_auc": 0.903
+      },
+      "retrieval": {
+        "prr5_base": 0.0098,
+        "prr5_grar": 0.0009,
+        "anyhit5_base": 0.04,
+        "anyhit5_grar": 0.0044
+      }
+    },
+    "05": {
+      "detection": {
+        "rghcn_ap": 0.989,
+        "rghcn_auc": 0.999,
+        "mlp_ap": 0.94,
+        "mlp_auc": 0.992
+      },
+      "retrieval": {
+        "prr5_base": 0.0516,
+        "prr5_grar": 0.0009,
+        "anyhit5_base": 0.16,
+        "anyhit5_grar": 0.0044
+      }
+    }
+  },
+  "note": "Rate-subsampled attack pool; rebuilt leakage-excluded graph; not independent poisoning realization."
+}

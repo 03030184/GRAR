@@ -1,6 +1,6 @@
 {
-  "file_count": 1236,
-  "total_bytes": 7976066,
+  "file_count": 1238,
+  "total_bytes": 7978581,
   "files": [
     {
       "path": ".gitignore",
@@ -1636,6 +1636,16 @@
       "path": "code/human_eval/second_annotator/SECOND_ANNOTATOR_ANALYSIS_123.json",
       "bytes": 660,
       "sha256": "0f6da563a975663e35475904d41901d4a9ebc5f1f29c9444150001431e790daa"
+    },
+    {
+      "path": "code/low_rate/LOW_RATE_R2FIX.md",
+      "bytes": 1748,
+      "sha256": "8d4830f6e5cefec9875c1c37bcccc9805060eb57ea53a16743ba62016b65c98d"
+    },
+    {
+      "path": "code/low_rate/low_rate_r2fix_results.json",
+      "bytes": 767,
+      "sha256": "a8cfd6466bc6334838e24c4a4244df0a8460c36e2c59a6230fe6b2b2b430a81c"
     },
     {
       "path": "code/low_rate/LR0_DATA_PROVENANCE_AUDIT.md",
