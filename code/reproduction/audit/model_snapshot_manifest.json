@@ -1,0 +1,49 @@
+{
+  "register_date": "2026-12-09",
+  "models": [
+    {
+      "role": "typed_poison_generator",
+      "id": "qwen3.6-flash",
+      "provider": "DashScope",
+      "generation": {
+        "temperature": 0.2,
+        "max_tokens": 600
+      },
+      "snapshot_pinned": false
+    },
+    {
+      "role": "original_judge",
+      "id": "qwen3.6-flash",
+      "provider": "DashScope",
+      "generation": {
+        "temperature": 0.0,
+        "max_tokens": 900
+      },
+      "snapshot_pinned": false
+    },
+    {
+      "role": "local_answer_generator",
+      "id": "Qwen/Qwen2.5-3B-Instruct",
+      "snapshot_pinned": false,
+      "weights_redistributed": false
+    },
+    {
+      "role": "cross_generator_attacker_judge",
+      "id": "deepseek-flash",
+      "provider": "OpenAI-compatible proxy",
+      "snapshot_pinned": false
+    },
+    {
+      "role": "embedding_encoder",
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "snapshot_pinned": false
+    },
+    {
+      "role": "lora_base",
+      "id": "meta-llama/Llama-3.2-3B-Instruct",
+      "snapshot_pinned": false,
+      "weights_redistributed": false
+    }
+  ],
+  "note": "Provider-hosted models do not expose immutable weight hashes; model IDs, prompts, decoding settings, and run windows are recorded; bitwise API snapshot reproducibility is not claimed."
+}

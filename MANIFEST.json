@@ -1,6 +1,6 @@
 {
-  "file_count": 1220,
-  "total_bytes": 7889254,
+  "file_count": 1222,
+  "total_bytes": 7893208,
   "files": [
     {
       "path": ".gitignore",
@@ -4146,6 +4146,16 @@
       "path": "code/reproduction/audit/cranfield_retrieval_repro/summary_poison_rate_20.json",
       "bytes": 954,
       "sha256": "dfd96f97702e0a3401cc0a1b6a9b1341c82ed5efa84b142f3a1c5375cec8b134"
+    },
+    {
+      "path": "code/reproduction/audit/model_snapshot_manifest.json",
+      "bytes": 1367,
+      "sha256": "d5211acb1229afa6af339e8f8da17c7bade006c59bcc241e9adc8707825812a4"
+    },
+    {
+      "path": "code/reproduction/audit/MODEL_SNAPSHOTS.md",
+      "bytes": 2587,
+      "sha256": "b64eb8d3b965b095b091dbd02c82bf949bb6aed558d3f2abaebcc8e752cc544b"
     },
     {
       "path": "code/reproduction/audit/reproduction_audit.json",
