@@ -1,0 +1,23 @@
+[
+  {
+    "rate": 10,
+    "n_test": 394,
+    "poison": 41,
+    "knn_ap": 0.2748,
+    "knn_auc": 0.7745
+  },
+  {
+    "rate": 20,
+    "n_test": 441,
+    "poison": 88,
+    "knn_ap": 0.4433,
+    "knn_auc": 0.7896
+  },
+  {
+    "rate": 30,
+    "n_test": 505,
+    "poison": 152,
+    "knn_ap": 0.6087,
+    "knn_auc": 0.8082
+  }
+]
