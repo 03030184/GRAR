@@ -1,0 +1,30 @@
+[
+  {
+    "tier": "5k",
+    "num_chunks": 5000,
+    "shared_after_load_mb": 1456.5,
+    "entity_conn_peak_memory_mb": 1456.6,
+    "grar_peak_memory_mb": 1466.8
+  },
+  {
+    "tier": "25k",
+    "num_chunks": 25000,
+    "shared_after_load_mb": 1610.5,
+    "entity_conn_peak_memory_mb": 1610.5,
+    "grar_peak_memory_mb": 1610.6
+  },
+  {
+    "tier": "50k",
+    "num_chunks": 50000,
+    "shared_after_load_mb": 1721.1,
+    "entity_conn_peak_memory_mb": 1721.1,
+    "grar_peak_memory_mb": 1721.2
+  },
+  {
+    "tier": "100k",
+    "num_chunks": 100000,
+    "shared_after_load_mb": 1992.8,
+    "entity_conn_peak_memory_mb": 1992.8,
+    "grar_peak_memory_mb": 1992.8
+  }
+]

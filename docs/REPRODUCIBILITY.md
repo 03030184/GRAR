@@ -95,6 +95,23 @@ The manuscript reports 1M retrieval/online-pipeline numbers and a 1M
 content-risk boundary. It does **not** report a successful 1M 20/30%
 graph-defense result; do not interpret the 10% content-risk run as one.
 
+### Qrels-free four-tier timing
+
+The manuscript's four-tier table and Figure 4 use the qrels-free 18-relation
+checkpoint and the query-local online serving variant, not the precomputed
+global-score lookup used by the main defense experiments. Public entry points:
+
+- `code/scaling/qrelsfree/measure_uniform_qrelsfree.py`
+- `code/scaling/qrelsfree/measure_concurrent_qrelsfree.py`
+- `code/scaling/qrelsfree/measure_memory_qrelsfree.py`
+
+They require local qrels-free checkpoints/processed graphs, the 5K/25K/50K/100K
+corpora, target queries, query embeddings, and the base scaling harness under
+`code/scaling_legacy/`. See `code/scaling/qrelsfree/README.md` and
+`configs/qrelsfree_paths.example.env`. The checked-in aggregate JSONs reproduce
+the manuscript values. These scripts are archival entry points, not a
+one-command pipeline.
+
 ## Attack generation and evaluation
 
 - `code/attack_generation/cross_generator/` — cross-generator stress tests.
@@ -102,7 +119,11 @@ graph-defense result; do not interpret the 10% content-risk run as one.
   training, calibration, and 100K generation.
 - `code/main_pipeline/poisonedrag_attack*/` — official PoisonedRAG-style attack
   construction and evaluation.
-- `code/evaluation/calibration/` — risk-score Brier/ECE and distribution plots.
+- `code/evaluation/calibration/qrelsfree/` — qrels-free Brier/ECE and
+  risk-distribution figure used for the main calibration table. The older
+  `code/evaluation/calibration/run_calibration.py` reads the qrels-bearing
+  reference root and is retained for provenance only; it is not the main
+  calibration entry point.
 - `code/evaluation/adaptive/` — 20-case content-risk adaptive pilot (not a full
   graph attacker-in-the-loop).
 - `code/evaluation/label_efficiency/` — class-stratified label fractions and
@@ -112,7 +133,7 @@ graph-defense result; do not interpret the 10% content-risk run as one.
 ## Human evaluation
 
 `code/human_eval/` contains aggregate 123-case Q1/Q2 agreement/kappa JSON and
-aggregate 50-passage human-written result summaries. Raw per-case annotation
+aggregate 100-passage human-written result summaries. Raw per-case annotation
 sheets, annotator notes, and human-written passage texts are not redistributed;
 they are available from the corresponding author under the manuscript's data-use
 terms.

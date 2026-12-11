@@ -43,7 +43,7 @@ evaluation code needed to regenerate them is included.
 
 `code/human_eval/` includes only **aggregate** human-evaluation records:
 `SECOND_ANNOTATOR_ANALYSIS_123.json`, `SECOND_ANNOTATOR_ANALYSIS.json`,
-`HUMAN_WRITTEN_50_SUMMARY.json`, and the human-written result summaries.
+`HUMAN_WRITTEN_RESULT_100.md`, `human_100_summary.json`, and the earlier human-written result summaries.
 
 Raw per-case annotation sheets, annotator notes, and the human-written passage
 texts are not redistributed in the public repository. They contain human-generated

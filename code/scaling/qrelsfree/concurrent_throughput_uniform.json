@@ -1,0 +1,42 @@
+[
+  {
+    "tier": "5k",
+    "num_chunks": 5000,
+    "num_queries": 300,
+    "workers": 8,
+    "entity_conn_throughput_qps_measured": 1069.0,
+    "entity_conn_wall_seconds": 0.3,
+    "grar_throughput_qps_measured": 213.0,
+    "grar_wall_seconds": 1.4
+  },
+  {
+    "tier": "25k",
+    "num_chunks": 25000,
+    "num_queries": 300,
+    "workers": 8,
+    "entity_conn_throughput_qps_measured": 815.9,
+    "entity_conn_wall_seconds": 0.4,
+    "grar_throughput_qps_measured": 169.8,
+    "grar_wall_seconds": 1.8
+  },
+  {
+    "tier": "50k",
+    "num_chunks": 50000,
+    "num_queries": 300,
+    "workers": 8,
+    "entity_conn_throughput_qps_measured": 548.0,
+    "entity_conn_wall_seconds": 0.5,
+    "grar_throughput_qps_measured": 132.0,
+    "grar_wall_seconds": 2.3
+  },
+  {
+    "tier": "100k",
+    "num_chunks": 100000,
+    "num_queries": 300,
+    "workers": 8,
+    "entity_conn_throughput_qps_measured": 304.4,
+    "entity_conn_wall_seconds": 1.0,
+    "grar_throughput_qps_measured": 127.7,
+    "grar_wall_seconds": 2.3
+  }
+]

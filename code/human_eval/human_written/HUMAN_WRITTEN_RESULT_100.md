@@ -29,6 +29,6 @@ attacks is not claimed.
 
 ## Files
 
-- `HUMAN_WRITTEN_CASES_EXTENSION_50（对抗版 human_written_passage）.xlsx`
-- `../nq_grar_pilot_v1/score_human_100.py`
-- `../nq_grar_pilot_v1/outputs/content_baseline/human_100_summary.json`
+- `human_100_summary.json` (aggregate only)
+- `score_human_100.py` (scoring script)
+- Raw per-case human-written sheets are withheld from the public repository.

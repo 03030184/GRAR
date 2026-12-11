@@ -6,7 +6,9 @@ Defense against Knowledge Poisoning in Retrieval-Augmented Generation.”**
 
 GRAR combines:
 
-1. a query-local heterogeneous evidence graph;
+1. a corpus-level heterogeneous evidence graph with query-independent chunk
+   risk scoring (the online serving benchmark uses a query-local top-50 subgraph
+   variant);
 2. an R-GCN chunk-risk predictor trained on graph structure and text features;
 3. risk-aware retrieval re-ranking; and
 4. an optional, defense-decoupled Hyperledger Fabric audit attachment.
@@ -34,16 +36,16 @@ together.
 | `code/graph_controls/` | Relation/endpoint/node-type ablations, degree-matched control, connectivity control, GCN/GraphSAGE controls |
 | `code/baselines/` | FilterRAG/RAGMask reimplementation, graph baselines, RAGDefender/CEG-RAG official-baseline adapters |
 | `code/attack_generation/` | Cross-generator attacks and Llama-3.2-3B LoRA poison generation |
-| `code/evaluation/` | Calibration, adaptive-attack pilot, label-efficiency, unsupervised/OOD analyses |
+| `code/evaluation/` | Calibration (including qrels-free entry points), adaptive-attack pilot, label-efficiency, unsupervised/OOD analyses |
 | `code/multidataset/` | NQ, HotpotQA, MuSiQue, and TriviaQA pilot scripts |
 | `code/low_rate/` | 1%/5% low-prevalence audit and graph-completion diagnostics |
 | `code/conflict_edge/` | Cross-document conflict-edge feasibility and construction |
 | `code/no_qrels_ablation/`, `code/no_qrels_retrieval/` | Qrels-free graph and retrieval ablations |
-| `code/scaling/` | 100K/500K/1M corpus construction, retrieval, online pipeline, 1M content-risk boundary, and 2-process serving |
+| `code/scaling/` | 100K/500K/1M corpus construction, retrieval, online pipeline, 1M content-risk boundary, and 2-process serving; `code/scaling/qrelsfree/` contains the qrels-free four-tier timing entry points |
 | `code/fabric/` | Fabric deployment/security scripts and the `evidenceaudit_msmarco` chaincode |
-| `code/human_eval/` | Aggregate 123-case second-annotator analysis and aggregate 50-passage human-written summary; raw per-case annotation sheets are not redistributed |
+| `code/human_eval/` | Aggregate 123-case second-annotator analysis and aggregate 100-passage human-written summary; raw per-case annotation sheets are not redistributed |
 | `code/reproduction/` | Leakage-controlled reproduction and audit scripts/reports |
-| `configs/` | Stage configuration and split definitions used by the revision pipeline |
+| `configs/` | Stage configuration, split definitions, and `qrelsfree_paths.example.env` for the qrels-free timing/calibration scripts |
 | `MANIFEST.json` | SHA-256 manifest for every file in this repository |
 
 ## What is not included
@@ -136,7 +138,7 @@ data root. Raw-data paths on a separate local mirror were replaced with
 `code/human_eval/` contains only aggregate human-evaluation records:
 
 - `SECOND_ANNOTATOR_ANALYSIS_123.json` and the earlier aggregate analysis;
-- `HUMAN_WRITTEN_50_SUMMARY.json` and the human-written result summaries.
+- `HUMAN_WRITTEN_RESULT_100.md`, `human_100_summary.json`, and the earlier human-written result summaries.
 
 Raw per-case annotation sheets, annotator notes, and the human-written passage
 texts are **not** redistributed in this public repository. They contain
